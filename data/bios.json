@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T21:59:43+00:00",
+  "generated_at": "2026-12-12T20:45:55+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-11T21:59:43+00:00"
+    "last_synced": "2026-12-12T20:45:55+00:00"
   },
   "members": [
     {
@@ -7356,12 +7356,103 @@
         "Disciplines, theory and methods",
         "Security and defence"
       ]
+    },
+    {
+      "id": "vladyslav-vilihura",
+      "name": "Mr Vladyslav Vilihura",
+      "country": "Ukraine",
+      "country_code": "ua",
+      "affiliation": "V. N. Karazin Kharkiv National University",
+      "position": "Senior Lecturer",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [],
+      "regions": [
+        "Europe - Eastern neighbours / Russia"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "I hold a PhD in Cybersecurity and Information Protection (specialty F5) from V. N. Karazin Kharkiv National University, where my doctoral research focused on models and methods for ensuring database security with universal relationship foundations. Currently serving as Senior Lecturer and Junior Researcher in the Cybersecurity Industry at the same institution, I have extensive experience in post-quantum cryptography, having participated in multiple research projects involving post-quantum crypto transformations, digital signatures, asymmetric cryptographic methods, and their standardization and implementation. My research encompasses cryptographic information protection, database security, and pseudo-random sequence generation based on classical and quantum effects. I have collaborated internationally through projects with the University of Bielsko-Biala, Poland, including railway safety monitoring systems. My expertise spans cybersecurity standardization, cryptographic protocols, and practical implementation of security mechanisms, positioning me to contribute meaningfully to interdisciplinary research in information security and cryptographic technologies.",
+      "keywords": [
+        "cryptography",
+        "post-quantum security",
+        "database security",
+        "information security"
+      ],
+      "email": "",
+      "website": "https://karazin.ua/en/",
+      "orcid": "0000-0002-1137-2382",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/vladyslav-vilihura.jpg",
+      "source": "form",
+      "photo_source_sha256": "00c37f708f7fddfc651873d9b767f3abcbb0b9cc99e5947de87fb4623e238d03",
+      "joined": "2026-12-12",
+      "canonical_keywords": [
+        "Cryptography",
+        "Database security",
+        "Information security",
+        "Post-quantum security"
+      ],
+      "themes": [
+        "Cyber and emerging technology"
+      ]
+    },
+    {
+      "id": "alper-kaliber",
+      "name": "Prof. Alper Kaliber",
+      "country": "Türkiye",
+      "country_code": "tr",
+      "affiliation": "Sabanci University (Turkey)",
+      "position": "Professor and senior researcher",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Eastern neighbours / Russia",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Alper Kaliber is a part-time lecturer at Sabancı University and a Senior Research Fellow at Istanbul Policy Centre (IPC). Before joining Sabancı University, he was a visiting scholar at the Federal University of ABC (UFABC) in São Paulo, Brazil. From 2014 to 2024, he was a faculty member at Altinbaş University, where he also coordinated several Jean Monnet Modules and Chairs. He received his PhD in Political Science from Bilkent University in 2005 and later conducted postdoctoral research at the University of Birmingham in the United Kingdom. He has taught courses on European security, European integration, international security, EU-Turkey relations, and Turkish foreign policy at Altinbaş, Istanbul Bilgi, Yaşar, Birmingham, and Sabanci universities. His research interests include European security and politics, Turkish foreign and security policy, politics of emergency and civil society and conflict. His work has appeared in journals including Comparative European Politics, Security Dialogue, Democratization, International Relations, and South European Society and Politics. His international research projects have received support from the European Commission, the British Academy, the Volkswagen Foundation, and the German Academic Exchange Service (DAAD).",
+      "keywords": [
+        "European security",
+        "critical security studies",
+        "securitization",
+        "politics of emergency"
+      ],
+      "email": "alper.kaliber@sabanciuniv.edu",
+      "website": "",
+      "orcid": "0000-0002-0160-8566",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/alper-kaliber.jpg",
+      "source": "form",
+      "photo_source_sha256": "6d007248c3b78c9496f5627b12dd1f08ac2d3de5f4ed787c081fd5cc99183374",
+      "joined": "2026-12-12",
+      "canonical_keywords": [
+        "Critical security studies",
+        "European security",
+        "Politics of emergency",
+        "Securitisation"
+      ],
+      "themes": [
+        "Disciplines, theory and methods",
+        "European and transatlantic security order"
+      ]
     }
   ],
   "keyword_aggregate": [
     {
       "keyword": "European security",
-      "count": 20
+      "count": 21
     },
     {
       "keyword": "Cybersecurity",
@@ -7382,6 +7473,10 @@
     {
       "keyword": "Strategy",
       "count": 7
+    },
+    {
+      "keyword": "Critical security studies",
+      "count": 6
     },
     {
       "keyword": "Foreign policy",
@@ -7416,10 +7511,6 @@
       "count": 5
     },
     {
-      "keyword": "Critical security studies",
-      "count": 5
-    },
-    {
       "keyword": "Diplomacy",
       "count": 5
     },
@@ -7444,6 +7535,10 @@
       "count": 5
     },
     {
+      "keyword": "Securitisation",
+      "count": 5
+    },
+    {
       "keyword": "Foreign policy analysis",
       "count": 4
     },
@@ -7465,10 +7560,6 @@
     },
     {
       "keyword": "Non-state actors",
-      "count": 4
-    },
-    {
-      "keyword": "Securitisation",
       "count": 4
     },
     {
@@ -7633,6 +7724,10 @@
     },
     {
       "keyword": "Human security",
+      "count": 2
+    },
+    {
+      "keyword": "Information security",
       "count": 2
     },
     {
@@ -7908,6 +8003,10 @@
       "count": 1
     },
     {
+      "keyword": "Cryptography",
+      "count": 1
+    },
+    {
       "keyword": "Cyber and emerging technology",
       "count": 1
     },
@@ -7925,6 +8024,10 @@
     },
     {
       "keyword": "Cybersecurity regulation",
+      "count": 1
+    },
+    {
+      "keyword": "Database security",
       "count": 1
     },
     {
@@ -8204,10 +8307,6 @@
       "count": 1
     },
     {
-      "keyword": "Information security",
-      "count": 1
-    },
-    {
       "keyword": "Infrastructure",
       "count": 1
     },
@@ -8444,6 +8543,10 @@
       "count": 1
     },
     {
+      "keyword": "Politics of emergency",
+      "count": 1
+    },
+    {
       "keyword": "Populist securitisation",
       "count": 1
     },
@@ -8453,6 +8556,10 @@
     },
     {
       "keyword": "Post-Cold War international relations",
+      "count": 1
+    },
+    {
+      "keyword": "Post-quantum security",
       "count": 1
     },
     {
@@ -8775,7 +8882,7 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 45
+      "count": 46
     },
     {
       "theme": "Security and defence",
@@ -8787,7 +8894,7 @@
     },
     {
       "theme": "Disciplines, theory and methods",
-      "count": 40
+      "count": 41
     },
     {
       "theme": "Transnational and human security",
@@ -8795,7 +8902,7 @@
     },
     {
       "theme": "European and transatlantic security order",
-      "count": 30
+      "count": 31
     },
     {
       "theme": "War, military history and armed conflict",
@@ -9190,15 +9297,15 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 101
+      "count": 102
     },
     {
       "region": "Global and cross-regional",
-      "count": 74
+      "count": 75
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 35
+      "count": 37
     },
     {
       "region": "Europe - Western Balkans",
