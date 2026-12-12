@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-11T21:59:43+00:00",
+  "generated_at": "2026-12-12T20:45:55+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 154,
+  "count": 156,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -113,6 +113,17 @@
       "role": "Management Committee · Netherlands",
       "affiliation": "University of Amsterdam",
       "photo": "https://netsec-cost.eu/assets/images/people/alisa-kerschbaum.jpeg"
+    },
+    {
+      "name": "Prof. Alper Kaliber",
+      "name_key": "alper kaliber",
+      "aliases": [],
+      "slug": "alper-kaliber",
+      "url": "https://netsec-cost.eu/people/alper-kaliber.html",
+      "orcid": "0000-0002-0160-8566",
+      "role": null,
+      "affiliation": "Sabanci University (Turkey)",
+      "photo": "https://netsec-cost.eu/assets/images/people/alper-kaliber.jpg"
     },
     {
       "name": "Prof. Ana E. Juncos",
@@ -1653,6 +1664,17 @@
       "role": null,
       "affiliation": "Vienna School of International Studies, University of Vienna",
       "photo": "https://netsec-cost.eu/assets/images/people/vasiliki-plessia-aravani.jpg"
+    },
+    {
+      "name": "Mr Vladyslav Vilihura",
+      "name_key": "vladyslav vilihura",
+      "aliases": [],
+      "slug": "vladyslav-vilihura",
+      "url": "https://netsec-cost.eu/people/vladyslav-vilihura.html",
+      "orcid": "0000-0002-1137-2382",
+      "role": null,
+      "affiliation": "V. N. Karazin Kharkiv National University",
+      "photo": "https://netsec-cost.eu/assets/images/people/vladyslav-vilihura.jpg"
     },
     {
       "name": "Dr Wendy He",
