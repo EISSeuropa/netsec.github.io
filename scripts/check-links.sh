@@ -350,9 +350,12 @@ _ssl_warned = None  # forward declaration; first SSL failure flips it
 # week (#2026, #2030) while loading in a browser, so these are listed but do
 # not fail the run. A 502, 503 or 504 says a server or gateway failed, and
 # github.com answered 504 for half an hour on 8 November 2026 (#2127), so
-# those are listed the same way. Any other HTTP error, or a name that no
-# longer resolves, still fails the run.
-UNREACHABLE = re.compile(r"timed out|Connection reset|RemoteDisconnected|HTTP 50[234]\b")
+# those are listed the same way. "Temporary failure in name resolution"
+# (EAI_AGAIN) is the runner's resolver giving up, not an answer about the
+# domain: it failed EISSeuropa.github.io#2447 twice on a law-journal site that
+# was serving the page. Any other HTTP error, or a name that no longer
+# resolves ("Name or service not known", EAI_NONAME), still fails the run.
+UNREACHABLE = re.compile(r"timed out|Connection reset|RemoteDisconnected|HTTP 50[234]\b|Temporary failure in name resolution")
 unreachable_external = []
 
 if not internal_only and external_links:
