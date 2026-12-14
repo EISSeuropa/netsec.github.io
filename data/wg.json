@@ -6,7 +6,7 @@
       "number": 1,
       "name": "Building the Network",
       "colour": "wg-1",
-      "memberCount": 93,
+      "memberCount": 100,
       "lead": {
         "slug": "filip-ejdus",
         "name": "Prof. Filip Ejdus"
@@ -119,6 +119,10 @@
           "slug": "fabio-iguavita-duarte"
         },
         {
+          "name": "Dr Farzaneh Karegar",
+          "country": "Sweden"
+        },
+        {
           "name": "Dr Fatiha Djebbar",
           "country": "Sweden"
         },
@@ -183,6 +187,10 @@
           "name": "Prof Islam Jusufi",
           "country": "North Macedonia",
           "slug": "islam-jusufi"
+        },
+        {
+          "name": "Dr Ismail Erkam Sula",
+          "country": "Türkiye"
         },
         {
           "name": "Prof Iztok Prezelj",
@@ -287,8 +295,16 @@
           "slug": "moritz-weiss"
         },
         {
+          "name": "Mr Mughees Malik",
+          "country": "Italy"
+        },
+        {
           "name": "Mr Muhammet Ozcan",
           "country": "Türkiye"
+        },
+        {
+          "name": "Dr Natalia Albu",
+          "country": "Moldova"
         },
         {
           "name": "Dr Nemanja Džuverović",
@@ -307,6 +323,10 @@
           "name": "Prof Pavlosioannis Koktsidis",
           "country": "Greece",
           "slug": "pavlosioannis-koktsidis"
+        },
+        {
+          "name": "Dr Péter Marton",
+          "country": "Hungary"
         },
         {
           "name": "Dr Pinar Akgül",
@@ -351,6 +371,10 @@
           "name": "Dr Seyithan Ahmet Ateş",
           "country": "Türkiye",
           "slug": "seyithan-ahmet-ates"
+        },
+        {
+          "name": "Dr Stevcho Jolakoski",
+          "country": "North Macedonia"
         },
         {
           "name": "Mr Tamer Kasikci",
@@ -411,6 +435,10 @@
           "country": "Lithuania"
         },
         {
+          "name": "Dr Yasin Turna",
+          "country": "Türkiye"
+        },
+        {
           "name": "Ms Zane Šime",
           "country": "Norway",
           "slug": "zane-sime"
@@ -421,7 +449,7 @@
       "number": 2,
       "name": "Transfer of Knowledge",
       "colour": "wg-2",
-      "memberCount": 82,
+      "memberCount": 91,
       "lead": {
         "slug": "john-helferich",
         "name": "Dr John N.T. Helferich"
@@ -438,6 +466,10 @@
         {
           "name": "Prof Ana Santos Pinto",
           "country": "Portugal"
+        },
+        {
+          "name": "Mr Anastasios Tassos",
+          "country": "Greece"
         },
         {
           "name": "Dr Andriy Tyushka",
@@ -534,6 +566,14 @@
           "slug": "fabio-iguavita-duarte"
         },
         {
+          "name": "Ms Farzaneh Javadi",
+          "country": "Portugal"
+        },
+        {
+          "name": "Dr Farzaneh Karegar",
+          "country": "Sweden"
+        },
+        {
           "name": "Prof Felipe Pathé Duarte",
           "country": "Portugal"
         },
@@ -583,6 +623,10 @@
           "slug": "islam-jusufi"
         },
         {
+          "name": "Dr Ismail Erkam Sula",
+          "country": "Türkiye"
+        },
+        {
           "name": "Prof Iztok Prezelj",
           "country": "Slovenia",
           "slug": "iztok-prezelj"
@@ -599,6 +643,11 @@
         {
           "name": "Dr Keara Barrett",
           "country": "Ireland"
+        },
+        {
+          "name": "Mr Leonardo Pesci",
+          "country": "France",
+          "slug": "leonardo-pesci"
         },
         {
           "name": "Dr Linde Desmaele",
@@ -662,9 +711,17 @@
           "country": "Türkiye"
         },
         {
+          "name": "Dr Natalia Albu",
+          "country": "Moldova"
+        },
+        {
           "name": "Dr Noela Mahmutaj",
           "country": "Albania",
           "slug": "noela-mahmutaj"
+        },
+        {
+          "name": "Ms Omolola Brown-Odigie",
+          "country": "United Kingdom"
         },
         {
           "name": "Prof Paulina Polko",
@@ -675,6 +732,10 @@
           "name": "Prof Pavlosioannis Koktsidis",
           "country": "Greece",
           "slug": "pavlosioannis-koktsidis"
+        },
+        {
+          "name": "Dr Péter Marton",
+          "country": "Hungary"
         },
         {
           "name": "Dr Pinar Akgül",
@@ -782,6 +843,10 @@
           "country": "Germany"
         },
         {
+          "name": "Dr Yasin Turna",
+          "country": "Türkiye"
+        },
+        {
           "name": "Dr Yusuf Özer",
           "country": "Türkiye"
         },
@@ -796,7 +861,7 @@
       "number": 3,
       "name": "Fostering the Next Generation of Scholars",
       "colour": "wg-3",
-      "memberCount": 91,
+      "memberCount": 99,
       "lead": {
         "slug": "chiara-ruffa",
         "name": "Dr Chiara Ruffa"
@@ -806,6 +871,10 @@
         "name": "Dr Silvia D'Amato"
       },
       "members": [
+        {
+          "name": "Mr Ahmet Faruk Karadas",
+          "country": "Türkiye"
+        },
         {
           "name": "Ms Ajsela Toci",
           "country": "Albania"
@@ -917,7 +986,7 @@
         },
         {
           "name": "Ms Elisabetta Ginevra Iida",
-          "country": "Italy"
+          "country": "Germany"
         },
         {
           "name": "Prof Erdem Ozluk",
@@ -931,6 +1000,10 @@
           "name": "Mr Eugenio Sánchez",
           "country": "France",
           "slug": "eugenio-sanchez"
+        },
+        {
+          "name": "Ms Farzaneh Javadi",
+          "country": "Portugal"
         },
         {
           "name": "Dr Fatiha Djebbar",
@@ -1035,6 +1108,11 @@
           "country": "Albania"
         },
         {
+          "name": "Mr Leonardo Pesci",
+          "country": "France",
+          "slug": "leonardo-pesci"
+        },
+        {
           "name": "Dr Ludovica Castelli",
           "country": "United States",
           "slug": "ludovica-castelli"
@@ -1047,6 +1125,10 @@
           "name": "Dr Marie Robin",
           "country": "Netherlands",
           "slug": "marie-robin"
+        },
+        {
+          "name": "Mr Mark Brown",
+          "country": "Netherlands"
         },
         {
           "name": "Dr Marko Kovacevic",
@@ -1105,6 +1187,10 @@
           "country": "Türkiye"
         },
         {
+          "name": "Mr Mughees Malik",
+          "country": "Italy"
+        },
+        {
           "name": "Mr Muhammet Ozcan",
           "country": "Türkiye"
         },
@@ -1118,9 +1204,17 @@
           "slug": "noela-mahmutaj"
         },
         {
+          "name": "Ms Omolola Brown-Odigie",
+          "country": "United Kingdom"
+        },
+        {
           "name": "Prof Pavlosioannis Koktsidis",
           "country": "Greece",
           "slug": "pavlosioannis-koktsidis"
+        },
+        {
+          "name": "Dr Péter Marton",
+          "country": "Hungary"
         },
         {
           "name": "Mr Pieter Zhao",
@@ -1143,6 +1237,10 @@
         {
           "name": "Ms Simge Pelit",
           "country": "Türkiye"
+        },
+        {
+          "name": "Dr Stevcho Jolakoski",
+          "country": "North Macedonia"
         },
         {
           "name": "Mr Tamer Kasikci",
@@ -1209,7 +1307,7 @@
       "number": 4,
       "name": "Inclusion, Representativeness & Ethics",
       "colour": "wg-4",
-      "memberCount": 48,
+      "memberCount": 52,
       "lead": {
         "slug": "revecca-pedi",
         "name": "Dr Revecca Pedi"
@@ -1227,6 +1325,10 @@
         {
           "name": "Dr Alessandro Indelicato",
           "country": "Spain"
+        },
+        {
+          "name": "Dr Andreea-Elena Drăgnoiu",
+          "country": "Romania"
         },
         {
           "name": "Mr Benoit Josset",
@@ -1323,6 +1425,10 @@
           "country": "Romania"
         },
         {
+          "name": "Mr Mark Brown",
+          "country": "Netherlands"
+        },
+        {
           "name": "Dr Marko Kovacevic",
           "country": "Serbia",
           "slug": "marko-kovacevic"
@@ -1344,12 +1450,20 @@
           "country": "Spain"
         },
         {
+          "name": "Mr Mughees Malik",
+          "country": "Italy"
+        },
+        {
           "name": "Mr Muhammet Ozcan",
           "country": "Türkiye"
         },
         {
           "name": "Dr Mustafa Onur Yalçın",
           "country": "Türkiye"
+        },
+        {
+          "name": "Dr Natalia Albu",
+          "country": "Moldova"
         },
         {
           "name": "Dr Nemanja Džuverović",

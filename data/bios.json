@@ -3892,7 +3892,10 @@
       "affiliation": "Université Catholique de Lille",
       "position": "PhD Candidate",
       "roles": [],
-      "wgs": [],
+      "wgs": [
+        2,
+        3
+      ],
       "mentorship": [
         "mentee"
       ],
