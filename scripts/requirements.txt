@@ -10,4 +10,4 @@ beautifulsoup4>=4.15.0,<5
 Pillow>=13.0.0,<14
 # anthropic is the Claude API client that scripts/news-from-issue.py uses
 # for the FR and DE translations of a news item.
-anthropic>=2.17.0,<3
+anthropic>=2.20.0,<3
