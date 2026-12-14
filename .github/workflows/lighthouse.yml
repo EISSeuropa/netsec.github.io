@@ -71,7 +71,7 @@ jobs:
           grep -qi 'content-encoding: gzip' /tmp/h \
             || { echo '::error::static server is not compressing'; exit 1; }
       - name: Run Lighthouse with budget assertions
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18  # v12 (sha-pinned)
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1  # v12 (sha-pinned)
         with:
           urls: |
             http://localhost:8080/index.html
