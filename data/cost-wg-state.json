@@ -631,6 +631,17 @@
         3
       ],
       "form_changed_on": "2026-11-16"
+    },
+    "leonardo pesci": {
+      "cost_first_seen": {
+        "2": "2026-12-14",
+        "3": "2026-12-14"
+      },
+      "form_wgs": [
+        2,
+        3
+      ],
+      "form_changed_on": "2026-12-14"
     }
   }
 }
