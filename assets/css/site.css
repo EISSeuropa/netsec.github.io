@@ -1118,9 +1118,12 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .news-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .news-tag{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:999px;line-height:1.6;white-space:nowrap}
 .news-tag--cat{color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,transparent)}
-.news-tag--wg{color:var(--wg-text,#fff)}
+.news-tag--wg{color:var(--wg-ink,#fff)}
 /* News archive: a flat, readable list (hairline dividers, larger titles,
    year headings) rather than the boxed glass cards used on the home block. */
+/* Links in a page lede sit on the hero's blue ambience, and links in the
+   Grants portal note on its blue tint. --link measured 4.13:1 and 4.36:1. */
+p.lede a,.grants-portal-note p a{color:var(--accent)}
 .news-year{font-size:.9rem;font-weight:700;letter-spacing:.05em;color:var(--muted);text-transform:uppercase;margin:34px 0 0}
 .news-year:first-child{margin-top:6px}
 .news-archive-list{display:block}
@@ -2288,7 +2291,7 @@ body{padding-top:var(--whats-new-h, 0px)}
   padding:5px 12px;border-radius:999px;
   font-size:.85rem;font-weight:600;
   background:linear-gradient(135deg,rgba(245,158,11,.18),rgba(245,158,11,.06));
-  color:#b45309;
+  color:#9a4508;
   border:1px solid rgba(245,158,11,.30);
 }
 .prose-status .dot{width:8px;height:8px;border-radius:50%;background:#f59e0b}
@@ -3251,7 +3254,7 @@ a.essc-quickfact.is-jump:hover .essc-quickfact-arrow{
 .ecs-faculty-card-aff{font-size:.85rem;color:var(--muted);margin-top:3px;line-height:1.4}
 .ecs-faculty-card-tag{
   margin-top:9px;font-size:.7rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
-  color:var(--link);
+  color:color-mix(in srgb,var(--link) 80%,var(--ink));
   background:color-mix(in srgb,var(--accent-2) 12%,transparent);
   border:1px solid color-mix(in srgb,var(--accent-2) 24%,transparent);
   padding:.22rem .62rem;border-radius:999px;
