@@ -3796,17 +3796,20 @@ main:has(.ecs-nav) [id]{scroll-margin-top:56px}
 }
 /* Book glyph after a member speaker's name, linking to their EISS
    Anthology author page. The name itself opens the member card. */
+/* Inline in the line of names, like the names themselves (an inline target
+   under WCAG 2.5.8). The padding widens the tap area to about 24px. */
 .programme-person-anthology{
-  display:inline-flex;
-  align-items:center;
-  margin-left:.25em;
+  display:inline;
+  padding:.3em .45em;
+  margin-left:-.2em;
+  margin-right:-.15em;
   color:var(--link);
-  vertical-align:baseline;
 }
 .programme-person-anthology svg{
+  display:inline-block;
   width:.85em;
   height:.85em;
-  display:block;
+  vertical-align:-.1em;
 }
 .programme-person-anthology:hover{opacity:1;color:var(--accent-2)}
 .programme-person-anthology::after{content:none}
