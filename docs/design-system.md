@@ -58,6 +58,17 @@ The dark theme inverts `--bg-*`, `--ink*`, `--line`, and `--glass-*`
 and brightens the accents for contrast on dark surfaces: `--accent`
 becomes `#6ea1ff`, and `--accent-2` and `--link` both become `#82b7ff`.
 
+### Working Group colours
+
+| Token                 | Value                   | Used for                                                       |
+| --------------------- | ----------------------- | -------------------------------------------------------------- |
+| `--wg-1` … `--wg-4`   | `#0973de`, `#10b981`, `#8457ea`, `#f59e0b` | Fills, borders and icons for WG1 to WG4. The same in both themes |
+| `--wg-1-ink` … `--wg-4-ink` | `#fff`, `#04321f`, `#fff`, `#3b2a00` | Text on a solid WG fill (pills, tags, chips), #1248 |
+| `--wg-accent`         | one of `--wg-1` … `--wg-4` | Set inline on each `.wg-section` of the Working Groups page |
+| `--wg-text`           | `--wg-accent` 55% with `--ink` | Text in a WG hue on a light or glass ground: member roles, event dates, deliverable IDs, initials avatars. At least 4.9:1 in both themes, #2248 |
+
+`--wg-accent` itself is not a text colour. As text on glass it measures 1.9:1 to 3.8:1 in light mode and 3.1:1 for WG1 and WG3 in dark mode.
+
 ### Type, spacing and imagery tokens
 
 The editorial token layer (v1.13.0), also on `:root`. New work

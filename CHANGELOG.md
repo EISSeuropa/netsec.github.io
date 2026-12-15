@@ -165,6 +165,7 @@ maintainer-facing audience.
 
 #### Fixed
 
+- Initials avatars, member roles, event dates, deliverable IDs and the publications link on the Working Groups page meet WCAG 2.1 AA contrast in both themes. Text in a Working Group colour is now that colour mixed with the page's ink, and measures 4.9:1 or more. It measured as low as 1.9:1 for WG4 in light mode. The Summer School faculty initials get the same fix.
 - The v1.17.0 roadmap card has a French and German title and summary. The French and German strings are machine translations.
 
 ## [1.17.0] · 2026-12-08 — The first policy brief and the news form

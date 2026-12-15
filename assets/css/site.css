@@ -727,6 +727,11 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
    .wg-page so margin:0 wins, which both aligns the WG tag with the
    heading and tightens the gap above each section title. */
 .wg-page .wg-section-head h2{margin:0;font-size:clamp(1.3rem,2.4vw,1.7rem);letter-spacing:-.01em}
+/* --wg-accent fails AA as text on light glass (WG2, WG4) and on dark glass
+   (WG1, WG3). Text in a WG hue on a light or glass ground uses --wg-text,
+   the hue mixed with --ink, which flips with the theme. Text on a solid WG
+   fill keeps --wg-N-ink. Borders and icons keep --wg-accent (#2248). */
+.wg-section{--wg-text:color-mix(in srgb,var(--wg-accent) 55%,var(--ink))}
 .wg-objective{font-size:1.05rem;color:var(--ink-2);max-width:64ch;line-height:1.6;margin:.2rem 0 1.1rem;border-left:3px solid var(--wg-accent);padding-left:15px}
 .wg-focus{list-style:none;display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:0 0 1.7rem}
 .wg-focus li{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:500;color:var(--ink-2);background:var(--glass-bg);border:1px solid var(--line);border-radius:999px;padding:7px 15px 7px 12px}
@@ -735,12 +740,12 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wg-member-card{text-decoration:none;padding:18px 16px}
 .wg-member-card .mc-avatar{width:64px;height:64px;margin-bottom:11px}
 .wg-member-card h4{font-size:.95rem;line-height:1.3;margin:0 0 3px;font-weight:600}
-.wg-member-card .role{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--wg-accent);font-weight:700;margin-bottom:4px}
+.wg-member-card .role{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--wg-text,var(--wg-accent));font-weight:700;margin-bottom:4px}
 .wg-member-card .org{font-size:.8rem;color:var(--muted);margin:0;line-height:1.4}
 .wg-member-card--plain{cursor:default}
 .wg-claim-cta{display:inline-block;margin-top:9px;font-size:.76rem;font-weight:600;color:var(--wg-accent,var(--accent-2));text-decoration:none;opacity:.85;transition:opacity .2s var(--ease)}
 .wg-claim-cta:hover,.wg-claim-cta:focus-visible{opacity:1;text-decoration:underline}
-.mc-avatar--initials{display:flex;align-items:center;justify-content:center;font-family:'Lexend','Inter',sans-serif;font-weight:600;font-size:1.1rem;letter-spacing:.02em;color:var(--wg-accent,var(--accent-2));background:color-mix(in srgb,var(--wg-accent,var(--accent-2)) 14%,transparent);border-color:color-mix(in srgb,var(--wg-accent,var(--accent-2)) 30%,#fff)}
+.mc-avatar--initials{display:flex;align-items:center;justify-content:center;font-family:'Lexend','Inter',sans-serif;font-weight:600;font-size:1.1rem;letter-spacing:.02em;color:var(--wg-text,color-mix(in srgb,var(--link) 55%,var(--ink)));background:color-mix(in srgb,var(--wg-accent,var(--accent-2)) 14%,transparent);border-color:color-mix(in srgb,var(--wg-accent,var(--accent-2)) 30%,#fff)}
 .wg-members{margin-top:1rem;border-top:1px solid var(--line);padding-top:.4rem}
 .wg-members > summary{cursor:pointer;font-size:.95rem;font-weight:500;color:var(--link);list-style:none;padding:11px 2px;user-select:none}
 .wg-members > summary::-webkit-details-marker{display:none}
@@ -766,7 +771,7 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wg-event-card h4{margin:0;font-size:.97rem;line-height:1.32;font-weight:600}
 .wg-event-sub{font-size:.85rem;line-height:1.35;color:var(--ink-2)}
 .wg-event-place{font-size:.8rem;color:var(--muted)}
-.wg-event-date{margin-top:2px;font-size:.82rem;font-weight:600;color:var(--wg-accent)}
+.wg-event-date{margin-top:2px;font-size:.82rem;font-weight:600;color:var(--wg-text,var(--wg-accent))}
 
 /* Deliverables ("Working towards"): a vertical list of the COST
    deliverables a group leads, each with its D-id chip and target
@@ -781,8 +786,8 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wg-page a.wg-deliv{text-decoration:none;color:inherit}
 .wg-deliv::after{content:none !important}
 .wg-deliv:hover{border-color:color-mix(in srgb,var(--wg-accent) 55%,var(--line));transform:translateY(-1px)}
-.wg-deliv:hover .wg-deliv-name{color:var(--wg-accent)}
-.wg-deliv-id{flex:none;font-family:'Lexend','Inter',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.03em;color:var(--wg-accent);background:color-mix(in srgb,var(--wg-accent) 13%,transparent);border-radius:7px;padding:3px 8px;min-width:36px;text-align:center}
+.wg-deliv:hover .wg-deliv-name{color:var(--wg-text,var(--wg-accent))}
+.wg-deliv-id{flex:none;font-family:'Lexend','Inter',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.03em;color:var(--wg-text,var(--wg-accent));background:color-mix(in srgb,var(--wg-accent) 13%,transparent);border-radius:7px;padding:3px 8px;min-width:36px;text-align:center}
 .wg-deliv-name{flex:1 1 55%;min-width:0;font-size:.93rem;font-weight:500;color:var(--ink);line-height:1.35;transition:color .2s var(--ease)}
 .wg-deliv-when{flex:none;margin-left:auto;font-size:.76rem;font-weight:600;letter-spacing:.02em;color:var(--muted)}
 
@@ -800,10 +805,10 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wg-pub-card h4{margin:0;font-size:.97rem;line-height:1.32;font-weight:600}
 .wg-pub-meta{margin-top:2px;font-size:.82rem;color:var(--ink-2)}
 .wg-pub-empty{font-size:.9rem;color:var(--ink-2);line-height:1.55;margin:.2rem 0 0;background:var(--glass-bg);border:1px dashed var(--line);border-radius:12px;padding:14px 16px}
-.wg-pub-empty a,.wg-pub-all{color:var(--wg-accent);font-weight:600;text-decoration:none}
+.wg-pub-empty a,.wg-pub-all{color:var(--wg-text,var(--wg-accent));font-weight:600;text-decoration:none}
 .wg-pub-empty a:hover,.wg-pub-all:hover{text-decoration:underline}
 .wg-pub-all{display:inline-block;margin-top:.85rem;font-size:.85rem}
-.wg-page a.wg-pub-all{color:var(--wg-accent)}
+.wg-page a.wg-pub-all{color:var(--wg-text,var(--wg-accent))}
 
 /* Country-grid chips: always stack BELOW the name, indented to match.
    (Earlier attempt with flex + margin-left:auto produced inconsistent
@@ -1113,7 +1118,7 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .news-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .news-tag{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:999px;line-height:1.6;white-space:nowrap}
 .news-tag--cat{color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,transparent)}
-.news-tag--wg{color:var(--wg-ink,#fff)}
+.news-tag--wg{color:var(--wg-text,#fff)}
 /* News archive: a flat, readable list (hairline dividers, larger titles,
    year headings) rather than the boxed glass cards used on the home block. */
 .news-year{font-size:.9rem;font-weight:700;letter-spacing:.05em;color:var(--muted);text-transform:uppercase;margin:34px 0 0}
