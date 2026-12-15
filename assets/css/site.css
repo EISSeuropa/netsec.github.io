@@ -1661,7 +1661,7 @@ form button:disabled{opacity:.65;cursor:wait}
   box-shadow:0 4px 10px rgba(11,58,160,.32), inset 0 0 0 1.6px rgba(255,255,255,.5);
 }
 .milestone.is-early{
-  background:linear-gradient(135deg,#178a4e,#28bd6c);
+  background:linear-gradient(135deg,#11743f,#13804a);
   box-shadow:0 4px 10px rgba(23,138,78,.34), inset 0 0 0 1.6px rgba(255,255,255,.55);
 }
 .milestone.is-ghost{
@@ -2333,9 +2333,16 @@ body{padding-top:var(--whats-new-h, 0px)}
   .dark .members-filter-chip:hover{background:rgba(255,255,255,.10);color:#fff}
 }
 .members-filter-chip[aria-pressed="true"]{
-  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  background:linear-gradient(135deg,var(--accent),var(--link));
   color:#fff;border-color:transparent;
   box-shadow:var(--accent-shadow);
+}
+/* White on the dark theme's light blues measured 2.1:1, so a pressed chip
+   there takes dark ink, as the Gantt milestones do. The background is
+   restated so the dark hover rule above cannot replace it (#2247). */
+.dark .members-filter-chip[aria-pressed="true"]{
+  background:linear-gradient(135deg,var(--accent),var(--link));
+  color:#0b1220;
 }
 /* MC chip — subtle visual separator from WG chips. A thin dot before
    the label hints that it's a different axis (role, not WG). */
