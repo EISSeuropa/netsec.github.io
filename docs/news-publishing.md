@@ -230,9 +230,9 @@ describes the rest.
 | `body` | yes | `{en, fr?, de?}`. Shown in full in the archive and the RSS feed. |
 | `summary` | no | `{en, fr?, de?}`, one sentence for the home card. Without it the card shows the body's first sentence. |
 | `displayDate` | yes | `{en, fr?, de?}`, the date pill text. |
-| `type` | no | A category pill beside the date: `event`, `publication`, `announcement` or `call`. These four are translated on the FR and DE pages. Any other word still renders, title-cased. A `call` also appears in the home page's Open calls tile. |
+| `type` | no | A category pill beside the date: `event`, `publication`, `announcement` or `call`. These four are translated on the FR and DE pages. Any other word still renders, title-cased. |
 | `wg` | no | Working Group number, `1` to `4`, rendered as a WG-coloured pill such as `WG3`. |
-| `homeUntil` | no | ISO datetime. After it the item leaves the home page but stays in the archive and the RSS feed. On a `call` it drives the countdown in the Open calls tile, and a call without it shows as a rolling call. |
+| `homeUntil` | no | ISO datetime. After it the item leaves the home page but stays in the archive and the RSS feed (`withinDecay()` in `assets/js/home-news.js`). Nothing on the site counts down to it. |
 | `cta` | no | `{href, external, i18n:{en, fr?, de?}}`, a "Read more" link. `href` may be a string or a per-locale map. |
 | `social` | no | Bluesky and LinkedIn handling: omit it or set `"auto"` to offer the item for posting, `"skip"` to never post it, or `"thread:<slug>"` when a curated thread announces it instead. |
 | `image` | no | A file under the site root, such as the form's photo in `assets/images/news/`. The picture of the LinkedIn and Bluesky posts, before the event card. The site ignores it. |
