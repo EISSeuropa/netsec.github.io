@@ -686,10 +686,15 @@ a.wg-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   font-family:'Inter',sans-serif;
   font-size:.66rem;font-weight:700;letter-spacing:.04em;
   padding:3px 7px;border-radius:6px;color:#fff;
-  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  background:linear-gradient(135deg,var(--accent),var(--link));
   box-shadow:0 1px 3px rgba(0,0,0,.12);
   white-space:nowrap;
 }
+/* The fallback for a chip with no wg-N class, as on the pressed filter chip:
+   white on the light end (#0b6bcb) is 5.3:1, where #0a84ff gave 3.65:1, and
+   the dark theme's light blues take dark ink (7.3:1). Kept before the wg-N
+   rules, which win at equal specificity (#2247). */
+.dark .wg-chip{color:#0b1220}
 /* Per-WG colour for at-a-glance distinction */
 /* Solid per-WG colour (was a gradient to a lighter tint, but the light end
    dropped white text below WCAG AA on WG1/WG3). Solid matches the events,

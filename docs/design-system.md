@@ -245,6 +245,10 @@ Small pill-shaped labels:
   until v1.13.0)
 - `.wg-chip wg-1` … `wg-4` — colour-coded Working Group chips on
   member cards
+  (`--wg-N` fill, `--wg-N-ink` text). A chip without a `wg-N` class
+  falls back to the pressed filter chip's look: white on a gradient
+  from `--accent` to `--link`, with `#0b1220` text in the dark theme
+  (#2247)
 - `.grant-tag` — uppercase tag inside a grant card head
 
 ### `.eyebrow`
