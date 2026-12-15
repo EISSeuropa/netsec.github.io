@@ -62,7 +62,10 @@ jobs:
 
           if [ -n "$existing" ]; then
             gh issue edit "$existing" --repo "$REPO" --title "$title" --body-file body.md "${ms_args[@]}"
-            gh issue comment "$existing" --repo "$REPO" \
+            # GitHub sometimes answers 502 or 504 to a comment that goes through a minute
+            # later (#2352). A comment is safe to send twice, so it is retried twice.
+            comment() { for wait in 20 60 0; do gh issue comment "$@" && return 0; [ "$wait" = 0 ] && return 1; echo "::warning::gh issue comment failed, retrying in ${wait}s"; sleep "$wait"; done; }
+            comment "$existing" --repo "$REPO" \
               --body "Refreshed for $(date -u +'%B %Y'): ${count} keyword(s) left to place."
           else
             gh issue create --repo "$REPO" --title "$title" --body-file body.md \

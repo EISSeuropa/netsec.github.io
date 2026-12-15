@@ -87,7 +87,10 @@ jobs:
             "Fix: regenerate the fine-grained PAT named AUTOPR_TOKEN (Contents, Pull requests and Workflows: read and write) and paste the new value into the AUTOPR_TOKEN repository secret, under Settings then Secrets and variables then Actions. No workflow edit is needed.")
           existing=$(gh issue list --search "AUTOPR_TOKEN needs attention in:title" --state open --json number --jq '.[0].number // empty')
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --body "$body"
+            # GitHub sometimes answers 502 or 504 to a comment that goes through a minute
+            # later (#2352). A comment is safe to send twice, so it is retried twice.
+            comment() { for wait in 20 60 0; do gh issue comment "$@" && return 0; [ "$wait" = 0 ] && return 1; echo "::warning::gh issue comment failed, retrying in ${wait}s"; sleep "$wait"; done; }
+            comment "$existing" --body "$body"
           else
             gh issue create --title "$title" --body "$body" --label bug --assignee "$ASSIGNEES" \
               || gh issue create --title "$title" --body "$body" --label bug

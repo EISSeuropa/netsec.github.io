@@ -309,7 +309,10 @@ jobs:
           title="Weekly welcome did not reach every social channel"
           existing=$(gh issue list --search "${title} in:title" --state open --json number --jq '.[0].number // empty')
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --body-file /tmp/social-alert.md
+            # GitHub sometimes answers 502 or 504 to a comment that goes through a minute
+            # later (#2352). A comment is safe to send twice, so it is retried twice.
+            comment() { for wait in 20 60 0; do gh issue comment "$@" && return 0; [ "$wait" = 0 ] && return 1; echo "::warning::gh issue comment failed, retrying in ${wait}s"; sleep "$wait"; done; }
+            comment "$existing" --body-file /tmp/social-alert.md
           else
             gh issue create --title "$title" --body-file /tmp/social-alert.md --label bug --assignee "$ASSIGNEES" \
               || gh issue create --title "$title" --body-file /tmp/social-alert.md --label bug
