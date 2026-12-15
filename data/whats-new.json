@@ -1,10 +1,10 @@
 {
   "_documentation": "What's New banner — the rare site-wide announcement, used sparingly per CLAUDE.md §14. When this file has `active: true`, every page on the site renders a small dismissible banner under the beta-translation ribbon (if any) and above the page nav, until the visitor dismisses it or until the maintainer flips active back to false. Visitors who dismiss don't see it again unless `version` changes. Used for things a returning visitor would want to know about without having to read the changelog: a new section (founding contributors landed, members directory rebooted), a major new feature visible without scrolling (live ESSC programme, brand launch), or a content milestone (D1 ships, D6 ships). NOT used for: quality patches, structural refactors that don't change what visitors see, release-infrastructure changes, copy edits. The maintainer flips active true → false at most 3-4 times a year. The on-state should run no longer than 4-6 weeks before it goes back off so the banner doesn't decay into furniture.",
-  "active": true,
+  "active": false,
   "version": "essc-2027-cfp",
   "_active_since": "2026-11-15",
   "_active_until": "2026-12-15",
-  "_active_reason": "Pointing visitors at the ESSC 2027 call for papers on /essc-2027.html while it is open (closes 26 January 2027). Switch off by mid-December 2026, before the notification round (#1562).",
+  "_active_reason": "Pointing visitors at the ESSC 2027 call for papers on /essc-2027.html while it is open (closes 26 January 2027). Switched off on 15 December 2026, in the same week as the EISS site (EISSeuropa.github.io#2161).",
   "headline": {
     "en": "ESSC 2027 call is open",
     "fr": "Appel de l'ESSC 2027 ouvert",
