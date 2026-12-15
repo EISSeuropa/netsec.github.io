@@ -99,7 +99,7 @@
 .network-map-filters__summary::before{content:'';width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .18s;flex:none;margin-left:2px}
 .network-map-filters[open] .network-map-filters__summary::before{transform:rotate(45deg)}
 .network-map-filters__label{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.network-map-filters__n{font-size:.78rem;color:var(--muted);opacity:.85}
+.network-map-filters__n{font-size:.78rem;color:var(--muted)}
 .network-map-filters .network-map-controls{margin:0;padding:2px 14px 12px}
 @media (pointer:coarse){ .network-map-filters__summary{padding:13px 14px} }
 

@@ -48,11 +48,11 @@
   flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.4);
 }
 .rm-pill.shipped{
-  background:rgba(22,163,74,.12);color:#15803d;
+  background:rgba(22,163,74,.12);color:#126b34;
   border-color:rgba(22,163,74,.30);
 }
 .rm-pill.in-progress{
-  background:rgba(10,132,255,.12);color:#0a6cff;
+  background:rgba(10,132,255,.12);color:#0a58c9;
   border-color:rgba(10,132,255,.30);
 }
 .rm-pill.planned{
@@ -60,7 +60,7 @@
   border-color:rgba(99,102,241,.26);
 }
 .rm-pill.deferred{
-  background:rgba(245,158,11,.14);color:#b45309;
+  background:rgba(245,158,11,.14);color:#9a4508;
   border-color:rgba(245,158,11,.32);
 }
 .dark .rm-pill.shipped{color:#4ade80;background:rgba(22,163,74,.18)}
@@ -259,10 +259,11 @@
   color:var(--muted);font-size:.72rem;line-height:1.6;text-align:center;
 }
 .rm-nav-now{
-  padding:1px 7px;border-radius:99px;background:rgba(10,132,255,.14);color:#0a6fd6;
+  padding:1px 7px;border-radius:99px;background:rgba(10,132,255,.14);color:#0957b0;
   font-size:.64rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
 }
 .dark .rm-nav-now{color:#7dd3fc;background:rgba(10,132,255,.22)}
+.dark .rm-nav-count{color:var(--ink-2)}
 /* Jump targets clear the sticky bar as well as the header. */
 [data-rm-body] > [id]{scroll-margin-top:84px}
 
