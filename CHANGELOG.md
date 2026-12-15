@@ -166,6 +166,8 @@ maintainer-facing audience.
 #### Fixed
 
 - Initials avatars, member roles, event dates, deliverable IDs and the publications link on the Working Groups page meet WCAG 2.1 AA contrast in both themes. Text in a Working Group colour is now that colour mixed with the page's ink, and measures 4.9:1 or more. It measured as low as 1.9:1 for WG4 in light mode. The Summer School faculty initials get the same fix.
+- A pressed filter chip in the Directory meets WCAG 2.1 AA contrast in both themes. In dark mode its white label measured 2.1:1 on the light blue, and it now takes dark ink (7.6:1). In light mode the gradient ends at the link blue, for 5.9:1 at its lightest.
+- The "Delivered early" milestones on the About page's Gantt chart use a darker green, so the white label measures 5:1 in light mode. It measured 2.5:1 at the light end of the old gradient.
 - The v1.17.0 roadmap card has a French and German title and summary. The French and German strings are machine translations.
 
 ## [1.17.0] · 2026-12-08 — The first policy brief and the news form
