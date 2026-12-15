@@ -30,7 +30,8 @@ schema):
   events.json            tzid present, non-empty events list, every
                          event has start/end/status/eventType/cardTitle
                          (the home banner and calendar builder read all
-                         five).
+                         five), and an event with no indicoEventId and
+                         no venue in location is TENTATIVE.
   roadmap-progress.json  non-empty milestones map, every entry carries
                          integer closed/total and a state string.
   year-review.json       non-empty editions list, every edition has a
@@ -256,6 +257,10 @@ def check_mc_members(data) -> list:
     return errs
 
 
+# Location values that name no venue.
+VENUE_PLACEHOLDERS = {"to be confirmed", "tbc", "tba", "to be announced"}
+
+
 def check_events(data) -> list:
     errs: list = []
     if not isinstance(data, dict):
@@ -281,6 +286,19 @@ def check_events(data) -> list:
         if ch is not None and ch not in ("joint", "standalone"):
             errs.append(
                 f"{ctx}: 'coHost' must be 'joint' or 'standalone' (or absent), got {ch!r}"
+            )
+        # An event with neither an Indico page nor a venue is not settled
+        # enough to show as confirmed (#1941). sync-indico.py writes "To be
+        # confirmed" when Indico has no venue, which counts as none. "Online"
+        # is a venue.
+        venue = str(ev.get("location") or "").strip()
+        if venue.lower() in VENUE_PLACEHOLDERS:
+            venue = ""
+        status = str(ev.get("status") or "")
+        if not ev.get("indicoEventId") and not venue and status.upper() != "TENTATIVE":
+            errs.append(
+                f"{ctx}: no 'indicoEventId' and no 'location', so 'status' must be "
+                f"TENTATIVE, got {status!r}"
             )
     return errs
 

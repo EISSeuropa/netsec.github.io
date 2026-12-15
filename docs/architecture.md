@@ -816,7 +816,10 @@ routes, whichever comes first:
   JSON-LD carries no `eventStatus`. Once the Indico event exists, add its
   `indicoEventId` to the same entry and set `status` to `CONFIRMED`, so
   the sync updates it instead of appending a second one. Step 4 above
-  still applies: no entry before the dates are firm.
+  still applies: no entry before the dates are firm. An entry with no
+  `indicoEventId` and no venue in `location` ("To be confirmed" counts as
+  none) must stay `TENTATIVE`: `scripts/check-data-shape.py` fails
+  otherwise (#1941).
 - **A call for papers opens.** Add a news item with `type: "call"` and a
   `homeUntil` on the closing date (see `docs/news-publishing.md`). It shows
   among the home news cards and leaves the home page after that day.
