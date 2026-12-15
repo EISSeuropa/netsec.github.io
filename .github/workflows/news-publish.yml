@@ -89,7 +89,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SENDER: ${{ github.event.sender.login }}
         run: |
-          gh issue comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" --body \
+          # GitHub sometimes answers 502 or 504 to a comment that goes through a minute
+          # later (#2352). A comment is safe to send twice, so it is retried twice.
+          comment() { for wait in 20 60 0; do gh issue comment "$@" && return 0; [ "$wait" = 0 ] && return 1; echo "::warning::gh issue comment failed, retrying in ${wait}s"; sleep "$wait"; done; }
+          comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" --body \
             "@$SENDER applied \`news\`, but only the accounts in the NEWS_PUBLISHERS repository variable can publish. Nothing was published. A publisher can remove and re-apply the label."
 
       - name: Check out repository
@@ -206,4 +209,7 @@ jobs:
           else
             body="@$SENDER the run that turns this issue into a news PR failed, so nothing was published. The maintainer has been notified. The run: $RUN_URL"
           fi
-          gh issue comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" --body "$body"
+          # GitHub sometimes answers 502 or 504 to a comment that goes through a minute
+          # later (#2352). A comment is safe to send twice, so it is retried twice.
+          comment() { for wait in 20 60 0; do gh issue comment "$@" && return 0; [ "$wait" = 0 ] && return 1; echo "::warning::gh issue comment failed, retrying in ${wait}s"; sleep "$wait"; done; }
+          comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" --body "$body"

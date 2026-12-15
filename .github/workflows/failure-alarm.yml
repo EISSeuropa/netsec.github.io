@@ -164,7 +164,10 @@ jobs:
                 echo "Already on #$existing: $RUN_URL"
                 continue
               fi
-              gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" \
+              # GitHub sometimes answers 502 or 504 to a comment that goes through a minute
+              # later (#2352). A comment is safe to send twice, so it is retried twice.
+              comment() { for wait in 20 60 0; do gh issue comment "$@" && return 0; [ "$wait" = 0 ] && return 1; echo "::warning::gh issue comment failed, retrying in ${wait}s"; sleep "$wait"; done; }
+              comment "$existing" --repo "$GITHUB_REPOSITORY" \
                 --body "Failed again: ${RUN_URL} (attempt ${RUN_ATTEMPT}, started ${RUN_STARTED})."
               echo "Threaded onto existing issue #$existing"
             else
