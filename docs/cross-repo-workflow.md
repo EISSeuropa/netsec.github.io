@@ -47,7 +47,7 @@ decoupled from the producer's bio schema and URL scheme.
 | Direction | Contract | Produced by | Consumed by |
 | --- | --- | --- | --- |
 | Anthology author → NetSec profile | `directory-index.json` (NetSec site root) | `scripts/build-directory-index.py` | the EISS Anthology |
-| NetSec profile → Anthology author | `authors-index.json` (EISS `data/`) | EISS Anthology build | the NetSec profile page |
+| NetSec profile → Anthology author | `authors-index.json` (EISS `data/`) | EISS Anthology build | the NetSec profile page and the ESSC programme speaker names |
 
 Both indexes carry, per person: the display name, the `name_key`, an
 `aliases` array, and the absolute `url` to that person's page on the
@@ -70,6 +70,13 @@ consumption is the same posture the ESSC programme already uses for
 `anthology-index.json`, and it keeps the static, drift-gated profile pages a
 pure function of local data. See
 [`profile-pages.md`](./profile-pages.md) for the page side.
+
+The ESSC programme (`assets/js/essc-programme.js`) fetches the same file
+and matches every speaker, chair and discussant by name key. A speaker who
+is not a NetSec member gets their name linked to the Anthology author page.
+A member keeps the member card on the name and gets a book glyph after it
+that links to the Anthology page. A name with no match stays plain text, and
+a failed fetch leaves the programme as it was.
 
 ### The prize-winner mirror
 
