@@ -158,6 +158,7 @@ maintainer-facing audience.
 
 #### Changed
 
+- The Events block on the home page shows the next three events, soonest first, as the News block shows three items. Later events are on the Events page, linked under the block (#1295).
 - The 2027 Training School and the 2027 European Security Studies Conference in Belgrade are confirmed, and the Training School edition card shows a cohort of 15 funded participants.
 - The default social card, shown when a NetSec page other than the Directory or an event page is shared, has a new layout: a flat light ground, "Net" and "Sec" in EU blue, and a footer with a one-line description, the COST logo and the EU emblem. The topic chips and the gradient lettering are removed.
 - The Virtual Mobility card on the Grants page says the grant now opens through specific calls, with the first call in January 2027, and asks applicants to wait until then. The e-COST apply button is removed from that card. The French and German text is a machine translation.

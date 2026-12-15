@@ -43,6 +43,19 @@ def test_ended_event_is_dropped_and_upcoming_sorted_soonest_first():
     assert [e["uid"] for e in upcoming] == ["soon@x", "late@x"] and recent == []
 
 
+def test_home_shows_at_most_home_max_soonest_first():
+    data = _data(*[_ev(f"e{i}@x", f"2027-0{i}-10T09:00", f"2027-0{i}-11T18:00") for i in (5, 2, 4, 3, 1)])
+    upcoming, _ = mod.select(data, NOW)
+    assert [e["uid"] for e in upcoming] == ["e1@x", "e2@x", "e3@x"][: mod.HOME_MAX]
+    assert len(upcoming) == mod.HOME_MAX == 3
+
+
+def test_home_max_matches_home_events_js():
+    js = (REPO / "assets" / "js" / "home-events.js").read_text(encoding="utf-8")
+    m = re.search(r"const HOME_MAX = (\d+);", js)
+    assert m and int(m.group(1)) == mod.HOME_MAX
+
+
 def test_end_is_read_in_the_events_own_zone():
     # 23:30 in Istanbul is 20:30 UTC, already past a 21:00 UTC now.
     now = datetime(2026, 9, 13, 21, 0, tzinfo=timezone.utc)
