@@ -165,6 +165,7 @@ maintainer-facing audience.
 
 #### Fixed
 
+- Every English, French and German page passes the axe-core colour-contrast check in both themes, from 359 failing elements on the English pages. The fixes darken small text on tinted pills in light mode (roadmap status pills, STSM badges, the Member spotlight badge, programme labels, the ESSC prize label), give the Working Groups "claim" link full opacity in a readable colour, and lighten the roundtable label, the press kit's Do and Don't headings and the filter counts in dark mode. The Working Groups page's "Network Map" button had blue text on its blue fill (2.05:1) and is white again.
 - Initials avatars, member roles, event dates, deliverable IDs and the publications link on the Working Groups page meet WCAG 2.1 AA contrast in both themes. Text in a Working Group colour is now that colour mixed with the page's ink, and measures 4.9:1 or more. It measured as low as 1.9:1 for WG4 in light mode. The Summer School faculty initials get the same fix.
 - A pressed filter chip in the Directory meets WCAG 2.1 AA contrast in both themes. In dark mode its white label measured 2.1:1 on the light blue, and it now takes dark ink (7.6:1). In light mode the gradient ends at the link blue, for 5.9:1 at its lightest.
 - The "Delivered early" milestones on the About page's Gantt chart use a darker green, so the white label measures 5:1 in light mode. It measured 2.5:1 at the light end of the old gradient.
