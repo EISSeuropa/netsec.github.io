@@ -3794,6 +3794,27 @@ main:has(.ecs-nav) [id]{scroll-margin-top:56px}
   border-bottom-color:var(--accent-2);
   opacity:1;
 }
+/* Book glyph after a member speaker's name, linking to their EISS
+   Anthology author page. The name itself opens the member card. */
+.programme-person-anthology{
+  display:inline-flex;
+  align-items:center;
+  margin-left:.25em;
+  color:var(--link);
+  vertical-align:baseline;
+}
+.programme-person-anthology svg{
+  width:.85em;
+  height:.85em;
+  display:block;
+}
+.programme-person-anthology:hover{opacity:1;color:var(--accent-2)}
+.programme-person-anthology::after{content:none}
+.programme-person-anthology:focus-visible{
+  outline:2px solid var(--accent-2);
+  outline-offset:2px;
+  border-radius:2px;
+}
 
 /* ESSC member preview card — opened via the Popover API when a
    reader hovers a speaker name that resolves to a NetSec member.

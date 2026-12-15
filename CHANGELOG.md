@@ -155,6 +155,7 @@ maintainer-facing audience.
 #### Added
 
 - The events calendar lists the Management Committee meeting on 10 September 2027 (online), from the approved Work and Budget Plan for Grant Period 2. The French and German card text is a machine translation.
+- Speaker, chair and discussant names in the ESSC programme link to their EISS Anthology author page when one exists. A NetSec member's name still opens the member card, and a book icon after it links to the Anthology page. In the 2026 programme, 133 of 140 names link. The French and German link labels are machine translations.
 
 #### Changed
 

@@ -55,6 +55,7 @@
       hideAbstract: 'Hide abstract',
       published: 'Published',
       publishedAria: 'Read the published version in the EISS Anthology (opens in a new tab)',
+      authorAria: '{name} in the EISS Anthology (opens in a new tab)',
       prize: 'European Security Studies Prize',
       prizeAria: 'Winner of the European Security Studies Prize, an EISS and Journal of Strategic Studies initiative for the best paper by an early-career researcher',
       anthologyTitle: 'Published in the EISS Anthology',
@@ -93,6 +94,7 @@
       hideAbstract: 'Masquer le résumé',
       published: 'Publié',
       publishedAria: 'Lire la version publiée dans l’Anthologie de l’EISS (ouvre dans un nouvel onglet)',
+      authorAria: '{name} dans l’Anthologie de l’EISS (ouvre dans un nouvel onglet)',
       prize: 'Prix européen des études de sécurité',
       prizeAria: 'Lauréat du Prix européen des études de sécurité, une initiative de l’EISS et du Journal of Strategic Studies récompensant le meilleur article d’un·e chercheur·euse en début de carrière',
       anthologyTitle: 'Publié dans l’Anthologie de l’EISS',
@@ -131,6 +133,7 @@
       hideAbstract: 'Zusammenfassung ausblenden',
       published: 'Veröffentlicht',
       publishedAria: 'Die veröffentlichte Fassung in der EISS-Anthologie lesen (öffnet in neuem Tab)',
+      authorAria: '{name} in der EISS-Anthologie (öffnet in neuem Tab)',
       prize: 'Europäischer Preis für Sicherheitsstudien',
       prizeAria: 'Ausgezeichnet mit dem Europäischen Preis für Sicherheitsstudien, einer Initiative von EISS und Journal of Strategic Studies für die beste Arbeit einer Nachwuchsforscherin oder eines Nachwuchsforschers',
       anthologyTitle: 'Veröffentlicht in der EISS-Anthologie',
@@ -330,6 +333,31 @@
     return map;
   }
 
+  // ── EISS Anthology author pages ───────────────────────────────
+  // EISS publishes data/authors-index.json: one record per Anthology
+  // author { name, name_key, aliases, url, paper_count }, where name_key
+  // is "given surname" from sync-bios.py::name_key(). The member profile
+  // pages match against the same file (docs/profile-pages.md). Keys are
+  // rewritten to this file's "given|surname" form so nameKey() output
+  // looks them up directly.
+  const AUTHORS_INDEX_URL = 'https://eiss-europa.com/data/authors-index.json';
+
+  function buildAuthorLookup(index) {
+    const map = new Map();
+    const toKey = (k) => {
+      const parts = String(k || '').trim().split(/\s+/).filter(Boolean);
+      return parts.length >= 2 ? parts[0] + '|' + parts[parts.length - 1] : null;
+    };
+    for (const a of (index && Array.isArray(index.authors) ? index.authors : [])) {
+      if (!a || !a.url) continue;
+      for (const raw of [a.name_key].concat(a.aliases || [])) {
+        const k = toKey(raw);
+        if (k && !map.has(k)) map.set(k, a.url);
+      }
+    }
+    return map;
+  }
+
   function buildMemberLookup(bios) {
     // One member can be reachable under several keys: the canonical
     // name on the bios entry plus any optional `name_aliases` (covers
@@ -381,6 +409,15 @@
     if (res.ok) anthologyLookup = buildAnthologyLookup(await res.json(), PROG_YEAR);
   } catch (err) {
     console.warn('anthology-index.json fetch failed; published markers disabled:', err);
+  }
+  // EISS Anthology author lookup (best-effort, runtime). On any failure
+  // speaker names render exactly as before.
+  let authorLookup = new Map();
+  try {
+    const res = await fetch(AUTHORS_INDEX_URL, { cache: 'no-cache' });
+    if (res.ok) authorLookup = buildAuthorLookup(await res.json());
+  } catch (err) {
+    console.warn('authors-index.json fetch failed; Anthology author links disabled:', err);
   }
   // Names we couldn't match — surfaced via console.debug after render
   // so near-misses (typos, name-order flips, missing aliases) show up
@@ -918,6 +955,17 @@
     return people.length ? renderPeople(people, null) : null;
   }
 
+  // Book glyph linking a member speaker to their EISS Anthology page.
+  function anthologyGlyph(url, label) {
+    const a = el('a', {
+      class: 'programme-person-anthology',
+      href: url, target: '_blank', rel: 'noopener',
+      title: label, 'aria-label': label,
+    });
+    a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>';
+    return a;
+  }
+
   function renderPeople(people, label) {
     const node = el('p', { class: 'programme-people' });
     if (label) node.appendChild(el('span', { class: 'programme-people-label' }, label + ': '));
@@ -930,8 +978,14 @@
       if (i > 0) node.appendChild(document.createTextNode(', '));
       const k = nameKey(p.name);
       const member = k && memberLookup.get(k);
+      const authorUrl = k && authorLookup.get(k);
+      const authorLabel = authorUrl ? t.authorAria.replace('{name}', p.name) : null;
       if (k && !member) unmatchedSpeakers.add(p.name);
       let nameNode;
+      // A member's name keeps the member card, so their Anthology page
+      // gets a small book glyph after the name. Anyone else with an
+      // Anthology page has the name itself link there.
+      let anthologyNode = null;
       if (member) {
         // The anchor is a real link to /people.html#<slug>. Hover and
         // focus open the preview card; left-click also opens it
@@ -947,11 +1001,19 @@
         nameNode.addEventListener('mouseleave', hideMemberCardSoon);
         nameNode.addEventListener('focus',      () => showMemberCard(nameNode, member));
         nameNode.addEventListener('blur',       hideMemberCardSoon);
+        if (authorUrl) anthologyNode = anthologyGlyph(authorUrl, authorLabel);
+      } else if (authorUrl) {
+        nameNode = el('a', {
+          class: 'name',
+          href: authorUrl, target: '_blank', rel: 'noopener',
+          title: authorLabel,
+        }, p.name);
       } else {
         nameNode = el('span', { class: 'name' }, p.name || '—');
       }
       node.appendChild(el('span', { class: 'programme-person' + (markSpeakers && p.speaker ? ' is-speaker' : '') },
         nameNode,
+        anthologyNode,
         (markSpeakers && p.speaker) ? micIcon() : null,
         p.affiliation ? el('span', { class: 'aff' }, ' (' + p.affiliation + ')') : null,
       ));
