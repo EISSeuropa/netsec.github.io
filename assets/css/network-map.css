@@ -17,8 +17,8 @@
 .network-map-masthead h1{font-family:'Lexend','Inter',sans-serif;font-size:clamp(1.6rem,3.4vw,2.4rem);margin:0;color:var(--ink);letter-spacing:-.02em}
 .network-map-proto-pill{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 11px;border-radius:999px;background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.45);color:#8a5a00}
 .dark .network-map-proto-pill{color:#ffd489}
-.network-map-lede{color:var(--muted);max-width:74ch;margin:0 0 18px;font-size:.98rem}
-.network-map-lede a{color:var(--link)}
+.network-map-lede{color:var(--ink-2);max-width:74ch;margin:0 0 18px;font-size:.98rem}
+.network-map-lede a{color:var(--accent)}
 /* The statistics sit under the map now, not above it: six tiles cost 70px on a
    desktop and 229px on a phone, and they were the last thing between a visitor
    and the thing they came for. */
