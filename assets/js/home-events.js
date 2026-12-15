@@ -142,6 +142,9 @@
    * the fallback when the data omits it.
    */
   const DEFAULT_TZID = 'Europe/Stockholm';
+  // The home block shows at most this many upcoming events (#1295). Same as
+  // HOME_MAX in scripts/render-event-fallback.py, which its tests check.
+  const HOME_MAX = 3;
   let TZID = DEFAULT_TZID;
 
   /**
@@ -561,6 +564,8 @@
     // off on its own: keep only events whose end is still ahead (or happening
     // now), soonest first. Past events stay in events.json for the calendar
     // feed; they simply stop rendering here once concluded.
+    // At most HOME_MAX of them, as the home News block does; the rest are on
+    // /events.html, linked under the block (#1295).
     const nowMs = Date.now();
     const events = (Array.isArray(data && data.events) ? data.events : [])
       .filter(ev => {
@@ -571,7 +576,8 @@
         const ad = zonedTimeToUTC(a.start, a.tzid || TZID);
         const bd = zonedTimeToUTC(b.start, b.tzid || TZID);
         return (ad ? ad.getTime() : 0) - (bd ? bd.getTime() : 0);
-      });
+      })
+      .slice(0, HOME_MAX);
     // Render off-DOM first, then swap to avoid a flash.
     const frag = document.createDocumentFragment();
     if (!events.length) {

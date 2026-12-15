@@ -86,6 +86,12 @@ def _when(ev: dict, field: str, default_tz: str) -> datetime | None:
     return datetime.fromisoformat(stamp).replace(tzinfo=zone).astimezone(timezone.utc)
 
 
+# The home block shows at most this many upcoming events, soonest first. The
+# rest are on /events.html, linked under the block (#1295). Same as HOME_MAX in
+# home-events.js, which the tests check.
+HOME_MAX = 3
+
+
 def select(data: dict, now: datetime) -> tuple[list[dict], list[dict]]:
     """(upcoming, recent). Mirrors renderHomeEvents: an event whose end is
     unknown counts as upcoming, and `recent` is only filled when nothing is."""
@@ -94,7 +100,7 @@ def select(data: dict, now: datetime) -> tuple[list[dict], list[dict]]:
     upcoming = [ev for ev in events if (_when(ev, "end", tz) or now) >= now]
     upcoming.sort(key=lambda ev: _when(ev, "start", tz) or now)
     if upcoming:
-        return upcoming, []
+        return upcoming[:HOME_MAX], []
     ended = [ev for ev in events if _when(ev, "end", tz)]
     ended.sort(key=lambda ev: _when(ev, "end", tz), reverse=True)
     return [], ended[:2]
