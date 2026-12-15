@@ -162,6 +162,7 @@ maintainer-facing audience.
 - The default social card, shown when a NetSec page other than the Directory or an event page is shared, has a new layout: a flat light ground, "Net" and "Sec" in EU blue, and a footer with a one-line description, the COST logo and the EU emblem. The topic chips and the gradient lettering are removed.
 - The Virtual Mobility card on the Grants page says the grant now opens through specific calls, with the first call in January 2027, and asks applicants to wait until then. The e-COST apply button is removed from that card. The French and German text is a machine translation.
 - The site-wide banner pointing to the ESSC 2027 call for papers is switched off. The call stays open on the conference page until 26 January 2027.
+- The accessibility statement (v1.7) records the contrast check of 15 December 2026: axe-core and a pixel-level check on all 72 page-locales in both themes, the 359 elements and eight further places corrected, and no open contrast failure. The French and German text is a machine translation.
 
 #### Fixed
 
