@@ -183,15 +183,15 @@
     "press-kit.html": {
       "fr": {
         "file": "press-kit.fr.html",
-        "source_sha1": "6f3bd80f3f909ba09ef4c90215fc2f689da354ca",
-        "translated_on": "2026-11-15",
+        "source_sha1": "7ecd3a4834843f1a74c73950e6fc6896dea17427",
+        "translated_on": "2026-12-15",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "press-kit.de.html",
-        "source_sha1": "6f3bd80f3f909ba09ef4c90215fc2f689da354ca",
-        "translated_on": "2026-11-15",
+        "source_sha1": "7ecd3a4834843f1a74c73950e6fc6896dea17427",
+        "translated_on": "2026-12-15",
         "status": "beta",
         "reviewed_by": null
       }
