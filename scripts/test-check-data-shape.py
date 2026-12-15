@@ -58,6 +58,7 @@ def valid_events():
                 "status": "confirmed",
                 "eventType": "conference",
                 "cardTitle": {"en": "ESSC 2026", "fr": "ESSC 2026", "de": "ESSC 2026"},
+                "location": "Stockholm University, Sweden",
             }
         ],
     }
@@ -216,6 +217,40 @@ def test_mc_members_empty():
 
 def test_events_valid():
     assert mod.check_events(valid_events()) == []
+
+
+def _no_venue_no_indico(status, location=None):
+    data = valid_events()
+    ev = data["events"][0]
+    ev["status"] = status
+    del ev["location"]
+    if location is not None:
+        ev["location"] = location
+    return mod.check_events(data)
+
+
+def test_events_no_venue_no_indico_must_be_tentative():
+    assert any("must be TENTATIVE" in e for e in _no_venue_no_indico("CONFIRMED"))
+
+
+def test_events_no_venue_no_indico_tentative_passes():
+    assert _no_venue_no_indico("TENTATIVE") == []
+    assert _no_venue_no_indico("tentative") == []
+
+
+def test_events_placeholder_location_is_no_venue():
+    assert any("must be TENTATIVE" in e for e in _no_venue_no_indico("CONFIRMED", "To be confirmed"))
+
+
+def test_events_online_is_a_venue():
+    assert _no_venue_no_indico("CONFIRMED", "Online") == []
+
+
+def test_events_indico_id_without_venue_passes():
+    data = valid_events()
+    del data["events"][0]["location"]
+    data["events"][0]["indicoEventId"] = 22
+    assert mod.check_events(data) == []
 
 
 def test_events_missing_card_title():
