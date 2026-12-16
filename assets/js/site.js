@@ -1737,8 +1737,14 @@
     }
   }
 
+  // Compares the parsed origin: a prefix test on the string would also
+  // match a host such as eiss-europa.com.example.org.
   function isSisterHit(hit) {
-    return String(hit.url || '').indexOf(SISTER_ORIGIN) === 0;
+    try {
+      return new URL(String(hit.url || ''), window.location.href).origin === SISTER_ORIGIN;
+    } catch (e) {
+      return false;
+    }
   }
 
   // ── Build the overlay DOM (once, on first open) ──────────────
