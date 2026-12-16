@@ -1541,6 +1541,8 @@
       filterAll: 'All',
       filterPages: 'Pages',
       filterPeople: 'People',
+      fromSister: 'From eiss-europa.com',
+      partial: (words) => `No page has all of these words. Showing pages with: ${words}.`,
     },
     fr: {
       placeholder: 'Rechercher sur le site…',
@@ -1558,6 +1560,8 @@
       filterAll: 'Tout',
       filterPages: 'Pages',
       filterPeople: 'Personnes',
+      fromSister: 'Sur eiss-europa.com',
+      partial: (words) => `Aucune page ne contient tous ces mots. Pages contenant : ${words}.`,
     },
     de: {
       placeholder: 'Website durchsuchen…',
@@ -1575,6 +1579,8 @@
       filterAll: 'Alle',
       filterPages: 'Seiten',
       filterPeople: 'Personen',
+      fromSister: 'Auf eiss-europa.com',
+      partial: (words) => `Keine Seite enthält alle diese Wörter. Seiten mit: ${words}.`,
     },
   };
 
@@ -1636,6 +1642,16 @@
   let allHits = [];              // Every hit from the last search, unfiltered
   let currentQuery = '';         // Kept so a chip can re-render without a re-query
   let activeFilter = 'all';      // 'all' | 'page' | 'bio'
+  let sisterHits = [];           // eiss-europa.com hits of the last search (#2392)
+  let partialWords = null;       // words matched when no page had them all (#2393)
+  let matcher = null;            // synonym matcher (#2394), null if unavailable
+
+  // The sister site (#2392, #2394). Its Pagefind index is merged when both
+  // sites run the same Pagefind version, and its synonym list expands
+  // queries. Both are optional: search works without them.
+  const SISTER = 'https://eiss-europa.com/';
+  const SISTER_ORIGIN = 'https://eiss-europa.com';
+  const SISTER_MAX = 3;
 
   // Last error from Pagefind, surfaced in the overlay's meta line
   // alongside the user-facing message so a maintainer reading over
@@ -1663,6 +1679,7 @@
         // on the anchored section AND sees the matched word
         // highlighted in yellow.
         await mod.options({ highlightParam: 'pagefind-highlight' });
+        await Promise.all([mergeSister(mod), loadVocabulary()]);
         pagefind = mod;
         return mod;
       } catch (e) {
@@ -1673,6 +1690,67 @@
       }
     })();
     return pagefindPromise;
+  }
+
+  // ── Sister index and synonyms (#2392, #2394) ─────────────────
+  function fetchJson(url) {
+    return fetch(url, { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+  }
+
+  // Merge eiss-europa.com's index only when both entry files report the
+  // same Pagefind version: indexes from different versions may not read
+  // each other. EISS's weekly link check alerts when they differ.
+  async function mergeSister(mod) {
+    if (typeof mod.mergeIndex !== 'function') return;
+    try {
+      const [own, other] = await Promise.all([
+        fetchJson('/pagefind/pagefind-entry.json'),
+        fetchJson(SISTER + 'pagefind/pagefind-entry.json'),
+      ]);
+      if (!own || !other || own.version !== other.version) return;
+      await mod.mergeIndex(SISTER + 'pagefind/');
+    } catch (e) {
+      console.warn('Search: eiss-europa.com results unavailable', e);
+    }
+  }
+
+  // The expansion code (assets/js/search-expand.js, identical to EISS's
+  // copy) loads with the index, so pages that never search never fetch it.
+  function loadExpandModule() {
+    if (window.EissSearchExpand) return Promise.resolve(window.EissSearchExpand);
+    return new Promise((resolve) => {
+      const el = document.createElement('script');
+      el.src = '/assets/js/search-expand.js';
+      el.onload = () => resolve(window.EissSearchExpand || null);
+      el.onerror = () => resolve(null);
+      document.head.appendChild(el);
+    });
+  }
+
+  async function loadVocabulary() {
+    const [X, vocab] = await Promise.all([
+      loadExpandModule(),
+      fetchJson(SISTER + 'data/search-synonyms.json'),
+    ]);
+    if (X && vocab) matcher = X.buildMatcher(vocab);
+  }
+
+  // A person can have two pages on eiss-europa.com (a profile and a
+  // search stub). One line each in the group is enough.
+  function uniqueTitles(hits) {
+    const seen = new Set();
+    return hits.filter((h) => {
+      const key = String((h.meta && h.meta.title) || h.url).toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
+
+  function isSisterHit(hit) {
+    return String(hit.url || '').indexOf(SISTER_ORIGIN) === 0;
   }
 
   // ── Build the overlay DOM (once, on first open) ──────────────
@@ -1738,7 +1816,7 @@
         !e.target.closest('[data-search-filter]')
       ) {
         e.preventDefault();
-        const a = list.children[activeIndex]?.querySelector('a');
+        const a = optionsOf(list)[activeIndex]?.querySelector('a');
         if (a) a.click();
       }
     });
@@ -1781,6 +1859,8 @@
     activeIndex = -1;
     currentResults = [];
     allHits = [];
+    sisterHits = [];
+    partialWords = null;
     currentQuery = query;
     // Every query starts from All. Carrying a filter across queries would let
     // a chip pressed two searches ago silently hide the new results, and the
@@ -1812,10 +1892,40 @@
       // is interpreted as "filter by a `language` metadata field
       // on each page", which we never set, so it threw / returned
       // nothing. Empty options is correct.
-      const search = await pf.search(query);
-      // search.results is a Promise array of hit handles. Resolve
-      // the first ~12 — Pagefind returns ranked results lazily.
-      const hits = await Promise.all(search.results.slice(0, 12).map((r) => r.data()));
+      // The query, and its synonym variants (#2394), merged by page.
+      const X = window.EissSearchExpand;
+      const variants = matcher ? X.expand(query, matcher).variants : [];
+      const searches = await Promise.all([query].concat(variants).map((q) => pf.search(q)));
+      const ranked = X ? X.mergeResults(searches.map((s) => s.results)) : searches[0].results;
+      // A newer keystroke may have superseded this query.
+      if (currentQuery !== query) return;
+      // Resolve the first ~24 hits, Pagefind returns ranked results
+      // lazily. This site's hits come first, the sister site's after.
+      let data = await Promise.all(ranked.slice(0, 24).map((r) => r.data()));
+      let hits = data.filter((h) => !isSisterHit(h));
+      let sister = data.filter(isSisterHit);
+      // No page on this site has every word: each word on its own, pages
+      // with more of the words first (#2393). The sister site's full
+      // matches stay when it has some.
+      let matched = null;
+      if (!hits.length && X) {
+        const words = X.partialTerms(query);
+        if (words.length) {
+          const perWord = await Promise.all(words.map((w) => pf.search(w)));
+          const partial = X.mergeResults(perWord.map((s) => s.results), true);
+          data = await Promise.all(partial.slice(0, 24).map((r) => r.data()));
+          hits = data.filter((h) => !isSisterHit(h));
+          const fromPartial = !sister.length;
+          if (fromPartial) sister = data.filter(isSisterHit);
+          if (hits.length || (fromPartial && sister.length)) {
+            matched = words.filter((w, i) => perWord[i].results.length);
+          }
+        }
+      }
+      if (currentQuery !== query) return;
+      hits = hits.slice(0, 12);
+      sisterHits = uniqueTitles(sister).slice(0, SISTER_MAX);
+      partialWords = matched && matched.length ? matched : null;
       allHits = hits;
       renderResults(hits, query);
     } catch (e) {
@@ -1866,7 +1976,7 @@
     const list = overlay.querySelector('.search-results');
     const input = overlay.querySelector('.search-input');
 
-    if (hits.length === 0) {
+    if (hits.length === 0 && sisterHits.length === 0) {
       meta.textContent = `${t.noResults} "${query}"`;
       list.innerHTML = '';
       input.setAttribute('aria-expanded', 'false');
@@ -1882,11 +1992,26 @@
       ? hits
       : hits.filter((hit) => isBioHit(hit) === (activeFilter === 'bio'));
 
-    currentResults = shown;
-    meta.textContent = t.resultsCount(shown.length);
+    // The sister site's hits show under All only, as their own group of
+    // the listbox. The keyboard order stays one list (#2392).
+    const sister = activeFilter === 'all' ? sisterHits : [];
+    currentResults = shown.concat(sister);
+    const count = t.resultsCount(currentResults.length);
+    meta.textContent = partialWords ? `${t.partial(partialWords.join(', '))} ${count}` : count;
     input.setAttribute('aria-expanded', 'true');
 
-    list.innerHTML = shown.map((hit, i) => renderHit(hit, i)).join('');
+    list.innerHTML = shown.map((hit, i) => renderHit(hit, i)).join('') +
+      (sister.length
+        ? `<li role="group" class="search-group" aria-labelledby="search-group-sister">
+             <span class="search-group-label" id="search-group-sister">${escapeHtml(t.fromSister)}</span>
+             <ul role="none" class="search-group-list">${sister.map((hit, i) => renderPageHit(hit, shown.length + i)).join('')}</ul>
+           </li>`
+        : '');
+  }
+
+  // The listbox options in keyboard order, inside the sister group too.
+  function optionsOf(list) {
+    return list.querySelectorAll('[role="option"]');
   }
 
   // Per-hit renderer. Directory bio hits get a richer card with the
@@ -1903,7 +2028,9 @@
     // Pagefind populates meta.title from the page's <title>; the
     // section heading comes via sub_results[0].title if the hit
     // matched within an anchored sub-section.
-    const title = escapeHtml(hit.meta.title || hit.url);
+    // eiss-europa.com titles end in " — EISS", which the group label says.
+    const raw = hit.meta.title || hit.url;
+    const title = escapeHtml(isSisterHit(hit) ? raw.replace(/\s+[—|]\s+EISS$/, '') : raw);
     const sub = hit.sub_results && hit.sub_results[0];
     const heading = sub ? escapeHtml(sub.title) : '';
     const url = sub ? sub.url : hit.url;
@@ -2003,7 +2130,7 @@
 
   function moveActive(delta) {
     const list = overlay.querySelector('.search-results');
-    const items = list.children;
+    const items = optionsOf(list);
     if (items.length === 0) return;
     activeIndex = (activeIndex + delta + items.length) % items.length;
     for (let i = 0; i < items.length; i++) {

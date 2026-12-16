@@ -193,6 +193,19 @@ flowchart TD
   name and filterable by WG. Both syncs regenerate the stubs, and
   `data-shape-check.yml` fails on any drift, so a member added or
   moved between WGs never silently drops out of search (#1218, #1428).
+- **Cross-site search** (v1.18.0). On first open the search also
+  merges the eiss-europa.com Pagefind index (`mergeIndex`), when both
+  `pagefind-entry.json` files report the same Pagefind version, and
+  shows up to three eiss-europa.com results in their own group under
+  the label "From eiss-europa.com", after this site's results (#2392).
+  A query is also run in its synonym variants from the shared
+  trilingual list on eiss-europa.com (`dissuasion` finds deterrence
+  pages), with the merging code in `assets/js/search-expand.js`, an
+  identical copy of the EISS file (#2394). When no page on this site
+  holds every word, each word is searched on its own and pages holding
+  more of the words rank first, under a line naming the words matched
+  (#2393). Each of these steps is optional: if eiss-europa.com cannot
+  be reached, search runs on this site's index alone.
 
 ### Operator-facing
 

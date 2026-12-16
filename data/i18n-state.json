@@ -103,15 +103,15 @@
     "privacy.html": {
       "fr": {
         "file": "privacy.fr.html",
-        "source_sha1": "17d1800e04f52ef904dfb13fd656c3c957ec7602",
-        "translated_on": "2026-11-15",
+        "source_sha1": "0ccc30c9fa29c7f7c6bec74a3a37531efc2b2e32",
+        "translated_on": "2026-12-16",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "privacy.de.html",
-        "source_sha1": "17d1800e04f52ef904dfb13fd656c3c957ec7602",
-        "translated_on": "2026-11-15",
+        "source_sha1": "0ccc30c9fa29c7f7c6bec74a3a37531efc2b2e32",
+        "translated_on": "2026-12-16",
         "status": "beta",
         "reviewed_by": null
       }

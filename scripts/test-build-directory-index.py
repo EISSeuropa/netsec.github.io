@@ -27,9 +27,17 @@ def test_output_is_valid_json_with_expected_shape():
     assert INDEX["source"].endswith("/data/bios.json")
     for m in INDEX["members"]:
         assert set(m) >= {"name", "name_key", "aliases", "slug", "url", "orcid",
-                          "role", "affiliation", "photo"}
+                          "role", "affiliation", "photo", "keywords"}
         assert m["name"] and m["slug"]
         assert isinstance(m["aliases"], list)
+
+
+def test_keywords_are_a_list_of_non_empty_strings():
+    # EISS embeds these for the paper pages (#2395). [] when a member has none.
+    for m in INDEX["members"]:
+        assert isinstance(m["keywords"], list)
+        assert all(isinstance(k, str) and k.strip() for k in m["keywords"])
+    assert any(m["keywords"] for m in INDEX["members"])
 
 
 def test_display_fields_are_string_or_null():
