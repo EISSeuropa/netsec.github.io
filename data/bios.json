@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T01:11:39+00:00",
+  "generated_at": "2026-12-16T16:00:42+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-16T01:11:39+00:00"
+    "last_synced": "2026-12-16T16:00:42+00:00"
   },
   "members": [
     {
@@ -7542,15 +7542,63 @@
       "joined": "2026-12-16",
       "canonical_keywords": [
         "Criminology",
-        "Crisi management",
+        "Crisis management",
         "Intelligence studies",
         "Military",
         "Security"
       ],
       "themes": [
+        "Crisis management and critical systems resilience",
         "Disciplines, theory and methods",
         "Intelligence, information and influence",
         "Security and defence"
+      ]
+    },
+    {
+      "id": "carlo-carvajal-aguilar",
+      "name": "Mr CARLO CARVAJAL AGUILAR",
+      "country": "Spain",
+      "country_code": "es",
+      "affiliation": "Universitat Pompeu Fabra",
+      "position": "Phd Candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Europe",
+        "Global and cross-regional",
+        "The Americas"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Carlo Carvajal is currently pursuing his PhD in international Law at the Universitat Pompeu Fabra in Barcelona, Spain. He holds a Master in International Law at the Graduate Institute of International and Development Studies in Geneva, Switzerland, and a Law Degree at the Ibero-American University in Mexico City. In the public sector, Carlo has worked in the Legal Advisor's Office of the Mexican Ministry of Foreign Affairs. He has also worked in civil society human rights organisations both at the national and international levels.",
+      "keywords": [
+        "Business and human rights",
+        "public international law",
+        "international criminal law",
+        "corporate obligations"
+      ],
+      "email": "carlo.carvajal@upf.edu",
+      "website": "https://www.linkedin.com/in/carlocarvajal",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/carlocarvajal",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/carlo-carvajal-aguilar.jpg",
+      "source": "form",
+      "photo_source_sha256": "f8e9eb8c616d34e4b87126fe819c4c933a09c5fb0fc3cd2f2fb96491df9118c7",
+      "joined": "2026-12-16",
+      "canonical_keywords": [
+        "Business and human rights",
+        "Corporate obligations",
+        "International criminal law",
+        "Public international law"
+      ],
+      "themes": [
+        "Transnational and human security"
       ]
     }
   ],
@@ -7580,6 +7628,10 @@
       "count": 7
     },
     {
+      "keyword": "Crisis management",
+      "count": 6
+    },
+    {
       "keyword": "Critical security studies",
       "count": 6
     },
@@ -7605,10 +7657,6 @@
     },
     {
       "keyword": "Alliance politics",
-      "count": 5
-    },
-    {
-      "keyword": "Crisis management",
       "count": 5
     },
     {
@@ -7749,6 +7797,10 @@
     },
     {
       "keyword": "Black Sea security",
+      "count": 2
+    },
+    {
+      "keyword": "Business and human rights",
       "count": 2
     },
     {
@@ -7896,6 +7948,10 @@
       "count": 2
     },
     {
+      "keyword": "Public international law",
+      "count": 2
+    },
+    {
       "keyword": "Russia-Ukraine war",
       "count": 2
     },
@@ -8016,10 +8072,6 @@
       "count": 1
     },
     {
-      "keyword": "Business and human rights",
-      "count": 1
-    },
-    {
       "keyword": "Capability planning",
       "count": 1
     },
@@ -8096,15 +8148,15 @@
       "count": 1
     },
     {
+      "keyword": "Corporate obligations",
+      "count": 1
+    },
+    {
       "keyword": "Counter-UAV detection",
       "count": 1
     },
     {
       "keyword": "Covert action",
-      "count": 1
-    },
-    {
-      "keyword": "Crisi management",
       "count": 1
     },
     {
@@ -8432,6 +8484,10 @@
       "count": 1
     },
     {
+      "keyword": "International criminal law",
+      "count": 1
+    },
+    {
       "keyword": "International jurisprudence",
       "count": 1
     },
@@ -8705,10 +8761,6 @@
     },
     {
       "keyword": "Proxy warfare",
-      "count": 1
-    },
-    {
-      "keyword": "Public international law",
       "count": 1
     },
     {
@@ -9023,7 +9075,7 @@
     },
     {
       "theme": "Transnational and human security",
-      "count": 34
+      "count": 35
     },
     {
       "theme": "European and transatlantic security order",
@@ -9047,7 +9099,7 @@
     },
     {
       "theme": "Crisis management and critical systems resilience",
-      "count": 14
+      "count": 15
     },
     {
       "theme": "Economic security and geoeconomics",
@@ -9423,11 +9475,11 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 104
+      "count": 105
     },
     {
       "region": "Global and cross-regional",
-      "count": 77
+      "count": 78
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
@@ -9438,11 +9490,11 @@
       "count": 34
     },
     {
-      "region": "Middle East and North Africa",
-      "count": 27
+      "region": "The Americas",
+      "count": 28
     },
     {
-      "region": "The Americas",
+      "region": "Middle East and North Africa",
       "count": 27
     },
     {

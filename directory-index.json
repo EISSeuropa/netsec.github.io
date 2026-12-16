@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-16T01:11:39+00:00",
+  "generated_at": "2026-12-16T16:00:42+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 158,
+  "count": 159,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -451,6 +451,23 @@
         "Climate change",
         "Environmental degradation",
         "Migration"
+      ]
+    },
+    {
+      "name": "Mr CARLO CARVAJAL AGUILAR",
+      "name_key": "carlo aguilar",
+      "aliases": [],
+      "slug": "carlo-carvajal-aguilar",
+      "url": "https://netsec-cost.eu/people/carlo-carvajal-aguilar.html",
+      "orcid": null,
+      "role": null,
+      "affiliation": "Universitat Pompeu Fabra",
+      "photo": "https://netsec-cost.eu/assets/images/people/carlo-carvajal-aguilar.jpg",
+      "keywords": [
+        "Business and human rights",
+        "Corporate obligations",
+        "International criminal law",
+        "Public international law"
       ]
     },
     {
@@ -1186,7 +1203,7 @@
       "photo": "https://netsec-cost.eu/assets/images/people/james-p-welch.jpg",
       "keywords": [
         "Criminology",
-        "Crisi management",
+        "Crisis management",
         "Intelligence studies",
         "Military",
         "Security"
