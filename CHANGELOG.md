@@ -155,10 +155,15 @@ maintainer-facing audience.
 #### Added
 
 - The events calendar lists the Management Committee meeting on 10 September 2027 (online), from the approved Work and Budget Plan for Grant Period 2. The French and German card text is a machine translation.
+- Site search also shows up to three matching pages from eiss-europa.com, the EISS Anthology papers and conference pages included, under their own label after the NetSec results (#2392). The French and German labels are machine translations.
+- Site search finds the same pages for equivalent terms in English, French and German, so "dissuasion" and "Abschreckung" find the deterrence pages (#2394).
+- The public `directory-index.json` carries each member's research keywords (#2395).
 - Speaker, chair and discussant names in the ESSC programme link to their EISS Anthology author page when one exists. A NetSec member's name still opens the member card, and a book icon after it links to the Anthology page. In the 2026 programme, 133 of 140 names link. The French and German link labels are machine translations.
 
 #### Changed
 
+- When no NetSec page holds every word of a search, the search shows the pages holding some of the words, more words first, and says which words matched. The French and German notice is a machine translation (#2393).
+- The privacy notice lists the search index and the list of equivalent search terms read from eiss-europa.com when the site search is used.
 - The Events block on the home page shows the next three events, soonest first, as the News block shows three items. Later events are on the Events page, linked under the block (#1295).
 - The 2027 Training School and the 2027 European Security Studies Conference in Belgrade are confirmed, and the Training School edition card shows a cohort of 15 funded participants.
 - The default social card, shown when a NetSec page other than the Directory or an event page is shared, has a new layout: a flat light ground, "Net" and "Sec" in EU blue, and a footer with a one-line description, the COST logo and the EU emblem. The topic chips and the gradient lettering are removed.

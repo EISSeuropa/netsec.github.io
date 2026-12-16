@@ -257,7 +257,9 @@ function chipState(page) {
     chips.forEach((c) => {
       counts[c.dataset.searchFilter] = Number((c.textContent.match(/\((\d+)\)/) || [])[1] ?? -1);
     });
-    const rows = [...document.querySelectorAll('.search-results li')];
+    // NetSec rows only: the eiss-europa.com group (#2392) sits apart under
+    // its own label and the chips do not filter or count it.
+    const rows = [...document.querySelectorAll('.search-results > li[role="option"]')];
     return {
       rowHidden: row.hidden,
       counts,

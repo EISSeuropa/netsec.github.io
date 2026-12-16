@@ -2686,6 +2686,14 @@ body.search-open{overflow:hidden}
   border-top:1px solid var(--line);
 }
 .search-results li{margin:0;padding:0}
+/* eiss-europa.com results, grouped under their own label (#2392) */
+.search-group-label{
+  display:block;padding:12px 18px 6px;
+  border-top:1px solid var(--line);
+  font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--muted);font-weight:600;
+}
+.search-group-list{list-style:none;padding:0;margin:0}
 .search-results a{
   display:block;
   padding:14px 18px;
@@ -2693,7 +2701,8 @@ body.search-open{overflow:hidden}
   border-bottom:1px solid var(--line);
   transition:background .12s var(--ease);
 }
-.search-results li:last-child a{border-bottom:0}
+.search-results > li:last-child > a,
+.search-group-list > li:last-child > a{border-bottom:0}
 .search-results a:hover,
 .search-results li.is-active a{
   background:linear-gradient(90deg,rgba(10,132,255,.10),rgba(10,132,255,.03));

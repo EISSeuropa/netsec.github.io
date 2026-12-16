@@ -56,7 +56,18 @@ producing site. A consumer matches its own people against the index by
 `directory-index.json` additionally carries optional display fields
 (`role`, `affiliation`, `photo`, all null when unset) so a consumer can
 render an informative chip (a headshot plus who the person is) rather than
-a bare link.
+a bare link, and a `keywords` array (the member's canonical research
+keywords, empty when unset). The EISS Anthology embeds those keywords with
+its paper abstracts to list "NetSec researchers with related interests" on
+each paper page (#2395, EISS #2484).
+
+Site search reads two more EISS addresses at runtime: the Pagefind index at
+`https://eiss-europa.com/pagefind/`, searched as a second Pagefind instance
+when both sites report the same Pagefind version (#2392), and the trilingual
+synonym list at `https://eiss-europa.com/data/search-synonyms.json` (#2394).
+EISS searches this site's index the same way. The weekly EISS link check fails when
+the two Pagefind versions differ, so a Pagefind bump lands on both sites
+together. See the "Cross-site search" paragraph of `architecture.md`.
 
 **`directory-index.json`** is generated from `data/bios.json`, regenerated
 by the weekly bios-sync, and drift-gated in CI (`build-directory-index.py

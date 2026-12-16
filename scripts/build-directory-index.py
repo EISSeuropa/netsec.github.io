@@ -88,6 +88,10 @@ def build() -> str:
             "role": " · ".join(m["roles"]) if m.get("roles") else None,
             "affiliation": m.get("affiliation") or None,
             "photo": f"{SITE}/{photo.lstrip('/')}" if photo else None,
+            # The research keywords the directory card shows (#2395), for
+            # EISS's "NetSec researchers with related interests" on Anthology
+            # paper pages (EISSeuropa/EISSeuropa.github.io#2484). [] when none.
+            "keywords": [k for k in (m.get("canonical_keywords") or []) if k],
         })
     rows.sort(key=lambda r: r["slug"])
     index = {
@@ -96,7 +100,8 @@ def build() -> str:
                           "members[].name), then link to members[].url. role, affiliation and "
                           "photo are optional display fields (null when unset) so a consumer can "
                           "render an informative chip rather than a bare link; orcid is for "
-                          "completeness, not a join key. See scripts/build-directory-index.py.",
+                          "completeness, not a join key. keywords lists the research keywords "
+                          "the directory card shows ([] when none). See scripts/build-directory-index.py.",
         "generated_at": data.get("generated_at") if isinstance(data, dict) else None,
         "source": f"{SITE}/data/bios.json",
         "count": len(rows),

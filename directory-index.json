@@ -1,5 +1,5 @@
 {
-  "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
+  "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
   "generated_at": "2026-12-16T01:11:39+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
   "count": 158,
@@ -13,7 +13,14 @@
       "orcid": "0000-0002-4602-6199",
       "role": null,
       "affiliation": "Metropolitan University Prague",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "AI",
+        "Assassination",
+        "Counterterrorism",
+        "Legal studies",
+        "ML"
+      ]
     },
     {
       "name": "Mr Adán Bustamante",
@@ -24,7 +31,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Tech Universidad",
-      "photo": "https://netsec-cost.eu/assets/images/people/adan-bustamante.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/adan-bustamante.jpg",
+      "keywords": [
+        "Counter-insurgency",
+        "Insurgency",
+        "Terrorism"
+      ]
     },
     {
       "name": "Mr Ahmad B. Usman",
@@ -35,7 +47,13 @@
       "orcid": "0000-0001-6781-1420",
       "role": null,
       "affiliation": "Linköping University",
-      "photo": "https://netsec-cost.eu/assets/images/people/ahmad-b-usman.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/ahmad-b-usman.jpg",
+      "keywords": [
+        "Remote attestation",
+        "Secure software updates",
+        "Trusted computing",
+        "Vulnerability analysis"
+      ]
     },
     {
       "name": "Prof. Alexander Evans",
@@ -46,7 +64,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "London School of Economics",
-      "photo": "https://netsec-cost.eu/assets/images/people/alexander-evans.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/alexander-evans.jpg",
+      "keywords": [
+        "AI",
+        "National security",
+        "Strategy"
+      ]
     },
     {
       "name": "Dr Alexander Lanoszka",
@@ -57,7 +80,11 @@
       "orcid": "0000-0001-6812-3873",
       "role": null,
       "affiliation": "University of Waterloo",
-      "photo": "https://netsec-cost.eu/assets/images/people/alexander-lanoszka.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/alexander-lanoszka.jpg",
+      "keywords": [
+        "Alliance politics",
+        "NATO"
+      ]
     },
     {
       "name": "Dr Alexandra Brankova",
@@ -68,7 +95,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Swedish Defence University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Digital media",
+        "Identity",
+        "International relations",
+        "Narratives",
+        "Ontological security"
+      ]
     },
     {
       "name": "Dr Aliaksei Kazharski",
@@ -79,7 +113,13 @@
       "orcid": "0000-0002-9782-7746",
       "role": null,
       "affiliation": "Charles University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Heritage",
+        "Identity",
+        "Ontological security",
+        "Regionalism"
+      ]
     },
     {
       "name": "Dr Alin Barbantan",
@@ -90,7 +130,14 @@
       "orcid": "0000-0002-3938-3526",
       "role": null,
       "affiliation": "Romanian Academy",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Alliance politics",
+        "Euro-Atlantic foreign policy",
+        "NATO",
+        "Post-Cold War international relations",
+        "Strategic culture"
+      ]
     },
     {
       "name": "Dr Alina Nychyk",
@@ -101,7 +148,13 @@
       "orcid": "0000-0002-1634-4065",
       "role": null,
       "affiliation": "Zurich University of Applied Sciences",
-      "photo": "https://netsec-cost.eu/assets/images/people/alina-nychyk.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/alina-nychyk.jpg",
+      "keywords": [
+        "EU foreign policy",
+        "European security",
+        "Russia-Ukraine war",
+        "Ukraine's foreign policy"
+      ]
     },
     {
       "name": "Ms Alisa Kerschbaum",
@@ -112,7 +165,8 @@
       "orcid": null,
       "role": "Management Committee · Netherlands",
       "affiliation": "University of Amsterdam",
-      "photo": "https://netsec-cost.eu/assets/images/people/alisa-kerschbaum.jpeg"
+      "photo": "https://netsec-cost.eu/assets/images/people/alisa-kerschbaum.jpeg",
+      "keywords": []
     },
     {
       "name": "Prof. Alper Kaliber",
@@ -123,7 +177,13 @@
       "orcid": "0000-0002-0160-8566",
       "role": null,
       "affiliation": "Sabanci University (Turkey)",
-      "photo": "https://netsec-cost.eu/assets/images/people/alper-kaliber.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/alper-kaliber.jpg",
+      "keywords": [
+        "Critical security studies",
+        "European security",
+        "Politics of emergency",
+        "Securitisation"
+      ]
     },
     {
       "name": "Prof. Ana E. Juncos",
@@ -134,7 +194,13 @@
       "orcid": "0000-0002-6913-351X",
       "role": null,
       "affiliation": "University of Bristol",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "CSDP",
+        "Peacebuilding",
+        "Populism",
+        "Resilience"
+      ]
     },
     {
       "name": "Dr André Silva de Carvalho",
@@ -145,7 +211,14 @@
       "orcid": "0000-0001-7724-1097",
       "role": null,
       "affiliation": "Université Paris 1 Panthéon-Sorbonne",
-      "photo": "https://netsec-cost.eu/assets/images/people/andre-silva-de-carvalho.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/andre-silva-de-carvalho.jpg",
+      "keywords": [
+        "Cognitive warfare",
+        "Homophily",
+        "Information diffusion",
+        "Social influence",
+        "Social network analysis"
+      ]
     },
     {
       "name": "Dr Andriy Tyushka",
@@ -156,7 +229,12 @@
       "orcid": "0000-0003-1876-5338",
       "role": null,
       "affiliation": "College of Europe (Natolin)",
-      "photo": "https://netsec-cost.eu/assets/images/people/andriy-tyushka.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/andriy-tyushka.jpg",
+      "keywords": [
+        "Deterrence",
+        "European security",
+        "Russia-Ukraine war"
+      ]
     },
     {
       "name": "Prof. Anna Danielsson",
@@ -167,7 +245,12 @@
       "orcid": null,
       "role": "Management Committee · Sweden",
       "affiliation": "Swedish Defence University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Cities",
+        "Knowledge",
+        "War"
+      ]
     },
     {
       "name": "Anna Franco",
@@ -178,7 +261,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Vienna School of International Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/anna-franco.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/anna-franco.jpg",
+      "keywords": [
+        "Discourse",
+        "European security",
+        "Global order",
+        "Multilateralism",
+        "Power"
+      ]
     },
     {
       "name": "Anna Pagnacco",
@@ -189,7 +279,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "ETH Zürich, Center for Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/anna-pagnacco.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/anna-pagnacco.jpg",
+      "keywords": [
+        "Cyber defence",
+        "Cybersecurity",
+        "Infrastructure"
+      ]
     },
     {
       "name": "Ms Anna Seliverstova",
@@ -200,7 +295,11 @@
       "orcid": "0009-0006-0592-5127",
       "role": null,
       "affiliation": "Linnaeus University",
-      "photo": "https://netsec-cost.eu/assets/images/people/anna-seliverstova.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/anna-seliverstova.jpg",
+      "keywords": [
+        "EU enlargement",
+        "European integration"
+      ]
     },
     {
       "name": "Ms Antonia-Laura Pup",
@@ -211,7 +310,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "European University Institute",
-      "photo": "https://netsec-cost.eu/assets/images/people/antonia-laura-pup.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/antonia-laura-pup.jpg",
+      "keywords": [
+        "European strategic autonomy",
+        "Romanian foreign policy",
+        "Transatlantic relations"
+      ]
     },
     {
       "name": "Mr Archishman Goswami",
@@ -222,7 +326,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "University of Oxford",
-      "photo": "https://netsec-cost.eu/assets/images/people/archishman-goswami.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/archishman-goswami.jpg",
+      "keywords": [
+        "Emerging and disruptive technologies",
+        "Indian foreign policy",
+        "Intelligence studies",
+        "National security"
+      ]
     },
     {
       "name": "Dr Arthur Laudrain",
@@ -233,7 +343,13 @@
       "orcid": "0000-0002-8642-2671",
       "role": "Management Committee · Switzerland · Science Communication Coordinator Co-Leader",
       "affiliation": "ETH Zurich, Center for Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/arthur-laudrain.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/arthur-laudrain.jpg",
+      "keywords": [
+        "Cyber statecraft",
+        "Disinformation",
+        "Election interference",
+        "Subversion"
+      ]
     },
     {
       "name": "Dr Arzu Demirel",
@@ -244,7 +360,13 @@
       "orcid": "0000-0002-8544-7041",
       "role": null,
       "affiliation": "Hacettepe University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "European security",
+        "International order",
+        "International relations theory",
+        "Radical uncertainty"
+      ]
     },
     {
       "name": "Dr Athanasios Skraparlis",
@@ -255,7 +377,14 @@
       "orcid": "0000-0002-8248-4883",
       "role": null,
       "affiliation": "University of West Attica",
-      "photo": "https://netsec-cost.eu/assets/images/people/athanasios-skraparlis.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/athanasios-skraparlis.jpg",
+      "keywords": [
+        "Border security",
+        "Crisis management",
+        "Critical infrastructure protection",
+        "Malicious drones",
+        "Security risk assessment"
+      ]
     },
     {
       "name": "Mr Avnihan Kırışık",
@@ -266,7 +395,14 @@
       "orcid": "0000-0001-5552-3958",
       "role": null,
       "affiliation": "Ankara University & Mersin University",
-      "photo": "https://netsec-cost.eu/assets/images/people/avnihan-k-r-s-k.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/avnihan-k-r-s-k.jpg",
+      "keywords": [
+        "Epistemic communities",
+        "Foreign policy analysis",
+        "Ontological security",
+        "Securitisation",
+        "Security knowledge"
+      ]
     },
     {
       "name": "Dr Betul Dogan Akkas",
@@ -277,7 +413,13 @@
       "orcid": "0000-0001-6933-8139",
       "role": null,
       "affiliation": "Ankara University",
-      "photo": "https://netsec-cost.eu/assets/images/people/betul-dogan-akkas.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/betul-dogan-akkas.jpg",
+      "keywords": [
+        "Defence industry",
+        "Gulf security",
+        "Middle East security",
+        "Securitisation"
+      ]
     },
     {
       "name": "Prof. Brendan Walker-Munro",
@@ -288,7 +430,12 @@
       "orcid": "0000-0001-5484-1145",
       "role": null,
       "affiliation": "Southern Cross University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Higher education",
+        "National security",
+        "Research security"
+      ]
     },
     {
       "name": "Carla Sofia Ferreira Fernandes",
@@ -299,7 +446,12 @@
       "orcid": "0000-0002-2650-9759",
       "role": null,
       "affiliation": "Centre for Functional Ecology",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Climate change",
+        "Environmental degradation",
+        "Migration"
+      ]
     },
     {
       "name": "Prof. Carmen Márquez Carrasco",
@@ -310,7 +462,14 @@
       "orcid": "0000-0003-2016-1664",
       "role": "Management Committee · Spain",
       "affiliation": "Universidad de Sevilla",
-      "photo": "https://netsec-cost.eu/assets/images/people/carmen-marquez-carrasco.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/carmen-marquez-carrasco.jpg",
+      "keywords": [
+        "Business and human rights",
+        "Climate change and security",
+        "Hybrid threats",
+        "International peace and security",
+        "International sanctions and coercion"
+      ]
     },
     {
       "name": "Dr Céline Rodrigues",
@@ -321,7 +480,12 @@
       "orcid": "0009-0002-2924-4984",
       "role": null,
       "affiliation": "Universidade Portucalense, IPRI-NOVA",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Arctic security/governance",
+        "Defence north Atlantic and Arctic",
+        "Maritime security"
+      ]
     },
     {
       "name": "Dr Chi-Hsuan Cheng",
@@ -332,7 +496,14 @@
       "orcid": "0000-0002-5983-4398",
       "role": null,
       "affiliation": "Independent Researcher, Amsterdam (PhD, University of Southampton)",
-      "photo": "https://netsec-cost.eu/assets/images/people/chi-hsuan-cheng.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/chi-hsuan-cheng.jpg",
+      "keywords": [
+        "Comparative european and east asian policy",
+        "Cyber resilience",
+        "Cybersecurity governance",
+        "Public-private partnerships",
+        "Supply chain security"
+      ]
     },
     {
       "name": "Dr Chiara Libiseller",
@@ -343,7 +514,8 @@
       "orcid": null,
       "role": "Grant Awarding Coordinator Co-lead",
       "affiliation": "King's College London",
-      "photo": "https://netsec-cost.eu/assets/images/people/chiara-libiseller.webp"
+      "photo": "https://netsec-cost.eu/assets/images/people/chiara-libiseller.webp",
+      "keywords": []
     },
     {
       "name": "Dr Chiara Ruffa",
@@ -354,7 +526,8 @@
       "orcid": null,
       "role": "WG3 Leader · Management Committee · France",
       "affiliation": "Sciences Po, Center for International Studies (CERI)",
-      "photo": "https://netsec-cost.eu/assets/images/people/chiara-ruffa.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/chiara-ruffa.jpg",
+      "keywords": []
     },
     {
       "name": "Dr Christopher Spearin",
@@ -365,7 +538,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Canadian Forces College",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Piracy",
+        "Private military and security companies",
+        "Security privatisation"
+      ]
     },
     {
       "name": "Ms Clara Jammot",
@@ -376,7 +554,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "King's College London",
-      "photo": "https://netsec-cost.eu/assets/images/people/clara-jammot.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/clara-jammot.jpg",
+      "keywords": [
+        "Algorithms and AI",
+        "Emerging technology",
+        "Extremism",
+        "Ontological security",
+        "Social media"
+      ]
     },
     {
       "name": "Dr Constantinos Adamides",
@@ -387,7 +572,13 @@
       "orcid": "0000-0001-5823-0552",
       "role": "Management Committee · Cyprus",
       "affiliation": "University of Nicosia",
-      "photo": "https://netsec-cost.eu/assets/images/people/constantinos-adamides.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/constantinos-adamides.jpg",
+      "keywords": [
+        "AI and disinformation",
+        "Cognitive warfare",
+        "Eastern Mediterranean geopolitics",
+        "Hybrid threats"
+      ]
     },
     {
       "name": "Dr Daniel Romera Mejías",
@@ -398,7 +589,12 @@
       "orcid": "0009-0008-8284-4851",
       "role": null,
       "affiliation": "Universidad de Sevilla",
-      "photo": "https://netsec-cost.eu/assets/images/people/daniel-romera-mejias.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/daniel-romera-mejias.jpg",
+      "keywords": [
+        "China-EU relations",
+        "Governance",
+        "Public international law"
+      ]
     },
     {
       "name": "Dr Daniela Mechkaroska",
@@ -409,7 +605,14 @@
       "orcid": "0000-0002-3567-8335",
       "role": "Management Committee · North Macedonia",
       "affiliation": "University for Information Science and Technology “St. Paul the Apostle”",
-      "photo": "https://netsec-cost.eu/assets/images/people/daniela-mechkaroska.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/daniela-mechkaroska.jpg",
+      "keywords": [
+        "AI",
+        "Cloud and edge systems",
+        "Cybersecurity",
+        "Digital resilience",
+        "IoT"
+      ]
     },
     {
       "name": "Prof. Danilo Kalezic",
@@ -420,7 +623,12 @@
       "orcid": null,
       "role": "Management Committee · Montenegro",
       "affiliation": "University of Montenegro",
-      "photo": "https://netsec-cost.eu/assets/images/people/danilo-kalezic.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/danilo-kalezic.jpg",
+      "keywords": [
+        "Comparative politics",
+        "Democratisation",
+        "Transformation"
+      ]
     },
     {
       "name": "Mr Emmanouil Daskalakis",
@@ -431,7 +639,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Hellenic Fire Service",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Crisis management",
+        "Critical infrastructure protection",
+        "Disaster risk reduction",
+        "Hybrid threats",
+        "National security"
+      ]
     },
     {
       "name": "Prof. David Matsaberidze",
@@ -442,7 +657,14 @@
       "orcid": null,
       "role": "Management Committee · Georgia",
       "affiliation": "Ivane Javakhishvili Tbilisi State University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Conflict studies",
+        "Foreign policy",
+        "Geopolitics",
+        "Nationalism",
+        "Security"
+      ]
     },
     {
       "name": "Dr David Morgan-Owen",
@@ -453,7 +675,13 @@
       "orcid": "0000-0002-0551-2836",
       "role": null,
       "affiliation": "University of St Andrews",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "History",
+        "Maritime",
+        "Strategy",
+        "War"
+      ]
     },
     {
       "name": "Dr Eda KUŞKU SÖNMEZ",
@@ -464,7 +692,12 @@
       "orcid": "0000-0002-2689-3500",
       "role": null,
       "affiliation": "Samsun University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Comparative politics",
+        "EU–Türkiye relations",
+        "Foreign policy analysis"
+      ]
     },
     {
       "name": "Dr Edoardo Corradi",
@@ -475,7 +708,13 @@
       "orcid": "0000-0002-3488-8605",
       "role": null,
       "affiliation": "University of Bologna",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Armed conflict",
+        "Civil preparedness",
+        "Civil protection",
+        "European security"
+      ]
     },
     {
       "name": "Dr Eliza Gheorghe",
@@ -486,7 +725,8 @@
       "orcid": null,
       "role": "Grant Awarding Coordinator · Management Committee · Türkiye · WG2 Co-Leader",
       "affiliation": "Bilkent University",
-      "photo": "https://netsec-cost.eu/assets/images/people/eliza-gheorghe.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/eliza-gheorghe.jpg",
+      "keywords": []
     },
     {
       "name": "Dr Esra Merve Boztosun-Çalışkan",
@@ -497,7 +737,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Istanbul Medipol University",
-      "photo": "https://netsec-cost.eu/assets/images/people/esra-merve-boztosun-cal-skan.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/esra-merve-boztosun-cal-skan.jpg",
+      "keywords": [
+        "Cybersecurity",
+        "Digital politics",
+        "International security"
+      ]
     },
     {
       "name": "Mr Eugenio Sánchez",
@@ -508,7 +753,12 @@
       "orcid": null,
       "role": "Science Communication Coordinator",
       "affiliation": "Sciences Po Paris",
-      "photo": "https://netsec-cost.eu/assets/images/people/eugenio-sanchez.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/eugenio-sanchez.jpg",
+      "keywords": [
+        "Economic security",
+        "Economic statecraft",
+        "Industrial policy"
+      ]
     },
     {
       "name": "Mr Fabio Iguavita Duarte",
@@ -519,7 +769,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Czech Technical University",
-      "photo": "https://netsec-cost.eu/assets/images/people/fabio-iguavita-duarte.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/fabio-iguavita-duarte.jpg",
+      "keywords": [
+        "Critical infrastructure protection",
+        "Hybrid threats",
+        "Systems resilience",
+        "Transnational criminal organisations (TCOs)"
+      ]
     },
     {
       "name": "Mr Felix Kösterke",
@@ -530,7 +786,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Ghent University / Egmont Institute",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Defence",
+        "EU foreign policy",
+        "Grand strategy"
+      ]
     },
     {
       "name": "Prof. Filip Ejdus",
@@ -541,7 +802,13 @@
       "orcid": "0000-0001-7443-1661",
       "role": "Management Committee · Serbia · WG1 Leader",
       "affiliation": "Faculty of Political Science, University of Belgrade",
-      "photo": "https://netsec-cost.eu/assets/images/people/filip-ejdus.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/filip-ejdus.jpg",
+      "keywords": [
+        "Critical security studies",
+        "Interventions",
+        "Security sector governance",
+        "Serious games"
+      ]
     },
     {
       "name": "Mr Francesco Canossi",
@@ -552,7 +819,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Independent",
-      "photo": "https://netsec-cost.eu/assets/images/people/francesco-canossi.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/francesco-canossi.jpg",
+      "keywords": [
+        "Capability planning",
+        "Defence industrial policy",
+        "Emerging and disruptive technologies",
+        "European strategic autonomy",
+        "Maritime security"
+      ]
     },
     {
       "name": "Mr Francisco Javier Montilla Aguilera",
@@ -563,7 +837,13 @@
       "orcid": "0009-0007-8027-5838",
       "role": null,
       "affiliation": "Universidad de Granada",
-      "photo": "https://netsec-cost.eu/assets/images/people/francisco-javier-montilla-aguilera.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/francisco-javier-montilla-aguilera.jpg",
+      "keywords": [
+        "FIMI",
+        "Foreign interference",
+        "Hybrid threats",
+        "Information manipulation"
+      ]
     },
     {
       "name": "Dr Gayane Harutyunyan",
@@ -574,7 +854,13 @@
       "orcid": "0000-0003-3240-0802",
       "role": null,
       "affiliation": "Public Administration Academy of the Republic of Armenia",
-      "photo": "https://netsec-cost.eu/assets/images/people/gayane-harutyunyan.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/gayane-harutyunyan.jpg",
+      "keywords": [
+        "Defence economics",
+        "Defence industry",
+        "Defence resources management",
+        "Emerging technologies in military domain"
+      ]
     },
     {
       "name": "Dr Gesine Weber",
@@ -585,7 +871,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "ETH Zürich, Center for Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/gesine-weber.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/gesine-weber.jpg",
+      "keywords": [
+        "EU security",
+        "European defence",
+        "European security",
+        "Global order",
+        "Grand strategy"
+      ]
     },
     {
       "name": "Dr Gil Baram",
@@ -596,7 +889,14 @@
       "orcid": "0000-0002-0384-612X",
       "role": null,
       "affiliation": "Bar Ilan and UC Berkeley",
-      "photo": "https://netsec-cost.eu/assets/images/people/gil-baram.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/gil-baram.jpg",
+      "keywords": [
+        "AI",
+        "Cybercrime",
+        "Cybersecurity",
+        "Geopolitics",
+        "Strategy"
+      ]
     },
     {
       "name": "Prof. Giray SADIK",
@@ -607,7 +907,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Ankara Yildirim Beyazit University (AYBU)",
-      "photo": "https://netsec-cost.eu/assets/images/people/giray-sadik.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/giray-sadik.jpg",
+      "keywords": [
+        "Border and maritime security",
+        "Emerging and disruptive technologies",
+        "Foreign policy",
+        "Hybrid threats",
+        "Strategy"
+      ]
     },
     {
       "name": "Ms Giulia Biselli",
@@ -618,7 +925,13 @@
       "orcid": "0009-0002-8685-229X",
       "role": null,
       "affiliation": "CASD",
-      "photo": "https://netsec-cost.eu/assets/images/people/giulia-biselli.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/giulia-biselli.jpg",
+      "keywords": [
+        "Chinese foreign policy",
+        "Economic security",
+        "Geopolitics of the Indo-Pacific",
+        "Strategic competition"
+      ]
     },
     {
       "name": "Dr Gürkan Gür",
@@ -629,7 +942,12 @@
       "orcid": null,
       "role": "Management Committee · Switzerland",
       "affiliation": "Zurich University of Applied Sciences (ZHAW)",
-      "photo": "https://netsec-cost.eu/assets/images/people/gurkan-gur.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/gurkan-gur.jpg",
+      "keywords": [
+        "Critical infrastructure protection",
+        "Future internet",
+        "Information security"
+      ]
     },
     {
       "name": "Dr Henrique Garbino",
@@ -640,7 +958,14 @@
       "orcid": "0000-0002-2544-8683",
       "role": "Management Committee · Sweden",
       "affiliation": "Swedish Defence University",
-      "photo": "https://netsec-cost.eu/assets/images/people/henrique-garbino.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/henrique-garbino.jpg",
+      "keywords": [
+        "Civil-military relations",
+        "Humanitarian action",
+        "Mine action",
+        "Peace operations",
+        "Violence and restraint"
+      ]
     },
     {
       "name": "Dr Hugo Meijer",
@@ -651,7 +976,14 @@
       "orcid": "0000-0001-6745-9914",
       "role": "Management Committee · France",
       "affiliation": "Sciences Po, Paris",
-      "photo": "https://netsec-cost.eu/assets/images/people/hugo-meijer.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/hugo-meijer.jpg",
+      "keywords": [
+        "Biocultural evolution",
+        "Deep history",
+        "Diplomacy",
+        "Peace",
+        "War"
+      ]
     },
     {
       "name": "Mr Hussein Fawaz",
@@ -662,7 +994,13 @@
       "orcid": "0009-0003-9366-0904",
       "role": null,
       "affiliation": "University of Applied Sciences and Arts of Southern Switzerland (SUPSI)",
-      "photo": "https://netsec-cost.eu/assets/images/people/hussein-fawaz.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/hussein-fawaz.jpg",
+      "keywords": [
+        "Agentic AI",
+        "Network intrusion detection",
+        "Network security",
+        "Trustworthy AI"
+      ]
     },
     {
       "name": "Prof. Huw Bennett",
@@ -673,7 +1011,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Cardiff University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "British army",
+        "Counter-insurgency",
+        "Intelligence studies",
+        "Military history",
+        "Strategy"
+      ]
     },
     {
       "name": "Mr Ido Gadi Raz",
@@ -684,7 +1029,12 @@
       "orcid": "0009-0002-2560-5164",
       "role": null,
       "affiliation": "Hebrew University of Jerusalem",
-      "photo": "https://netsec-cost.eu/assets/images/people/ido-gadi-raz.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/ido-gadi-raz.jpg",
+      "keywords": [
+        "Insurgency",
+        "Rebels",
+        "Terrorism"
+      ]
     },
     {
       "name": "Dr Imdad Ullah",
@@ -695,7 +1045,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "ReDI School of Digital Integration, Hamburg",
-      "photo": "https://netsec-cost.eu/assets/images/people/imdad-ullah.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/imdad-ullah.jpg",
+      "keywords": [
+        "Changing character of warfare",
+        "Drone warfare",
+        "European security"
+      ]
     },
     {
       "name": "Mr Immanuel Rummel",
@@ -706,7 +1061,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "ETH Zürich, Center for Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/immanuel-rummel.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/immanuel-rummel.jpg",
+      "keywords": [
+        "Alliance politics",
+        "Deterrence",
+        "European security",
+        "NATO"
+      ]
     },
     {
       "name": "Ms Isabella Neumann",
@@ -717,7 +1078,13 @@
       "orcid": "0000-0002-7798-2706",
       "role": null,
       "affiliation": "University of Coimbra",
-      "photo": "https://netsec-cost.eu/assets/images/people/isabella-neumann.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/isabella-neumann.jpg",
+      "keywords": [
+        "AI",
+        "Civil-military relations",
+        "Cybersecurity",
+        "European security"
+      ]
     },
     {
       "name": "Ms Isabelle Haynes",
@@ -728,7 +1095,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Charles University",
-      "photo": "https://netsec-cost.eu/assets/images/people/isabelle-haynes.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/isabelle-haynes.jpg",
+      "keywords": [
+        "Collective defence",
+        "Defence attitudes",
+        "NATO",
+        "Public opinion"
+      ]
     },
     {
       "name": "Prof. Islam Jusufi",
@@ -739,7 +1112,12 @@
       "orcid": "0000-0003-0437-3819",
       "role": null,
       "affiliation": "Independent Researcher",
-      "photo": "https://netsec-cost.eu/assets/images/people/islam-jusufi.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/islam-jusufi.jpg",
+      "keywords": [
+        "Defence",
+        "Security",
+        "Theory"
+      ]
     },
     {
       "name": "Dr Ivan Zaccagnini",
@@ -750,7 +1128,14 @@
       "orcid": "0009-0005-1685-5796",
       "role": null,
       "affiliation": "ETH Zürich, Center for Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/ivan-zaccagnini.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/ivan-zaccagnini.jpg",
+      "keywords": [
+        "AI",
+        "Drones",
+        "Emerging and disruptive technologies",
+        "Future of warfare",
+        "Great power competition"
+      ]
     },
     {
       "name": "Prof. Iztok Prezelj",
@@ -761,7 +1146,15 @@
       "orcid": "0000-0003-2725-7298",
       "role": null,
       "affiliation": "University of Ljubljana",
-      "photo": "https://netsec-cost.eu/assets/images/people/iztok-prezelj.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/iztok-prezelj.jpg",
+      "keywords": [
+        "AI",
+        "Counter-terrorism",
+        "Crisis management",
+        "Critical infrastructure",
+        "Intelligence studies",
+        "Threat and risk assessment"
+      ]
     },
     {
       "name": "Mr Jacob Grech",
@@ -772,7 +1165,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "European University Institute",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Cyber and emerging technology",
+        "Economic security and geoeconomics",
+        "Foreign policy and diplomacy",
+        "Identity",
+        "Narratives and ideational security"
+      ]
     },
     {
       "name": "Prof. James P. Welch",
@@ -783,7 +1183,14 @@
       "orcid": "0000-0002-3563-1254",
       "role": null,
       "affiliation": "CEPOL",
-      "photo": "https://netsec-cost.eu/assets/images/people/james-p-welch.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/james-p-welch.jpg",
+      "keywords": [
+        "Criminology",
+        "Crisi management",
+        "Intelligence studies",
+        "Military",
+        "Security"
+      ]
     },
     {
       "name": "Prof. Joe Burton",
@@ -794,7 +1201,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Lancaster University",
-      "photo": "https://netsec-cost.eu/assets/images/people/joe-burton.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/joe-burton.jpg",
+      "keywords": [
+        "AI",
+        "Cybersecurity",
+        "Geopolitics"
+      ]
     },
     {
       "name": "Mr Johannes Lucht",
@@ -805,7 +1217,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "ETH Zurich",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Civil wars",
+        "Non-state armed groups",
+        "Strategy"
+      ]
     },
     {
       "name": "Dr John N.T. Helferich",
@@ -816,7 +1233,13 @@
       "orcid": "0000-0002-9085-846X",
       "role": "WG2 Leader",
       "affiliation": "University of Oxford",
-      "photo": "https://netsec-cost.eu/assets/images/people/john-helferich.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/john-helferich.jpg",
+      "keywords": [
+        "EU–NATO relations",
+        "Foreign policy analysis",
+        "Political psychology",
+        "Research methods"
+      ]
     },
     {
       "name": "Dr Jukka Ruohonen",
@@ -827,7 +1250,12 @@
       "orcid": "0000-0001-5147-3084",
       "role": null,
       "affiliation": "University of Southern Denmark",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Cybersecurity",
+        "EU",
+        "European security"
+      ]
     },
     {
       "name": "Dr Julia Carver",
@@ -838,7 +1266,13 @@
       "orcid": "0000-0002-1397-7393",
       "role": null,
       "affiliation": "Leiden University",
-      "photo": "https://netsec-cost.eu/assets/images/people/julia-carver.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/julia-carver.jpg",
+      "keywords": [
+        "Cybersecurity",
+        "Digital sovereignty",
+        "Geopolitics",
+        "Strategic competition"
+      ]
     },
     {
       "name": "Ms Kara Schneider",
@@ -849,7 +1283,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "UNESCO",
-      "photo": "https://netsec-cost.eu/assets/images/people/kara-schneider.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/kara-schneider.jpg",
+      "keywords": [
+        "AI governance",
+        "Digital security",
+        "Human rights and technology",
+        "Information integrity",
+        "Transitional justice"
+      ]
     },
     {
       "name": "Dr Ken McDonagh",
@@ -860,7 +1301,12 @@
       "orcid": "0000-0003-1811-3081",
       "role": null,
       "affiliation": "Dublin City University",
-      "photo": "https://netsec-cost.eu/assets/images/people/ken-mcdonagh.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/ken-mcdonagh.jpg",
+      "keywords": [
+        "CSDP",
+        "EU foreign policy",
+        "European security and defence"
+      ]
     },
     {
       "name": "Prof. Kenan Hodžić",
@@ -871,7 +1317,12 @@
       "orcid": "0000-0002-4966-1905",
       "role": "Management Committee · Bosnia and Herzegovina",
       "affiliation": "University of Sarajevo, Faculty of Criminal Justice and Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/kenan-hodzic.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/kenan-hodzic.jpg",
+      "keywords": [
+        "Crisis management",
+        "Critical infrastructure",
+        "Energy security"
+      ]
     },
     {
       "name": "Mr Khalil Talhaoui",
@@ -882,7 +1333,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "University of Exeter",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Critical security studies",
+        "Settler-colonial studies",
+        "Surveillance"
+      ]
     },
     {
       "name": "Dr Khaoula Boukir",
@@ -893,7 +1349,14 @@
       "orcid": "0000-0003-1845-6308",
       "role": null,
       "affiliation": "Ibn Tofail University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Critical infrastructure protection",
+        "Cyber resilience",
+        "Cybersecurity",
+        "Formal verification",
+        "Software security"
+      ]
     },
     {
       "name": "Dr Kire Babanoski",
@@ -904,7 +1367,13 @@
       "orcid": "0000-0002-2842-3633",
       "role": "Management Committee · North Macedonia",
       "affiliation": "Faculty of Security, Skopje, University \"St. Kliment Ohridski\", Bitola",
-      "photo": "https://netsec-cost.eu/assets/images/people/kire-babanoski.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/kire-babanoski.jpg",
+      "keywords": [
+        "Human security",
+        "Security sector governance",
+        "Security sector reforms",
+        "Security studies"
+      ]
     },
     {
       "name": "Dr Laura Íñigo Álvarez",
@@ -915,7 +1384,13 @@
       "orcid": null,
       "role": "Management Committee · Portugal",
       "affiliation": "Universidade Nova de Lisboa",
-      "photo": "https://netsec-cost.eu/assets/images/people/laura-inigo-alvarez.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/laura-inigo-alvarez.jpg",
+      "keywords": [
+        "CSDP",
+        "EU external action",
+        "International humanitarian law",
+        "Non-state armed groups"
+      ]
     },
     {
       "name": "Ms Laura Lisboa",
@@ -926,7 +1401,8 @@
       "orcid": null,
       "role": null,
       "affiliation": "Sciences Po",
-      "photo": "https://netsec-cost.eu/assets/images/people/laura-lisboa.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/laura-lisboa.jpg",
+      "keywords": []
     },
     {
       "name": "Dr Laurențiu Pleşca",
@@ -937,7 +1413,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Romanian Centre for Russian Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/laurentiu-plesca.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/laurentiu-plesca.jpg",
+      "keywords": [
+        "Black Sea security",
+        "EU enlargement",
+        "European security"
+      ]
     },
     {
       "name": "Mr Lennaert Jonkers",
@@ -948,7 +1429,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "DevelopMinded",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Emerging technology",
+        "Energy security",
+        "Intelligence studies",
+        "Super intelligence/artificial intelligence"
+      ]
     },
     {
       "name": "Mr Leonardo Pesci",
@@ -959,7 +1446,12 @@
       "orcid": "0009-0006-6818-7686",
       "role": null,
       "affiliation": "Université Catholique de Lille",
-      "photo": "https://netsec-cost.eu/assets/images/people/leonardo-pesci.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/leonardo-pesci.jpg",
+      "keywords": [
+        "Critical security studies",
+        "Non-state actors",
+        "Religion"
+      ]
     },
     {
       "name": "Dr Li Yang",
@@ -970,7 +1462,14 @@
       "orcid": "0000-0000-0000-0000",
       "role": null,
       "affiliation": "Horizon Europe ReConnect China Project",
-      "photo": "https://netsec-cost.eu/assets/images/people/li-yang.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/li-yang.jpg",
+      "keywords": [
+        "Economic security",
+        "European security",
+        "European strategic autonomy",
+        "EU–China relations",
+        "Geoeconomic competition"
+      ]
     },
     {
       "name": "Dr Liliana Pasquale",
@@ -981,7 +1480,14 @@
       "orcid": "0000-0001-9673-3054",
       "role": "Management Committee · Ireland",
       "affiliation": "University College Dublin",
-      "photo": "https://netsec-cost.eu/assets/images/people/liliana-pasquale.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/liliana-pasquale.jpg",
+      "keywords": [
+        "AI",
+        "Cybersecurity",
+        "Design",
+        "Requirements",
+        "Software engineering"
+      ]
     },
     {
       "name": "Dr Linde Desmaele",
@@ -992,7 +1498,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Leiden University",
-      "photo": "https://netsec-cost.eu/assets/images/people/linde-desmaele.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/linde-desmaele.jpg",
+      "keywords": [
+        "Alliance politics",
+        "European security",
+        "Nuclear politics",
+        "Transatlantic relations"
+      ]
     },
     {
       "name": "Lucian Bumeder",
@@ -1003,7 +1515,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "IFSH",
-      "photo": "https://netsec-cost.eu/assets/images/people/lucian-bumeder.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/lucian-bumeder.jpg",
+      "keywords": [
+        "Arms control",
+        "Deterrence",
+        "Nuclear strategy",
+        "Russian foreign policy"
+      ]
     },
     {
       "name": "Dr Ludovica Castelli",
@@ -1014,7 +1532,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Harvard's Belfer Center",
-      "photo": "https://netsec-cost.eu/assets/images/people/ludovica-castelli.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/ludovica-castelli.jpg",
+      "keywords": [
+        "Discourse",
+        "Metaphors",
+        "Nuclear politics"
+      ]
     },
     {
       "name": "Mr Lukas Benjamin Wahden",
@@ -1025,7 +1548,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Sciences Po Paris",
-      "photo": "https://netsec-cost.eu/assets/images/people/lukas-wahden.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/lukas-wahden.jpg",
+      "keywords": [
+        "Arctic security",
+        "Maritime security",
+        "Northern European security",
+        "Russian foreign policy"
+      ]
     },
     {
       "name": "Mr Mahmoud Javadi",
@@ -1036,7 +1565,12 @@
       "orcid": "0000-0003-1047-8422",
       "role": null,
       "affiliation": "Vrije Universiteit Brussel (VUB)",
-      "photo": "https://netsec-cost.eu/assets/images/people/mahmoud-javadi.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/mahmoud-javadi.jpg",
+      "keywords": [
+        "Defence innovation",
+        "Digital military infrastructure",
+        "Transatlantic security"
+      ]
     },
     {
       "name": "Dr Marcel Berni",
@@ -1047,7 +1581,10 @@
       "orcid": "0000-0002-2932-8654",
       "role": null,
       "affiliation": "Military Academy at the Swiss Federal Institute of Technology (ETH) in Zurich",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Strategic studies"
+      ]
     },
     {
       "name": "Mr Marco Cifra",
@@ -1058,7 +1595,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Center for High Defence Studies",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Human rights",
+        "International humanitarian law",
+        "International law",
+        "Security and defence"
+      ]
     },
     {
       "name": "Dr María Lozano Vicario",
@@ -1069,7 +1612,12 @@
       "orcid": "0009-0006-8410-6655",
       "role": null,
       "affiliation": "UNED",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "EU",
+        "Nationalism",
+        "Separatism"
+      ]
     },
     {
       "name": "Dr Marie Robin",
@@ -1080,7 +1628,8 @@
       "orcid": null,
       "role": "Action Vice-Chair · Grant Holder Scientific Representative · Management Committee · Netherlands",
       "affiliation": "Leiden University",
-      "photo": "https://netsec-cost.eu/assets/images/people/marie-robin.png"
+      "photo": "https://netsec-cost.eu/assets/images/people/marie-robin.png",
+      "keywords": []
     },
     {
       "name": "Prof. Marina Henke",
@@ -1091,7 +1640,12 @@
       "orcid": null,
       "role": "Management Committee · Germany",
       "affiliation": "Hertie School",
-      "photo": "https://netsec-cost.eu/assets/images/people/marina-henke.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/marina-henke.jpg",
+      "keywords": [
+        "Grand strategy",
+        "Military interventions",
+        "Nuclear security"
+      ]
     },
     {
       "name": "Dr Marius Ghincea",
@@ -1102,7 +1656,14 @@
       "orcid": "0000-0001-8061-6769",
       "role": null,
       "affiliation": "ETH Zürich",
-      "photo": "https://netsec-cost.eu/assets/images/people/marius-ghincea.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/marius-ghincea.jpg",
+      "keywords": [
+        "Common foreign and security policy",
+        "Comparative foreign policy analysis",
+        "Domestic politics of foreign and security policy",
+        "European integration",
+        "Great power competition"
+      ]
     },
     {
       "name": "Prof. Mark Rhinard",
@@ -1113,7 +1674,13 @@
       "orcid": "0000-0002-1903-4257",
       "role": null,
       "affiliation": "Stockholm University",
-      "photo": "https://netsec-cost.eu/assets/images/people/mark-rhinard.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/mark-rhinard.jpg",
+      "keywords": [
+        "Civil protection",
+        "Crisis management",
+        "Diplomacy",
+        "European security"
+      ]
     },
     {
       "name": "Dr Marko Kovačević",
@@ -1124,7 +1691,14 @@
       "orcid": "0000-0002-6799-0411",
       "role": null,
       "affiliation": "University of Belgrade, Faculty of Political Science",
-      "photo": "https://netsec-cost.eu/assets/images/people/marko-kovacevic.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/marko-kovacevic.jpg",
+      "keywords": [
+        "Critical security studies",
+        "International security",
+        "Regional security cooperation and governance",
+        "Role theory",
+        "Small states' foreign and security policy"
+      ]
     },
     {
       "name": "Mr Martin Haváček",
@@ -1135,7 +1709,14 @@
       "orcid": "0000-0002-1276-2702",
       "role": "Management Committee · Czechia",
       "affiliation": "VSB, Technical University of Ostrava",
-      "photo": "https://netsec-cost.eu/assets/images/people/martin-havacek.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/martin-havacek.jpg",
+      "keywords": [
+        "Adversarial robustness",
+        "Counter-UAV detection",
+        "Machine learning for security",
+        "Thermal imaging",
+        "Visual threat detection"
+      ]
     },
     {
       "name": "Dr Mattia Sguazzini",
@@ -1146,7 +1727,14 @@
       "orcid": "0000-0001-9751-8508",
       "role": null,
       "affiliation": "University of Genoa",
-      "photo": "https://netsec-cost.eu/assets/images/people/mattia-sguazzini.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/mattia-sguazzini.jpg",
+      "keywords": [
+        "Cybersecurity governance",
+        "Digital sovereignty",
+        "Economic security",
+        "European security",
+        "Text as data"
+      ]
     },
     {
       "name": "Mr Maximilian Reinold",
@@ -1157,7 +1745,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "SciencesPo Paris, Center for International Studies (CERI)",
-      "photo": "https://netsec-cost.eu/assets/images/people/maximilian-reinold.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/maximilian-reinold.jpg",
+      "keywords": [
+        "International order",
+        "Maritime security",
+        "Ocean governance",
+        "Security cooperation"
+      ]
     },
     {
       "name": "Dr Megghi Pengili",
@@ -1168,7 +1762,14 @@
       "orcid": "0000-0002-7218-799X",
       "role": null,
       "affiliation": "CeFLI-Rome / University of Leeds",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Crisis response",
+        "Defence innovation governance",
+        "Knowledge quality",
+        "Public-private ecosystems",
+        "Scenario foresight and planning"
+      ]
     },
     {
       "name": "Mr Mehdi Yadir Goldfeil",
@@ -1179,7 +1780,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Paris 1",
-      "photo": "https://netsec-cost.eu/assets/images/people/mehdi-yadir-goldfeil.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/mehdi-yadir-goldfeil.jpg",
+      "keywords": [
+        "Digital sovereignty",
+        "Grand strategy",
+        "Submarine cables",
+        "Technology strategy"
+      ]
     },
     {
       "name": "Dr Mehmet Babacan",
@@ -1190,7 +1797,14 @@
       "orcid": "0000-0003-1420-7726",
       "role": null,
       "affiliation": "Yildiz Technical University",
-      "photo": "https://netsec-cost.eu/assets/images/people/mehmet-babacan.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/mehmet-babacan.jpg",
+      "keywords": [
+        "Diplomacy",
+        "Foreign policy",
+        "International relations",
+        "Security studies",
+        "Turkish foreign policy"
+      ]
     },
     {
       "name": "Ms Meret Steybe",
@@ -1201,7 +1815,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "ETH Zürich, Center for Security Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/meret-steybe.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/meret-steybe.jpg",
+      "keywords": [
+        "EU foreign policy",
+        "German security policy",
+        "Policy evaluation"
+      ]
     },
     {
       "name": "Mr Milan Hiber",
@@ -1212,7 +1831,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "University of Belgrade, Faculty of Political Science",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Populism",
+        "Populist securitisation",
+        "Securitisation",
+        "Security studies"
+      ]
     },
     {
       "name": "Dr Mir Hassan",
@@ -1223,7 +1848,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Mykolas Romeris University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "AI reliability",
+        "Distributed intelligence",
+        "Federated learning",
+        "Privacy-preserving machine learning",
+        "Trustworthy AI"
+      ]
     },
     {
       "name": "Mr Mohamed El Yamine Atrouche",
@@ -1234,7 +1866,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "The British American Security Information Council (BASIC) / The Comprehensive Nuclear-Test-Ban Treaty Organization (CTBTO)",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "AI safety",
+        "Emerging and disruptive technologies",
+        "Nuclear non-proliferation",
+        "Nuclear security",
+        "Risk reduction"
+      ]
     },
     {
       "name": "Prof. Monika Gabriela Bartoszewicz",
@@ -1245,7 +1884,12 @@
       "orcid": "0000-0002-5372-8236",
       "role": "Management Committee · Norway",
       "affiliation": "UiT The Arctic University of Norway",
-      "photo": "https://netsec-cost.eu/assets/images/people/monika-gabriela-bartoszewicz.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/monika-gabriela-bartoszewicz.jpg",
+      "keywords": [
+        "Geopolitics",
+        "Societal security",
+        "Terrorism and political violence"
+      ]
     },
     {
       "name": "Prof. Monika Sus",
@@ -1256,7 +1900,13 @@
       "orcid": "0000-0002-5916-3555",
       "role": null,
       "affiliation": "Polish Academy of Sciences",
-      "photo": "https://netsec-cost.eu/assets/images/people/monika-sus.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/monika-sus.jpg",
+      "keywords": [
+        "European security",
+        "EU–NATO relations",
+        "Informality",
+        "Nuclear deterrence"
+      ]
     },
     {
       "name": "Dr Moritz Weiss",
@@ -1267,7 +1917,13 @@
       "orcid": "0000-0001-9311-6480",
       "role": "Action Chair",
       "affiliation": "LMU Munich",
-      "photo": "https://netsec-cost.eu/assets/images/people/moritz-weiss.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/moritz-weiss.jpg",
+      "keywords": [
+        "Digital governance",
+        "International security",
+        "Political economy",
+        "Power"
+      ]
     },
     {
       "name": "Dr Mykhailo Mosora",
@@ -1278,7 +1934,13 @@
       "orcid": "0000-0002-5990-9687",
       "role": null,
       "affiliation": "Carpathian Institute of Analytics \"FrankoLytics\"",
-      "photo": "https://netsec-cost.eu/assets/images/people/mykhailo-mosora.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/mykhailo-mosora.jpg",
+      "keywords": [
+        "EU",
+        "Political conflict",
+        "Regional development",
+        "Separatism"
+      ]
     },
     {
       "name": "Ms Nadine Klopf",
@@ -1289,7 +1951,14 @@
       "orcid": "0000-0001-7642-4369",
       "role": null,
       "affiliation": "Kiel University",
-      "photo": "https://netsec-cost.eu/assets/images/people/nadine-klopf.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/nadine-klopf.jpg",
+      "keywords": [
+        "Crisis",
+        "Discourse",
+        "Identity",
+        "International relations theory",
+        "Ontological security"
+      ]
     },
     {
       "name": "Dr Niklas Karlén",
@@ -1300,7 +1969,14 @@
       "orcid": "0000-0001-8428-4861",
       "role": null,
       "affiliation": "Swedish Defence University",
-      "photo": "https://netsec-cost.eu/assets/images/people/niklas-karlen.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/niklas-karlen.jpg",
+      "keywords": [
+        "Civil wars",
+        "Covert action",
+        "Interventions",
+        "Proxy warfare",
+        "US foreign policy"
+      ]
     },
     {
       "name": "Prof. Nikolaos Tzifakis",
@@ -1311,7 +1987,11 @@
       "orcid": "0000-0003-4653-6882",
       "role": "WG1 Co-Leader",
       "affiliation": "University of the Peloponnese",
-      "photo": "https://netsec-cost.eu/assets/images/people/nikolaos-tzifakis.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/nikolaos-tzifakis.jpg",
+      "keywords": [
+        "EU foreign policy",
+        "Security studies"
+      ]
     },
     {
       "name": "Dr Noela Mahmutaj",
@@ -1322,7 +2002,12 @@
       "orcid": null,
       "role": "Management Committee · Albania",
       "affiliation": "University of Tirana",
-      "photo": "https://netsec-cost.eu/assets/images/people/noela-mahmutaj.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/noela-mahmutaj.jpg",
+      "keywords": [
+        "Foreign policy",
+        "Geopolitics",
+        "Security studies"
+      ]
     },
     {
       "name": "Dr Noemi Nardi",
@@ -1333,7 +2018,14 @@
       "orcid": "0009-0004-5367-4065",
       "role": null,
       "affiliation": "University of Padova",
-      "photo": "https://netsec-cost.eu/assets/images/people/noemi-nardi.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/noemi-nardi.jpg",
+      "keywords": [
+        "Contemporary history",
+        "Counter-terrorism",
+        "International relations",
+        "Security policies",
+        "Terrorism"
+      ]
     },
     {
       "name": "Dr Oleg Klymenkov",
@@ -1344,7 +2036,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Institute of Telecommunications and Global Information Space, National Academy of Sciences of Ukraine",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "AI and big data analytics",
+        "Coordinated information campaigns",
+        "Cybersecurity",
+        "Foreign information manipulation and interference (FIMI)",
+        "Hybrid threats"
+      ]
     },
     {
       "name": "Prof. Olivier Schmitt",
@@ -1355,7 +2054,14 @@
       "orcid": "0000-0003-1366-6621",
       "role": "Management Committee · Denmark",
       "affiliation": "Institute for Military Operations, Royal Danish Defence College",
-      "photo": "https://netsec-cost.eu/assets/images/people/olivier-schmitt.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/olivier-schmitt.jpg",
+      "keywords": [
+        "Alliance politics",
+        "Economic security",
+        "European security",
+        "Military operations",
+        "Strategic studies"
+      ]
     },
     {
       "name": "Dr Pınar Akgül",
@@ -1366,7 +2072,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Giresun University",
-      "photo": "https://netsec-cost.eu/assets/images/people/p-nar-akgul.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/p-nar-akgul.jpg",
+      "keywords": [
+        "Cooperation",
+        "Energy security",
+        "European security",
+        "Regionalism"
+      ]
     },
     {
       "name": "Prof. Pınar Bilgin",
@@ -1377,7 +2089,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Bilkent University",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Critical IR",
+        "Critical security studies",
+        "Postcolonial IR",
+        "Security and space"
+      ]
     },
     {
       "name": "Mr Pablo Arriazu",
@@ -1388,7 +2106,14 @@
       "orcid": "0009-0000-5391-3143",
       "role": null,
       "affiliation": "National University of Distance Education (UNED)",
-      "photo": "https://netsec-cost.eu/assets/images/people/pablo-arriazu.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/pablo-arriazu.jpg",
+      "keywords": [
+        "European security and defence",
+        "Medium powers",
+        "Small states",
+        "Space security",
+        "Strategy and deterrence"
+      ]
     },
     {
       "name": "Prof. Paulina Polko",
@@ -1399,7 +2124,11 @@
       "orcid": "0000-0002-9770-7373",
       "role": "Management Committee · Poland",
       "affiliation": "Akademia WSB, WSB University",
-      "photo": "https://netsec-cost.eu/assets/images/people/paulina-polko.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/paulina-polko.jpg",
+      "keywords": [
+        "Migration-security nexus",
+        "Securitisation"
+      ]
     },
     {
       "name": "Mr Pavle Nedić",
@@ -1410,7 +2139,13 @@
       "orcid": "0000-0002-7055-0628",
       "role": null,
       "affiliation": "Institute of International Politics and Economics",
-      "photo": "https://netsec-cost.eu/assets/images/people/pavle-nedic.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/pavle-nedic.jpg",
+      "keywords": [
+        "Foreign policy",
+        "International relations",
+        "Realism",
+        "Security studies"
+      ]
     },
     {
       "name": "Prof. Pavlosioannis Koktsidis",
@@ -1421,7 +2156,13 @@
       "orcid": "0000-0001-8144-8963",
       "role": null,
       "affiliation": "Anatolia American University",
-      "photo": "https://netsec-cost.eu/assets/images/people/pavlosioannis-koktsidis.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/pavlosioannis-koktsidis.jpg",
+      "keywords": [
+        "Conflict studies",
+        "Diplomacy",
+        "Foreign policy",
+        "Geopolitics"
+      ]
     },
     {
       "name": "Mr Pieter Zhao",
@@ -1432,7 +2173,14 @@
       "orcid": "0000-0003-2830-2433",
       "role": null,
       "affiliation": "Erasmus University Rotterdam",
-      "photo": "https://netsec-cost.eu/assets/images/people/pieter-zhao.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/pieter-zhao.jpg",
+      "keywords": [
+        "History",
+        "Irregular warfare",
+        "Maritime security",
+        "Maritime strategy",
+        "Non-state actors"
+      ]
     },
     {
       "name": "Dr Rafael Hurtado-Valdivieso",
@@ -1443,7 +2191,12 @@
       "orcid": "0009-0000-8677-7598",
       "role": null,
       "affiliation": "Colombian Navy",
-      "photo": "https://netsec-cost.eu/assets/images/people/rafael-hurtado-valdivieso.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/rafael-hurtado-valdivieso.jpg",
+      "keywords": [
+        "Environmental security",
+        "Maritime security",
+        "Political violence"
+      ]
     },
     {
       "name": "Dr Revecca Pedi",
@@ -1454,7 +2207,8 @@
       "orcid": null,
       "role": "WG4 Leader · Management Committee · Greece",
       "affiliation": "University of Macedonia",
-      "photo": "https://netsec-cost.eu/assets/images/people/revecca-pedi.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/revecca-pedi.jpg",
+      "keywords": []
     },
     {
       "name": "Dr Reza Javadi",
@@ -1465,7 +2219,14 @@
       "orcid": "0009-0005-6691-4790",
       "role": null,
       "affiliation": "University of Tehran",
-      "photo": "https://netsec-cost.eu/assets/images/people/reza-javadi.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/reza-javadi.jpg",
+      "keywords": [
+        "British politics",
+        "European security",
+        "Middle east politics",
+        "Non-state actors",
+        "Pmscs"
+      ]
     },
     {
       "name": "Mr Richard Skalt",
@@ -1476,7 +2237,12 @@
       "orcid": "0009-0001-0492-0889",
       "role": null,
       "affiliation": "TÜV SÜD",
-      "photo": "https://netsec-cost.eu/assets/images/people/richard-skalt.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/richard-skalt.jpg",
+      "keywords": [
+        "AI regulation",
+        "Cybersecurity regulation",
+        "International security"
+      ]
     },
     {
       "name": "Dr Roie Yellinek",
@@ -1487,7 +2253,16 @@
       "orcid": "0000-0002-2966-1801",
       "role": null,
       "affiliation": "The Geopolitics Lab",
-      "photo": "https://netsec-cost.eu/assets/images/people/roie-yellinek.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/roie-yellinek.jpg",
+      "keywords": [
+        "China–middle east",
+        "Geopolitics of AI",
+        "Great-power competition",
+        "Israel foreign policy",
+        "Middle East security",
+        "Regional security",
+        "Strategic studies"
+      ]
     },
     {
       "name": "Ms Rusudan Zabakhidze",
@@ -1498,7 +2273,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Swedish Defence University",
-      "photo": "https://netsec-cost.eu/assets/images/people/rusudan-zabakhidze.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/rusudan-zabakhidze.jpg",
+      "keywords": [
+        "Civil defence",
+        "Civil-military relations",
+        "Militarisation",
+        "Non-state actors"
+      ]
     },
     {
       "name": "Dr Sandra Cvikić",
@@ -1509,7 +2290,14 @@
       "orcid": null,
       "role": "Management Committee · Croatia",
       "affiliation": "Ivo Pilar Institut of Social Sciences, Regional Center Vukovar",
-      "photo": "https://netsec-cost.eu/assets/images/people/sandra-cvikic.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/sandra-cvikic.jpg",
+      "keywords": [
+        "Digital transformation",
+        "Knowledge transfer",
+        "Sociology of migration and security",
+        "Sociology of war",
+        "Transitional justice"
+      ]
     },
     {
       "name": "Prof. Sanne Cornelia J. Verschuren",
@@ -1520,7 +2308,12 @@
       "orcid": "0000-0001-7977-361X",
       "role": null,
       "affiliation": "Boston University",
-      "photo": "https://netsec-cost.eu/assets/images/people/sanne-cornelia-j-verschuren.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/sanne-cornelia-j-verschuren.jpg",
+      "keywords": [
+        "Military technology",
+        "Nuclear weapons",
+        "Strategic thinking"
+      ]
     },
     {
       "name": "Ms Sara Russo",
@@ -1531,7 +2324,13 @@
       "orcid": "0009-0004-8176-8712",
       "role": null,
       "affiliation": "CASD",
-      "photo": "https://netsec-cost.eu/assets/images/people/sara-russo.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/sara-russo.jpg",
+      "keywords": [
+        "Cognitive warfare",
+        "Hybrid threats",
+        "Influence",
+        "Organisation studies"
+      ]
     },
     {
       "name": "Dr Šárka Kolmašová",
@@ -1542,7 +2341,8 @@
       "orcid": null,
       "role": null,
       "affiliation": "Metropolitan University Prague",
-      "photo": "https://netsec-cost.eu/assets/images/people/sarka-kolmasova.jpeg"
+      "photo": "https://netsec-cost.eu/assets/images/people/sarka-kolmasova.jpeg",
+      "keywords": []
     },
     {
       "name": "Mr Saurav Narain",
@@ -1553,7 +2353,14 @@
       "orcid": "0000-0002-6049-9777",
       "role": null,
       "affiliation": "Leiden University",
-      "photo": "https://netsec-cost.eu/assets/images/people/saurav-narain.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/saurav-narain.jpg",
+      "keywords": [
+        "Counterterrorism",
+        "Multilateralism",
+        "Peacekeeping",
+        "Transnational and human security",
+        "UN"
+      ]
     },
     {
       "name": "Prof. Seyithan Ahmet Ates",
@@ -1564,7 +2371,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Ankara University of Social Sciences",
-      "photo": "https://netsec-cost.eu/assets/images/people/seyithan-ahmet-ates.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/seyithan-ahmet-ates.jpg",
+      "keywords": [
+        "Defence economics",
+        "Defence industry",
+        "Dual use technologies",
+        "Technology spillovers"
+      ]
     },
     {
       "name": "Dr Silvia D'Amato",
@@ -1575,7 +2388,8 @@
       "orcid": null,
       "role": "WG3 Co-Leader",
       "affiliation": "James Madison University",
-      "photo": "https://netsec-cost.eu/assets/images/people/silvia-damato.jpeg"
+      "photo": "https://netsec-cost.eu/assets/images/people/silvia-damato.jpeg",
+      "keywords": []
     },
     {
       "name": "Ms Skender Jashari",
@@ -1586,7 +2400,14 @@
       "orcid": "0009-0003-6943-7817",
       "role": null,
       "affiliation": null,
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "AI",
+        "Counter-terrorism",
+        "Criminology",
+        "Hybrid warfare",
+        "OSINT"
+      ]
     },
     {
       "name": "Dr Sonja Stojanovic Gajic",
@@ -1597,7 +2418,13 @@
       "orcid": "0009-0000-4232-8133",
       "role": null,
       "affiliation": "Center for Advanced Studies, the University of Rijeka",
-      "photo": "https://netsec-cost.eu/assets/images/people/sonja-stojanovic-gajic.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/sonja-stojanovic-gajic.jpg",
+      "keywords": [
+        "Autocratisation",
+        "Democratic resistance",
+        "Policing",
+        "Security practices"
+      ]
     },
     {
       "name": "Dr Sophie Enos-Attali",
@@ -1608,7 +2435,12 @@
       "orcid": null,
       "role": null,
       "affiliation": "Catholic University of Paris",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Military neutrality",
+        "Security politics",
+        "Small states"
+      ]
     },
     {
       "name": "Prof. Sprincean Serghei",
@@ -1619,7 +2451,14 @@
       "orcid": "0000-0002-7411-9958",
       "role": null,
       "affiliation": "Moldova State University. Institute of Legal, Political and Sociological Research",
-      "photo": "https://netsec-cost.eu/assets/images/people/sprincean-serghei.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/sprincean-serghei.jpg",
+      "keywords": [
+        "Human security",
+        "National security",
+        "Political bioethics",
+        "Pressure groups",
+        "Research ethics"
+      ]
     },
     {
       "name": "Dr Tanja Pavleska",
@@ -1630,7 +2469,13 @@
       "orcid": null,
       "role": "Management Committee · Slovenia",
       "affiliation": "Jozef Stefan Institute",
-      "photo": "https://netsec-cost.eu/assets/images/people/tanja-pavleska.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/tanja-pavleska.jpg",
+      "keywords": [
+        "AI",
+        "Cybersecurity",
+        "Governance",
+        "Policy frameworks"
+      ]
     },
     {
       "name": "Mr Tawhidur Rahman",
@@ -1641,7 +2486,11 @@
       "orcid": "0000-0002-0985-6417",
       "role": null,
       "affiliation": "Bangladesh",
-      "photo": "https://netsec-cost.eu/assets/images/people/tawhidur-rahman.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/tawhidur-rahman.jpg",
+      "keywords": [
+        "Cybersecurity",
+        "Policy and AI ethics"
+      ]
     },
     {
       "name": "Ms Teodora Stoicescu",
@@ -1652,7 +2501,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "National University of Political Studies and Public Administration",
-      "photo": "https://netsec-cost.eu/assets/images/people/teodora-stoicescu.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/teodora-stoicescu.jpg",
+      "keywords": [
+        "Feminist studies",
+        "Gender-based violence",
+        "International jurisprudence",
+        "Transitional justice"
+      ]
     },
     {
       "name": "Dr Tim Sweijs",
@@ -1663,7 +2518,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "The Hague Centre for Strategic Studies",
-      "photo": "https://netsec-cost.eu/assets/images/people/tim-sweijs.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/tim-sweijs.jpg",
+      "keywords": [
+        "Coercion",
+        "Defence",
+        "Security",
+        "Strategy",
+        "War"
+      ]
     },
     {
       "name": "Dr Tolga Cikrikci",
@@ -1674,7 +2536,14 @@
       "orcid": "0000-0001-5102-0907",
       "role": null,
       "affiliation": "Giresun University",
-      "photo": "https://netsec-cost.eu/assets/images/people/tolga-c-kr-kc.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/tolga-c-kr-kc.jpg",
+      "keywords": [
+        "Global governance",
+        "Human rights",
+        "International law",
+        "International organisations",
+        "International security"
+      ]
     },
     {
       "name": "Ms Vasiliki Plessia Aravani",
@@ -1685,7 +2554,13 @@
       "orcid": null,
       "role": null,
       "affiliation": "Vienna School of International Studies, University of Vienna",
-      "photo": "https://netsec-cost.eu/assets/images/people/vasiliki-plessia-aravani.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/vasiliki-plessia-aravani.jpg",
+      "keywords": [
+        "Emerging technology",
+        "Military innovation",
+        "Security and defence",
+        "Transatlantic security"
+      ]
     },
     {
       "name": "Mr Vladyslav Vilihura",
@@ -1696,7 +2571,13 @@
       "orcid": "0000-0002-1137-2382",
       "role": null,
       "affiliation": "V. N. Karazin Kharkiv National University",
-      "photo": "https://netsec-cost.eu/assets/images/people/vladyslav-vilihura.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/vladyslav-vilihura.jpg",
+      "keywords": [
+        "Cryptography",
+        "Database security",
+        "Information security",
+        "Post-quantum security"
+      ]
     },
     {
       "name": "Dr Wendy He",
@@ -1707,7 +2588,15 @@
       "orcid": "0009-0004-8098-4093",
       "role": null,
       "affiliation": "College of Fellows, University of Tübingen",
-      "photo": "https://netsec-cost.eu/assets/images/people/wendy-he.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/wendy-he.jpg",
+      "keywords": [
+        "Foreign policy analysis",
+        "International relations",
+        "International security",
+        "Judgment and decision-making",
+        "Political psychology",
+        "US–China relations"
+      ]
     },
     {
       "name": "Ms Yanina Shved-Dogrul",
@@ -1718,7 +2607,13 @@
       "orcid": "0000-0001-8631-5908",
       "role": null,
       "affiliation": "Bogazici University",
-      "photo": "https://netsec-cost.eu/assets/images/people/yanina-shved-dogrul.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/yanina-shved-dogrul.jpg",
+      "keywords": [
+        "Black Sea security",
+        "European security",
+        "International relations",
+        "Regional cooperation"
+      ]
     },
     {
       "name": "Ms Yijun Xu",
@@ -1729,7 +2624,14 @@
       "orcid": null,
       "role": null,
       "affiliation": "Free University of Berlin",
-      "photo": null
+      "photo": null,
+      "keywords": [
+        "Divided nation",
+        "Peace vision",
+        "Plural peace",
+        "Positive peace",
+        "Unification"
+      ]
     },
     {
       "name": "Dr Zane Šime",
@@ -1740,7 +2642,13 @@
       "orcid": "0000-0002-4690-3243",
       "role": null,
       "affiliation": "Rīga Stradiņš University, RSU",
-      "photo": "https://netsec-cost.eu/assets/images/people/zane-sime.jpg"
+      "photo": "https://netsec-cost.eu/assets/images/people/zane-sime.jpg",
+      "keywords": [
+        "Diplomacy",
+        "Multilateralism",
+        "Regionalism",
+        "Science and innovation policies"
+      ]
     }
   ]
 }

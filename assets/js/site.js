@@ -1541,6 +1541,8 @@
       filterAll: 'All',
       filterPages: 'Pages',
       filterPeople: 'People',
+      fromSister: 'From eiss-europa.com',
+      partial: (words) => `No NetSec page has all of these words. Showing pages with: ${words}.`,
     },
     fr: {
       placeholder: 'Rechercher sur le site…',
@@ -1558,6 +1560,8 @@
       filterAll: 'Tout',
       filterPages: 'Pages',
       filterPeople: 'Personnes',
+      fromSister: 'Sur eiss-europa.com',
+      partial: (words) => `Aucune page NetSec ne contient tous ces mots. Pages contenant : ${words}.`,
     },
     de: {
       placeholder: 'Website durchsuchen…',
@@ -1575,6 +1579,8 @@
       filterAll: 'Alle',
       filterPages: 'Seiten',
       filterPeople: 'Personen',
+      fromSister: 'Auf eiss-europa.com',
+      partial: (words) => `Keine NetSec-Seite enthält alle diese Wörter. Seiten mit: ${words}.`,
     },
   };
 
@@ -1636,6 +1642,18 @@
   let allHits = [];              // Every hit from the last search, unfiltered
   let currentQuery = '';         // Kept so a chip can re-render without a re-query
   let activeFilter = 'all';      // 'all' | 'page' | 'bio'
+  let sisterHits = [];           // eiss-europa.com hits of the last search (#2392)
+  let partialWords = null;       // words matched when no page had them all (#2393)
+  let matcher = null;            // synonym matcher (#2394), null if unavailable
+  let sisterIndex = null;        // EissSearchExpand.sisterIndex(), null until loaded
+
+  // The sister site (#2392, #2394). Its Pagefind index is searched as an
+  // instance of its own, so its results never crowd out NetSec's and a
+  // failure there only empties its group. Its synonym list expands
+  // queries. Both are optional: search works without them.
+  const SISTER = 'https://eiss-europa.com/';
+  const SISTER_ORIGIN = 'https://eiss-europa.com';
+  const SISTER_MAX = 3;
 
   // Last error from Pagefind, surfaced in the overlay's meta line
   // alongside the user-facing message so a maintainer reading over
@@ -1663,6 +1681,14 @@
         // on the anchored section AND sees the matched word
         // highlighted in yellow.
         await mod.options({ highlightParam: 'pagefind-highlight' });
+        const X = await loadExpandModule();
+        if (X) {
+          // In the background, never awaited here: NetSec search does not
+          // wait for eiss-europa.com.
+          sisterIndex = X.sisterIndex(mod, '/pagefind/', SISTER + 'pagefind/');
+          sisterIndex.start();
+        }
+        await loadVocabulary(X);
         pagefind = mod;
         return mod;
       } catch (e) {
@@ -1673,6 +1699,52 @@
       }
     })();
     return pagefindPromise;
+  }
+
+  // ── Sister index and synonyms (#2392, #2394) ─────────────────
+  function fetchJson(url) {
+    return fetch(url, { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+  }
+
+  // The expansion code (assets/js/search-expand.js, identical to EISS's
+  // copy) loads with the index, so pages that never search never fetch it.
+  function loadExpandModule() {
+    if (window.EissSearchExpand) return Promise.resolve(window.EissSearchExpand);
+    return new Promise((resolve) => {
+      const el = document.createElement('script');
+      // The ?v= token of site.js, stamped at deploy, so a new site.js
+      // never runs against a cached older search-expand.js.
+      const own = document.querySelector('script[src*="/assets/js/site.js"]');
+      const token = own ? (own.getAttribute('src').split('?')[1] || '') : '';
+      el.src = '/assets/js/search-expand.js' + (token ? '?' + token : '');
+      el.onload = () => resolve(window.EissSearchExpand || null);
+      el.onerror = () => resolve(null);
+      document.head.appendChild(el);
+    });
+  }
+
+  // A malformed list leaves search without synonyms, never without results.
+  async function loadVocabulary(X) {
+    if (!X) return;
+    const vocab = await X.settleWithin(fetchJson(SISTER + 'data/search-synonyms.json'), 1500, null);
+    try {
+      if (vocab) matcher = X.buildMatcher(vocab);
+    } catch (e) {
+      matcher = null;
+      console.warn('Search: synonym list unreadable', e);
+    }
+  }
+
+  // Compares the parsed origin: a prefix test on the string would also
+  // match a host such as eiss-europa.com.example.org.
+  function isSisterHit(hit) {
+    try {
+      return new URL(String(hit.url || ''), window.location.href).origin === SISTER_ORIGIN;
+    } catch (e) {
+      return false;
+    }
   }
 
   // ── Build the overlay DOM (once, on first open) ──────────────
@@ -1738,7 +1810,7 @@
         !e.target.closest('[data-search-filter]')
       ) {
         e.preventDefault();
-        const a = list.children[activeIndex]?.querySelector('a');
+        const a = optionsOf(list)[activeIndex]?.querySelector('a');
         if (a) a.click();
       }
     });
@@ -1781,6 +1853,8 @@
     activeIndex = -1;
     currentResults = [];
     allHits = [];
+    sisterHits = [];
+    partialWords = null;
     currentQuery = query;
     // Every query starts from All. Carrying a filter across queries would let
     // a chip pressed two searches ago silently hide the new results, and the
@@ -1812,10 +1886,29 @@
       // is interpreted as "filter by a `language` metadata field
       // on each page", which we never set, so it threw / returned
       // nothing. Empty options is correct.
-      const search = await pf.search(query);
-      // search.results is a Promise array of hit handles. Resolve
-      // the first ~12 — Pagefind returns ranked results lazily.
-      const hits = await Promise.all(search.results.slice(0, 12).map((r) => r.data()));
+      // NetSec and eiss-europa.com, searched apart and in parallel: the
+      // query, its synonym variants (#2394), and each word alone when no
+      // page of that site has them all (#2393).
+      const X = window.EissSearchExpand;
+      const ownSearch = (q) => pf.search(q).then((r) => r.results);
+      const [mine, theirs] = await Promise.all([
+        X ? X.searchAll(ownSearch, query, matcher) : ownSearch(query).then((results) => ({ results, partialWords: null })),
+        X && sisterIndex ? X.searchAll(sisterIndex.search, query, matcher) : { results: [], partialWords: null },
+      ]);
+      // A newer keystroke may have superseded this query.
+      if (currentQuery !== query) return;
+      // Pagefind returns ranked results lazily: resolve the first 12 of
+      // NetSec, and a few of eiss-europa.com (each within a time limit).
+      const [hits, sister] = await Promise.all([
+        Promise.all(mine.results.slice(0, 12).map((r) => r.data())),
+        sisterIndex ? sisterIndex.load(theirs.results, SISTER_MAX * 2) : [],
+      ]);
+      if (currentQuery !== query) return;
+      // eiss-europa.com pages with only some of the words are left out
+      // when NetSec has pages with all of them.
+      const sisterPartialOnly = theirs.partialWords && mine.results.length && !mine.partialWords;
+      sisterHits = sisterPartialOnly ? [] : (X ? X.uniqueTitles(sister) : sister).slice(0, SISTER_MAX);
+      partialWords = mine.partialWords || (!hits.length && sisterHits.length ? theirs.partialWords : null);
       allHits = hits;
       renderResults(hits, query);
     } catch (e) {
@@ -1852,6 +1945,8 @@
     }
 
     row.hidden = false;
+    // The chips filter NetSec hits. The eiss-europa.com group is labelled
+    // apart, shows under All only, and is not counted here (#2392).
     const counts = { all: hits.length, page: pages, bio: people };
     const labels = { all: t.filterAll, page: t.filterPages, bio: t.filterPeople };
     row.querySelectorAll('[data-search-filter]').forEach((chip) => {
@@ -1866,7 +1961,7 @@
     const list = overlay.querySelector('.search-results');
     const input = overlay.querySelector('.search-input');
 
-    if (hits.length === 0) {
+    if (hits.length === 0 && sisterHits.length === 0) {
       meta.textContent = `${t.noResults} "${query}"`;
       list.innerHTML = '';
       input.setAttribute('aria-expanded', 'false');
@@ -1882,11 +1977,31 @@
       ? hits
       : hits.filter((hit) => isBioHit(hit) === (activeFilter === 'bio'));
 
-    currentResults = shown;
-    meta.textContent = t.resultsCount(shown.length);
+    // The sister site's hits show under All only, as their own group of
+    // the listbox. The keyboard order stays one list (#2392).
+    const sister = activeFilter === 'all' ? sisterHits : [];
+    currentResults = shown.concat(sister);
+    const count = t.resultsCount(currentResults.length);
+    meta.textContent = partialWords ? `${t.partial(partialWords.join(', '))} ${count}` : count;
     input.setAttribute('aria-expanded', 'true');
 
-    list.innerHTML = shown.map((hit, i) => renderHit(hit, i)).join('');
+    list.innerHTML = shown.map((hit, i) => renderHit(hit, i)).join('') +
+      (sister.length
+        // The shape ARIA allows inside a <ul role="listbox">: a
+        // presentational <li> holding a <ul role="group"> whose first item
+        // is its presentational label.
+        ? `<li role="none" class="search-group">
+             <ul role="group" class="search-group-list" aria-labelledby="search-group-sister">
+               <li role="presentation" class="search-group-label" id="search-group-sister">${escapeHtml(t.fromSister)}</li>
+               ${sister.map((hit, i) => renderPageHit(hit, shown.length + i)).join('')}
+             </ul>
+           </li>`
+        : '');
+  }
+
+  // The listbox options in keyboard order, inside the sister group too.
+  function optionsOf(list) {
+    return list.querySelectorAll('[role="option"]');
   }
 
   // Per-hit renderer. Directory bio hits get a richer card with the
@@ -1903,7 +2018,9 @@
     // Pagefind populates meta.title from the page's <title>; the
     // section heading comes via sub_results[0].title if the hit
     // matched within an anchored sub-section.
-    const title = escapeHtml(hit.meta.title || hit.url);
+    // eiss-europa.com titles end in " — EISS", which the group label says.
+    const raw = hit.meta.title || hit.url;
+    const title = escapeHtml(isSisterHit(hit) ? raw.replace(/\s+[—|]\s+EISS$/, '') : raw);
     const sub = hit.sub_results && hit.sub_results[0];
     const heading = sub ? escapeHtml(sub.title) : '';
     const url = sub ? sub.url : hit.url;
@@ -2003,7 +2120,7 @@
 
   function moveActive(delta) {
     const list = overlay.querySelector('.search-results');
-    const items = list.children;
+    const items = optionsOf(list);
     if (items.length === 0) return;
     activeIndex = (activeIndex + delta + items.length) % items.length;
     for (let i = 0; i < items.length; i++) {

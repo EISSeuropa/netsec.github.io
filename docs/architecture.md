@@ -193,6 +193,28 @@ flowchart TD
   name and filterable by WG. Both syncs regenerate the stubs, and
   `data-shape-check.yml` fails on any drift, so a member added or
   moved between WGs never silently drops out of search (#1218, #1428).
+- **Cross-site search** (v1.18.0). On first open the search also
+  opens the eiss-europa.com Pagefind index as a second Pagefind
+  instance (`createInstance`, wrapped by `sisterIndex()` in
+  `assets/js/search-expand.js`), when both `pagefind-entry.json` files
+  report the same Pagefind version. Each query searches the two indexes
+  apart and in parallel, so EISS pages never take the places of NetSec
+  results, and shows up to three eiss-europa.com results in their own
+  group of the listbox, labelled "From eiss-europa.com", after this
+  site's results (#2392). A query is also run in its synonym variants
+  from the shared trilingual list on eiss-europa.com (`dissuasion`
+  finds deterrence pages). `search-expand.js` is an identical copy of
+  the EISS file, and its tests are in the EISS repository
+  (`scripts/test-search-expand.mjs`) (#2394). When no NetSec page holds
+  every word, each word is searched on its own and pages holding more
+  of the words rank first, under a line naming the words matched
+  (#2393). Every eiss-europa.com step has a time limit of 1.5 seconds
+  and resolves to no EISS results when it fails (unreachable, slow, a
+  missing file, another Pagefind version, a malformed synonym list).
+  NetSec results never fail with it. Pagefind's `mergeIndex` was tried
+  first and dropped: it ranks both sites in one list, so EISS's 505
+  pages filled the results loaded, and one failed EISS file made every
+  later search on the page fail.
 
 ### Operator-facing
 
