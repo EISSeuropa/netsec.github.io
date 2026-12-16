@@ -2701,7 +2701,8 @@ body.search-open{overflow:hidden}
   border-bottom:1px solid var(--line);
   transition:background .12s var(--ease);
 }
-.search-results li:last-child a{border-bottom:0}
+.search-results > li:last-child > a,
+.search-group-list > li:last-child > a{border-bottom:0}
 .search-results a:hover,
 .search-results li.is-active a{
   background:linear-gradient(90deg,rgba(10,132,255,.10),rgba(10,132,255,.03));

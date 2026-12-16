@@ -7,6 +7,10 @@
 // - partialTerms(): when no page has every word, the words searched one by
 //   one.
 // - mergeResults(): the union of several Pagefind result lists, by page.
+// - searchAll(): one site's search, with the variants and the per-word
+//   fallback.
+// - sisterIndex(): the other site's index as a Pagefind instance of its
+//   own, which never delays or breaks this site's search.
 //
 // The vocabulary is https://eiss-europa.com/data/search-synonyms.json, built
 // by src/_data/searchVocabulary.js in the EISS repository.
@@ -171,5 +175,113 @@
       .map((x) => x.result);
   }
 
-  return { normalise, tokens, buildMatcher, findMatches, expand, partialTerms, mergeResults, MAX_VARIANTS };
+  // One site's search. `search` maps a term to a list of Pagefind results.
+  // The query and its synonym variants are merged by page. When no page
+  // has every word, each word is searched alone, pages with more of the
+  // words first, and partialWords lists the words that matched.
+  async function searchAll(search, query, matcher) {
+    const variants = matcher ? expand(query, matcher).variants : [];
+    const lists = await Promise.all([query].concat(variants).map(search));
+    const results = mergeResults(lists);
+    if (results.length) return { results, partialWords: null };
+    const words = partialTerms(query);
+    if (!words.length) return { results, partialWords: null };
+    const perWord = await Promise.all(words.map(search));
+    const partial = mergeResults(perWord, true);
+    const matched = words.filter((w, i) => (perWord[i] || []).length);
+    return { results: partial, partialWords: partial.length ? matched : null };
+  }
+
+  // The promise's value, or `fallback` when it rejects or takes longer
+  // than `ms`.
+  function settleWithin(promise, ms, fallback) {
+    let timer;
+    return Promise.race([
+      Promise.resolve(promise).catch(() => fallback),
+      new Promise((resolve) => {
+        timer = setTimeout(() => resolve(fallback), ms);
+      }),
+    ]).finally(() => clearTimeout(timer));
+  }
+
+  // The sister site's Pagefind index, searched as an instance of its own
+  // (Pagefind's createInstance). Its results never crowd out this site's,
+  // and a failure there (unreachable, slow, a missing file, another
+  // Pagefind version) only empties the sister group. Every call resolves.
+  // `mod` is this site's loaded pagefind.js, `ownBase` and `sisterBase`
+  // the two /pagefind/ addresses with a trailing slash. Options: `wait`
+  // (ms per step), `after` (a promise to wait for first, such as this
+  // site's own init) and `pagefindOptions` (passed to the instance).
+  function sisterIndex(mod, ownBase, sisterBase, options) {
+    const wait = (options && options.wait) || 1500;
+    const fetchFn = (options && options.fetch) || (typeof fetch === "function" ? fetch : null);
+    const getJson = (url) =>
+      fetchFn(url, { cache: "no-cache" }).then((r) => (r && r.ok ? r.json() : null));
+    let ready = null;
+    function start() {
+      if (!ready) {
+        ready = (async () => {
+          if (!mod || typeof mod.createInstance !== "function" || !fetchFn) return null;
+          if (options && options.after) await options.after;
+          const [own, other] = await Promise.all([
+            getJson(ownBase + "pagefind-entry.json"),
+            getJson(sisterBase + "pagefind-entry.json"),
+          ]);
+          // Indexes written by different Pagefind versions may not load
+          // in this site's pagefind.js.
+          if (!own || !other || own.version !== other.version) return null;
+          const instance = mod.createInstance({ basePath: sisterBase });
+          if (options && options.pagefindOptions) await instance.options(options.pagefindOptions);
+          await instance.init();
+          return instance;
+        })().catch(() => null);
+      }
+      return ready;
+    }
+    // After one wait for the load that came to nothing, later searches stop
+    // waiting for it, and pick the instance up if it arrives after all.
+    let gaveUp = false;
+    async function search(term) {
+      const instance = await settleWithin(start(), gaveUp ? 0 : wait, null);
+      if (!instance) {
+        gaveUp = true;
+        return [];
+      }
+      const res = await settleWithin(instance.search(term), wait, null);
+      return (res && res.results) || [];
+    }
+    // The data of the first `max` results that load in time.
+    async function load(results, max) {
+      const data = await Promise.all(results.slice(0, max).map((r) => settleWithin(r.data(), wait, null)));
+      return data.filter(Boolean);
+    }
+    return { start, search, load };
+  }
+
+  // One row per title: a person can have two pages on a site (a profile
+  // and a search stub).
+  function uniqueTitles(hits) {
+    const seen = new Set();
+    return hits.filter((d) => {
+      const key = String((d.meta && d.meta.title) || d.url).toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
+
+  return {
+    normalise,
+    tokens,
+    buildMatcher,
+    findMatches,
+    expand,
+    partialTerms,
+    mergeResults,
+    searchAll,
+    settleWithin,
+    sisterIndex,
+    uniqueTitles,
+    MAX_VARIANTS,
+  };
 });

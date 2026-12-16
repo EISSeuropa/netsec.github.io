@@ -1542,7 +1542,7 @@
       filterPages: 'Pages',
       filterPeople: 'People',
       fromSister: 'From eiss-europa.com',
-      partial: (words) => `No page has all of these words. Showing pages with: ${words}.`,
+      partial: (words) => `No NetSec page has all of these words. Showing pages with: ${words}.`,
     },
     fr: {
       placeholder: 'Rechercher sur le site…',
@@ -1561,7 +1561,7 @@
       filterPages: 'Pages',
       filterPeople: 'Personnes',
       fromSister: 'Sur eiss-europa.com',
-      partial: (words) => `Aucune page ne contient tous ces mots. Pages contenant : ${words}.`,
+      partial: (words) => `Aucune page NetSec ne contient tous ces mots. Pages contenant : ${words}.`,
     },
     de: {
       placeholder: 'Website durchsuchen…',
@@ -1580,7 +1580,7 @@
       filterPages: 'Seiten',
       filterPeople: 'Personen',
       fromSister: 'Auf eiss-europa.com',
-      partial: (words) => `Keine Seite enthält alle diese Wörter. Seiten mit: ${words}.`,
+      partial: (words) => `Keine NetSec-Seite enthält alle diese Wörter. Seiten mit: ${words}.`,
     },
   };
 
@@ -1645,9 +1645,11 @@
   let sisterHits = [];           // eiss-europa.com hits of the last search (#2392)
   let partialWords = null;       // words matched when no page had them all (#2393)
   let matcher = null;            // synonym matcher (#2394), null if unavailable
+  let sisterIndex = null;        // EissSearchExpand.sisterIndex(), null until loaded
 
-  // The sister site (#2392, #2394). Its Pagefind index is merged when both
-  // sites run the same Pagefind version, and its synonym list expands
+  // The sister site (#2392, #2394). Its Pagefind index is searched as an
+  // instance of its own, so its results never crowd out NetSec's and a
+  // failure there only empties its group. Its synonym list expands
   // queries. Both are optional: search works without them.
   const SISTER = 'https://eiss-europa.com/';
   const SISTER_ORIGIN = 'https://eiss-europa.com';
@@ -1679,7 +1681,14 @@
         // on the anchored section AND sees the matched word
         // highlighted in yellow.
         await mod.options({ highlightParam: 'pagefind-highlight' });
-        await Promise.all([mergeSister(mod), loadVocabulary()]);
+        const X = await loadExpandModule();
+        if (X) {
+          // In the background, never awaited here: NetSec search does not
+          // wait for eiss-europa.com.
+          sisterIndex = X.sisterIndex(mod, '/pagefind/', SISTER + 'pagefind/');
+          sisterIndex.start();
+        }
+        await loadVocabulary(X);
         pagefind = mod;
         return mod;
       } catch (e) {
@@ -1699,54 +1708,33 @@
       .catch(() => null);
   }
 
-  // Merge eiss-europa.com's index only when both entry files report the
-  // same Pagefind version: indexes from different versions may not read
-  // each other. EISS's weekly link check alerts when they differ.
-  async function mergeSister(mod) {
-    if (typeof mod.mergeIndex !== 'function') return;
-    try {
-      const [own, other] = await Promise.all([
-        fetchJson('/pagefind/pagefind-entry.json'),
-        fetchJson(SISTER + 'pagefind/pagefind-entry.json'),
-      ]);
-      if (!own || !other || own.version !== other.version) return;
-      await mod.mergeIndex(SISTER + 'pagefind/');
-    } catch (e) {
-      console.warn('Search: eiss-europa.com results unavailable', e);
-    }
-  }
-
   // The expansion code (assets/js/search-expand.js, identical to EISS's
   // copy) loads with the index, so pages that never search never fetch it.
   function loadExpandModule() {
     if (window.EissSearchExpand) return Promise.resolve(window.EissSearchExpand);
     return new Promise((resolve) => {
       const el = document.createElement('script');
-      el.src = '/assets/js/search-expand.js';
+      // The ?v= token of site.js, stamped at deploy, so a new site.js
+      // never runs against a cached older search-expand.js.
+      const own = document.querySelector('script[src*="/assets/js/site.js"]');
+      const token = own ? (own.getAttribute('src').split('?')[1] || '') : '';
+      el.src = '/assets/js/search-expand.js' + (token ? '?' + token : '');
       el.onload = () => resolve(window.EissSearchExpand || null);
       el.onerror = () => resolve(null);
       document.head.appendChild(el);
     });
   }
 
-  async function loadVocabulary() {
-    const [X, vocab] = await Promise.all([
-      loadExpandModule(),
-      fetchJson(SISTER + 'data/search-synonyms.json'),
-    ]);
-    if (X && vocab) matcher = X.buildMatcher(vocab);
-  }
-
-  // A person can have two pages on eiss-europa.com (a profile and a
-  // search stub). One line each in the group is enough.
-  function uniqueTitles(hits) {
-    const seen = new Set();
-    return hits.filter((h) => {
-      const key = String((h.meta && h.meta.title) || h.url).toLowerCase();
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    });
+  // A malformed list leaves search without synonyms, never without results.
+  async function loadVocabulary(X) {
+    if (!X) return;
+    const vocab = await X.settleWithin(fetchJson(SISTER + 'data/search-synonyms.json'), 1500, null);
+    try {
+      if (vocab) matcher = X.buildMatcher(vocab);
+    } catch (e) {
+      matcher = null;
+      console.warn('Search: synonym list unreadable', e);
+    }
   }
 
   function isSisterHit(hit) {
@@ -1892,40 +1880,29 @@
       // is interpreted as "filter by a `language` metadata field
       // on each page", which we never set, so it threw / returned
       // nothing. Empty options is correct.
-      // The query, and its synonym variants (#2394), merged by page.
+      // NetSec and eiss-europa.com, searched apart and in parallel: the
+      // query, its synonym variants (#2394), and each word alone when no
+      // page of that site has them all (#2393).
       const X = window.EissSearchExpand;
-      const variants = matcher ? X.expand(query, matcher).variants : [];
-      const searches = await Promise.all([query].concat(variants).map((q) => pf.search(q)));
-      const ranked = X ? X.mergeResults(searches.map((s) => s.results)) : searches[0].results;
+      const ownSearch = (q) => pf.search(q).then((r) => r.results);
+      const [mine, theirs] = await Promise.all([
+        X ? X.searchAll(ownSearch, query, matcher) : ownSearch(query).then((results) => ({ results, partialWords: null })),
+        X && sisterIndex ? X.searchAll(sisterIndex.search, query, matcher) : { results: [], partialWords: null },
+      ]);
       // A newer keystroke may have superseded this query.
       if (currentQuery !== query) return;
-      // Resolve the first ~24 hits, Pagefind returns ranked results
-      // lazily. This site's hits come first, the sister site's after.
-      let data = await Promise.all(ranked.slice(0, 24).map((r) => r.data()));
-      let hits = data.filter((h) => !isSisterHit(h));
-      let sister = data.filter(isSisterHit);
-      // No page on this site has every word: each word on its own, pages
-      // with more of the words first (#2393). The sister site's full
-      // matches stay when it has some.
-      let matched = null;
-      if (!hits.length && X) {
-        const words = X.partialTerms(query);
-        if (words.length) {
-          const perWord = await Promise.all(words.map((w) => pf.search(w)));
-          const partial = X.mergeResults(perWord.map((s) => s.results), true);
-          data = await Promise.all(partial.slice(0, 24).map((r) => r.data()));
-          hits = data.filter((h) => !isSisterHit(h));
-          const fromPartial = !sister.length;
-          if (fromPartial) sister = data.filter(isSisterHit);
-          if (hits.length || (fromPartial && sister.length)) {
-            matched = words.filter((w, i) => perWord[i].results.length);
-          }
-        }
-      }
+      // Pagefind returns ranked results lazily: resolve the first 12 of
+      // NetSec, and a few of eiss-europa.com (each within a time limit).
+      const [hits, sister] = await Promise.all([
+        Promise.all(mine.results.slice(0, 12).map((r) => r.data())),
+        sisterIndex ? sisterIndex.load(theirs.results, SISTER_MAX * 2) : [],
+      ]);
       if (currentQuery !== query) return;
-      hits = hits.slice(0, 12);
-      sisterHits = uniqueTitles(sister).slice(0, SISTER_MAX);
-      partialWords = matched && matched.length ? matched : null;
+      // eiss-europa.com pages with only some of the words are left out
+      // when NetSec has pages with all of them.
+      const sisterPartialOnly = theirs.partialWords && mine.results.length && !mine.partialWords;
+      sisterHits = sisterPartialOnly ? [] : (X ? X.uniqueTitles(sister) : sister).slice(0, SISTER_MAX);
+      partialWords = mine.partialWords || (!hits.length && sisterHits.length ? theirs.partialWords : null);
       allHits = hits;
       renderResults(hits, query);
     } catch (e) {
@@ -1962,7 +1939,8 @@
     }
 
     row.hidden = false;
-    const counts = { all: hits.length, page: pages, bio: people };
+    // All lists the eiss-europa.com group too, so it counts it.
+    const counts = { all: hits.length + sisterHits.length, page: pages, bio: people };
     const labels = { all: t.filterAll, page: t.filterPages, bio: t.filterPeople };
     row.querySelectorAll('[data-search-filter]').forEach((chip) => {
       const kind = chip.dataset.searchFilter;
@@ -2002,9 +1980,14 @@
 
     list.innerHTML = shown.map((hit, i) => renderHit(hit, i)).join('') +
       (sister.length
-        ? `<li role="group" class="search-group" aria-labelledby="search-group-sister">
-             <span class="search-group-label" id="search-group-sister">${escapeHtml(t.fromSister)}</span>
-             <ul role="none" class="search-group-list">${sister.map((hit, i) => renderPageHit(hit, shown.length + i)).join('')}</ul>
+        // The shape ARIA allows inside a <ul role="listbox">: a
+        // presentational <li> holding a <ul role="group"> whose first item
+        // is its presentational label.
+        ? `<li role="none" class="search-group">
+             <ul role="group" class="search-group-list" aria-labelledby="search-group-sister">
+               <li role="presentation" class="search-group-label" id="search-group-sister">${escapeHtml(t.fromSister)}</li>
+               ${sister.map((hit, i) => renderPageHit(hit, shown.length + i)).join('')}
+             </ul>
            </li>`
         : '');
   }

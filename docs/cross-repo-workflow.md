@@ -62,10 +62,10 @@ its paper abstracts to list "NetSec researchers with related interests" on
 each paper page (#2395, EISS #2484).
 
 Site search reads two more EISS addresses at runtime: the Pagefind index at
-`https://eiss-europa.com/pagefind/`, merged into this site's results when both
-sites report the same Pagefind version (#2392), and the trilingual synonym
-list at `https://eiss-europa.com/data/search-synonyms.json` (#2394). EISS
-merges this site's index the same way. The weekly EISS link check fails when
+`https://eiss-europa.com/pagefind/`, searched as a second Pagefind instance
+when both sites report the same Pagefind version (#2392), and the trilingual
+synonym list at `https://eiss-europa.com/data/search-synonyms.json` (#2394).
+EISS searches this site's index the same way. The weekly EISS link check fails when
 the two Pagefind versions differ, so a Pagefind bump lands on both sites
 together. See the "Cross-site search" paragraph of `architecture.md`.
 

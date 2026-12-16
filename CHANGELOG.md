@@ -162,7 +162,7 @@ maintainer-facing audience.
 
 #### Changed
 
-- When no page holds every word of a search, the search shows the pages holding some of the words, more words first, and says which words matched. The French and German notice is a machine translation (#2393).
+- When no NetSec page holds every word of a search, the search shows the pages holding some of the words, more words first, and says which words matched. The French and German notice is a machine translation (#2393).
 - The privacy notice lists the search index and the list of equivalent search terms read from eiss-europa.com when the site search is used.
 - The Events block on the home page shows the next three events, soonest first, as the News block shows three items. Later events are on the Events page, linked under the block (#1295).
 - The 2027 Training School and the 2027 European Security Studies Conference in Belgrade are confirmed, and the Training School edition card shows a cohort of 15 funded participants.
