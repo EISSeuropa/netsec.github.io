@@ -208,7 +208,12 @@ flowchart TD
   (`scripts/test-search-expand.mjs`) (#2394). When no NetSec page holds
   every word, each word is searched on its own and pages holding more
   of the words rank first, under a line naming the words matched
-  (#2393). Every eiss-europa.com step has a time limit of 1.5 seconds
+  (#2393). Pagefind answers a word missing from an index with the pages
+  for a shorter start of it ("Gajdosik" found "(GA)" in the Glossary).
+  `strayMatch()` drops such a list when a highlighted word of its first
+  page shares fewer than four letters (or all but one of a shorter word)
+  with the start of every searched word, so stems still match
+  (EISSeuropa.github.io#2490). Every eiss-europa.com step has a time limit of 1.5 seconds
   and resolves to no EISS results when it fails (unreachable, slow, a
   missing file, another Pagefind version, a malformed synonym list).
   NetSec results never fail with it. Pagefind's `mergeIndex` was tried

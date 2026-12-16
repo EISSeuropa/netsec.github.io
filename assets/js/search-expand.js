@@ -9,6 +9,8 @@
 // - mergeResults(): the union of several Pagefind result lists, by page.
 // - searchAll(): one site's search, with the variants and the per-word
 //   fallback.
+// - strayMatch(): whether Pagefind answered a word it lacks with pages for
+//   a shorter start of it (#2490).
 // - sisterIndex(): the other site's index as a Pagefind instance of its
 //   own, which never delays or breaks this site's search.
 //
@@ -175,11 +177,55 @@
       .map((x) => x.result);
   }
 
+  // Whether a highlighted word starts with the first letters of a searched
+  // word: four, or all but one of a shorter word. Stemming stays in
+  // ("wars" finds "warfare", "policies" finds "Policy"). Four letters may
+  // also sit inside the word, where the source text ran words together
+  // ("conflictDeterrenceIntelligence" for "deterrence"). A short stem
+  // counts when all but its last letter, and at least three, start the
+  // searched word ("pinned" finds "pin", "rising" finds "Rise").
+  function sharesStart(word, term) {
+    const head = term.slice(0, Math.min(4, Math.max(1, term.length - 1)));
+    let n = 0;
+    while (n < word.length && n < term.length && word[n] === term[n]) n += 1;
+    return word.startsWith(head) || (head.length >= 4 && word.includes(head)) || (n >= 3 && n >= word.length - 1);
+  }
+  const words = (s) => normalise(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+
+  // Pagefind answers a word missing from its index with the pages for a
+  // shorter start of it: on a site without the name, "Gajdosik" finds
+  // "(GA)" and "GACs" (#2490). True when a highlighted word of the excerpt
+  // shares too little of its start with every word of the query. An
+  // excerpt with no highlight is kept.
+  function strayMatch(excerpt, query) {
+    const terms = words(query);
+    if (!terms.length) return false;
+    // Each highlight's words, split at a capital inside a word as Pagefind
+    // does ("ActivityOral"), and the same run together ("1,000" is also
+    // "1000", which "100" finds).
+    const marks = [...String(excerpt || "").matchAll(/<mark>([^<]*)<\/mark>/g)].map((m) => {
+      const ws = words(m[1].replace(/&[#a-z0-9]+;/gi, " ").replace(/(\p{Ll})(\p{Lu})/gu, "$1 $2"));
+      return ws.length > 1 ? ws.concat(ws.join("")) : ws;
+    });
+    return marks.some((mark) => mark.length && !mark.some((w) => terms.some((t) => sharesStart(w, t))));
+  }
+
+  // A result list, or none when its first page is a stray match. One
+  // check is enough: every page of the list matched the same index words.
+  async function withoutStray(list, query) {
+    const first = list && list[0];
+    if (!first || typeof first.data !== "function") return list || [];
+    const d = await settleWithin(first.data(), 1500, null);
+    return d && strayMatch(d.excerpt, query) ? [] : list;
+  }
+
   // One site's search. `search` maps a term to a list of Pagefind results.
   // The query and its synonym variants are merged by page. When no page
   // has every word, each word is searched alone, pages with more of the
-  // words first, and partialWords lists the words that matched.
-  async function searchAll(search, query, matcher) {
+  // words first, and partialWords lists the words that matched. A list
+  // whose first page is a stray match (#2490) counts as empty.
+  async function searchAll(rawSearch, query, matcher) {
+    const search = (q) => Promise.resolve(rawSearch(q)).then((list) => withoutStray(list, q));
     const variants = matcher ? expand(query, matcher).variants : [];
     const lists = await Promise.all([query].concat(variants).map(search));
     const results = mergeResults(lists);
@@ -279,6 +325,7 @@
     partialTerms,
     mergeResults,
     searchAll,
+    strayMatch,
     settleWithin,
     sisterIndex,
     uniqueTitles,
