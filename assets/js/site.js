@@ -1945,8 +1945,9 @@
     }
 
     row.hidden = false;
-    // All lists the eiss-europa.com group too, so it counts it.
-    const counts = { all: hits.length + sisterHits.length, page: pages, bio: people };
+    // The chips filter NetSec hits. The eiss-europa.com group is labelled
+    // apart, shows under All only, and is not counted here (#2392).
+    const counts = { all: hits.length, page: pages, bio: people };
     const labels = { all: t.filterAll, page: t.filterPages, bio: t.filterPeople };
     row.querySelectorAll('[data-search-filter]').forEach((chip) => {
       const kind = chip.dataset.searchFilter;
