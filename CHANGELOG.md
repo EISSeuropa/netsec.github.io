@@ -168,6 +168,7 @@ maintainer-facing audience.
 
 #### Fixed
 
+- A research keyword typed as "Crisi management", or with another common misspelling of crisis management, files under Crisis management in the Directory and its research theme.
 - The ESSC 2026 recap video on the conference page starts playing before the whole 24.9 MB file has downloaded. The playback index moved from the end of the file to the start, with the picture unchanged.
 - The Working Group tags on news items use their readable label colour again. WG2 and WG4 tags had white text on green and amber since the Working Groups contrast fix (2.5:1). Links in page ledes, the Directory's "How the directory works" toggle, the Summer School faculty tags, the Network Map lede, the accessibility statement's status pill, the roadmap's Planned pill and the mentorship badge are a shade darker, to clear 4.5:1 against the tinted backgrounds behind them.
 - Every English, French and German page passes the axe-core colour-contrast check in both themes, from 359 failing elements on the English pages. The fixes darken small text on tinted pills in light mode (roadmap status pills, STSM badges, the Member spotlight badge, programme labels, the ESSC prize label), give the Working Groups "claim" link full opacity in a readable colour, and lighten the roundtable label, the press kit's Do and Don't headings and the filter counts in dark mode. The Working Groups page's "Network Map" button had blue text on its blue fill (2.05:1) and is white again.
