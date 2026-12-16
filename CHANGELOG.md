@@ -173,6 +173,7 @@ maintainer-facing audience.
 
 #### Fixed
 
+- Site search leaves out pages that match only the start of a searched word missing from the index, in this site's results and in the eiss-europa.com group. On eiss-europa.com, "Gajdosik" listed the NetSec Glossary through "(GA)". Fixes [EISSeuropa.github.io#2490](https://github.com/EISSeuropa/EISSeuropa.github.io/issues/2490).
 - A research keyword typed as "Crisi management", or with another common misspelling of crisis management, files under Crisis management in the Directory and its research theme.
 - The ESSC 2026 recap video on the conference page starts playing before the whole 24.9 MB file has downloaded. The playback index moved from the end of the file to the start, with the picture unchanged.
 - The Working Group tags on news items use their readable label colour again. WG2 and WG4 tags had white text on green and amber since the Working Groups contrast fix (2.5:1). Links in page ledes, the Directory's "How the directory works" toggle, the Summer School faculty tags, the Network Map lede, the accessibility statement's status pill, the roadmap's Planned pill and the mentorship badge are a shade darker, to clear 4.5:1 against the tinted backgrounds behind them.
