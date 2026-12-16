@@ -162,6 +162,7 @@ maintainer-facing audience.
 
 #### Changed
 
+- Site search shows eiss-europa.com results in a light blue panel under the EISS logo, each with an arrow to show that it opens the other site, with its own colours and the white logo in dark mode. A result whose first section is titled like the page no longer repeats its title after a dot (EISSeuropa/EISSeuropa.github.io#2494).
 - When no NetSec page holds every word of a search, the search shows the pages holding some of the words, more words first, and says which words matched. The French and German notice is a machine translation (#2393).
 - The privacy notice lists the search index and the list of equivalent search terms read from eiss-europa.com when the site search is used.
 - The Events block on the home page shows the next three events, soonest first, as the News block shows three items. Later events are on the Events page, linked under the block (#1295).
