@@ -201,7 +201,11 @@ flowchart TD
   apart and in parallel, so EISS pages never take the places of NetSec
   results, and shows up to three eiss-europa.com results in their own
   group of the listbox, labelled "From eiss-europa.com", after this
-  site's results (#2392). A query is also run in its synonym variants
+  site's results (#2392). The group sits in a panel tinted in EISS
+  blue, under the EISS lockup (`assets/images/brand/eiss-lockup-primary.svg`
+  and `eiss-lockup-white.svg`, one per theme, with empty alt text since
+  the label names the site), and each of its rows ends with an arrow
+  hidden from screen readers (#2494). A query is also run in its synonym variants
   from the shared trilingual list on eiss-europa.com (`dissuasion`
   finds deterrence pages). `search-expand.js` is an identical copy of
   the EISS file, and its tests are in the EISS repository
@@ -407,7 +411,10 @@ scholar from static markup, then the `ecs-faculty` block in
 member who resolves against the directory by name (the matcher
 above). The EISS lockup is an inline SVG at
 `assets/images/eiss-logo.svg`, kept inline so its `currentColor`
-wordmark adapts to light and dark themes.
+wordmark adapts to light and dark themes. Search loads it as an image,
+where `currentColor` does not apply, so it uses two copies with the
+wordmark colour fixed: `assets/images/brand/eiss-lockup-primary.svg`
+and `eiss-lockup-white.svg`.
 
 ### The individual profile pages and cross-site links
 

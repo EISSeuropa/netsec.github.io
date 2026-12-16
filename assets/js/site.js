@@ -1992,7 +1992,11 @@
         // is its presentational label.
         ? `<li role="none" class="search-group">
              <ul role="group" class="search-group-list" aria-labelledby="search-group-sister">
-               <li role="presentation" class="search-group-label" id="search-group-sister">${escapeHtml(t.fromSister)}</li>
+               <li role="presentation" class="search-group-label" id="search-group-sister">
+                 <img class="search-group-logo search-group-logo--light" src="assets/images/brand/eiss-lockup-primary.svg" alt="" height="28" loading="lazy">
+                 <img class="search-group-logo search-group-logo--dark" src="assets/images/brand/eiss-lockup-white.svg" alt="" height="28" loading="lazy">
+                 <span class="search-group-name">${escapeHtml(t.fromSister)}</span>
+               </li>
                ${sister.map((hit, i) => renderPageHit(hit, shown.length + i)).join('')}
              </ul>
            </li>`
@@ -2014,6 +2018,10 @@
     return renderPageHit(hit, i);
   }
 
+  // Ends each eiss-europa.com row: the result opens the other site (#2494).
+  const EXTERNAL_ARROW = '<span class="search-result-external" aria-hidden="true">'
+    + '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></svg></span>';
+
   function renderPageHit(hit, i) {
     // Pagefind populates meta.title from the page's <title>; the
     // section heading comes via sub_results[0].title if the hit
@@ -2022,7 +2030,8 @@
     const raw = hit.meta.title || hit.url;
     const title = escapeHtml(isSisterHit(hit) ? raw.replace(/\s+[—|]\s+EISS$/, '') : raw);
     const sub = hit.sub_results && hit.sub_results[0];
-    const heading = sub ? escapeHtml(sub.title) : '';
+    // A sub-result titled like the page (its h1) adds nothing after the title.
+    const heading = sub && sub.title && sub.title.trim() !== raw.replace(/\s+[—|·]\s+.*$/, '').trim() ? escapeHtml(sub.title) : '';
     const url = sub ? sub.url : hit.url;
     const excerpt = sub ? sub.excerpt : hit.excerpt;
     return `
@@ -2033,6 +2042,7 @@
             ${heading ? `<span class="search-result-sep">·</span><span class="search-result-section">${heading}</span>` : ''}
           </div>
           <div class="search-result-excerpt">${excerpt}</div>
+          ${isSisterHit(hit) ? EXTERNAL_ARROW : ''}
         </a>
       </li>
     `;
