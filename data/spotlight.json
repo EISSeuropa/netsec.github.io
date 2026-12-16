@@ -3,10 +3,15 @@
   "version": 1,
   "minEligible": 10,
   "active": true,
-  "current": "isabella-neumann",
-  "featuredSince": "2026-12-09",
+  "current": "nikolaos-tzifakis",
+  "featuredSince": "2026-12-16",
   "pinned": null,
   "history": [
+    {
+      "id": "nikolaos-tzifakis",
+      "week": "2026-W51",
+      "date": "2026-12-16"
+    },
     {
       "id": "isabella-neumann",
       "week": "2026-W50",
