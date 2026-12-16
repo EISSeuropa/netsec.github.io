@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T20:45:55+00:00",
+  "generated_at": "2026-12-16T01:11:39+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-12T20:45:55+00:00"
+    "last_synced": "2026-12-16T01:11:39+00:00"
   },
   "members": [
     {
@@ -7450,6 +7450,108 @@
         "Disciplines, theory and methods",
         "European and transatlantic security order"
       ]
+    },
+    {
+      "id": "oleg-klymenkov",
+      "name": "Dr Oleg Klymenkov",
+      "country": "Ukraine",
+      "country_code": "ua",
+      "affiliation": "Institute of Telecommunications and Global Information Space, National Academy of Sciences of Ukraine",
+      "position": "PhD (Candidate of Technical Sciences), Senior Researcher",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor-full"
+      ],
+      "regions": [
+        "Europe",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Dr. Oleg Klymenkov is a Senior Researcher in the Information Security Department of the Institute of Telecommunications and Global Information Space, National Academy of Sciences of Ukraine, and a member of the Institute's Scientific Council. He holds a PhD (Candidate of Technical Sciences) in mathematical modelling and computational methods and a degree in applied mathematics from Odesa I. I. Mechnikov University.\n\nHis research focuses on countering foreign information manipulation and interference (FIMI): detecting and analysing coordinated information campaigns, assessing their impact on national security, and developing methods for the early detection of information threats using artificial intelligence and big data analytics. He is particularly interested in evidence standards for evaluating responses to cross-border information manipulation. His wider interests include information security, cybersecurity and post-quantum cryptography. He supervises doctoral researchers working on open-source monitoring and on risk assessment of generative AI systems.\n\nBefore joining the Institute in 2019, he worked in the national security system of Ukraine as Adviser to the Secretary of the National Security and Defense Council (2015–2016) and as Head of the Strategic Planning and Analysis Service at the Council's Office (2016–2019). Earlier in his career, he led IT departments and companies, including the computing centre of Odesa I. I. Mechnikov University.\n\nHe is a laureate of the State Prize of Ukraine in Science and Technology (2019) for work in cybersecurity.",
+      "keywords": [
+        "Foreign information manipulation and interference (FIMI)",
+        "Hybrid threats",
+        "Coordinated information campaigns",
+        "AI and big data analytics",
+        "Cybersecurity"
+      ],
+      "email": "oleg@klymenkov.com",
+      "website": "https://itgip.org/scientific_en/security_en/oleh-klymenkov/",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/olegklymenkov",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-16",
+      "canonical_keywords": [
+        "AI and big data analytics",
+        "Coordinated information campaigns",
+        "Cybersecurity",
+        "Foreign information manipulation and interference (FIMI)",
+        "Hybrid threats"
+      ],
+      "themes": [
+        "Cyber and emerging technology",
+        "Intelligence, information and influence"
+      ]
+    },
+    {
+      "id": "james-p-welch",
+      "name": "Prof. James P. Welch",
+      "country": "Belgium",
+      "country_code": "be",
+      "affiliation": "CEPOL",
+      "position": "Consultant analyst",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Asia",
+        "Europe",
+        "Europe - Eastern neighbours / Russia",
+        "Europe - Western Balkans",
+        "Global and cross-regional",
+        "Middle East and North Africa",
+        "The Americas"
+      ],
+      "wg_leadership": {},
+      "bio": "Dr. James Welch (IACS/Janus Research) has 20+ years in intelligence, law enforcement, and academia. With a Leiden Ph.D., the veteran (Iraq/Afghanistan) advises NATO, CEPOL, and U.S. defense on crisis management, security, intelligence, and AI.",
+      "keywords": [
+        "Intelligence",
+        "Criminology",
+        "Security",
+        "Military",
+        "Crisi Management"
+      ],
+      "email": "prof.dr.jamespwelch@outlook.com",
+      "website": "",
+      "orcid": "0000-0002-3563-1254",
+      "linkedin": "https://www.linkedin.com/in/prof-dr-james-welch-913a8421a/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/james-p-welch.jpg",
+      "source": "form",
+      "photo_source_sha256": "707fa9c1a283b3f0d11afb4fde576c27d7d0339c59262281019b13355f5db981",
+      "joined": "2026-12-16",
+      "canonical_keywords": [
+        "Criminology",
+        "Crisi management",
+        "Intelligence studies",
+        "Military",
+        "Security"
+      ],
+      "themes": [
+        "Disciplines, theory and methods",
+        "Intelligence, information and influence",
+        "Security and defence"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7459,18 +7561,18 @@
     },
     {
       "keyword": "Cybersecurity",
-      "count": 12
+      "count": 13
     },
     {
       "keyword": "AI",
       "count": 11
     },
     {
-      "keyword": "Geopolitics",
-      "count": 7
+      "keyword": "Hybrid threats",
+      "count": 8
     },
     {
-      "keyword": "Hybrid threats",
+      "keyword": "Geopolitics",
       "count": 7
     },
     {
@@ -7530,6 +7632,10 @@
       "count": 5
     },
     {
+      "keyword": "Intelligence studies",
+      "count": 5
+    },
+    {
       "keyword": "National security",
       "count": 5
     },
@@ -7554,15 +7660,15 @@
       "count": 4
     },
     {
-      "keyword": "Intelligence studies",
-      "count": 4
-    },
-    {
       "keyword": "NATO",
       "count": 4
     },
     {
       "keyword": "Non-state actors",
+      "count": 4
+    },
+    {
+      "keyword": "Security",
       "count": 4
     },
     {
@@ -7630,10 +7736,6 @@
       "count": 3
     },
     {
-      "keyword": "Security",
-      "count": 3
-    },
-    {
       "keyword": "Strategic studies",
       "count": 3
     },
@@ -7671,6 +7773,10 @@
     },
     {
       "keyword": "Counterterrorism",
+      "count": 2
+    },
+    {
+      "keyword": "Criminology",
       "count": 2
     },
     {
@@ -7838,6 +7944,10 @@
       "count": 1
     },
     {
+      "keyword": "AI and big data analytics",
+      "count": 1
+    },
+    {
       "keyword": "AI and disinformation",
       "count": 1
     },
@@ -7982,6 +8092,10 @@
       "count": 1
     },
     {
+      "keyword": "Coordinated information campaigns",
+      "count": 1
+    },
+    {
       "keyword": "Counter-UAV detection",
       "count": 1
     },
@@ -7990,7 +8104,7 @@
       "count": 1
     },
     {
-      "keyword": "Criminology",
+      "keyword": "Crisi management",
       "count": 1
     },
     {
@@ -8206,6 +8320,10 @@
       "count": 1
     },
     {
+      "keyword": "Foreign information manipulation and interference (FIMI)",
+      "count": 1
+    },
+    {
       "keyword": "Foreign interference",
       "count": 1
     },
@@ -8399,6 +8517,10 @@
     },
     {
       "keyword": "Militarisation",
+      "count": 1
+    },
+    {
+      "keyword": "Military",
       "count": 1
     },
     {
@@ -8885,19 +9007,19 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 46
+      "count": 47
     },
     {
       "theme": "Security and defence",
-      "count": 45
+      "count": 46
+    },
+    {
+      "theme": "Disciplines, theory and methods",
+      "count": 42
     },
     {
       "theme": "Foreign policy and diplomacy",
       "count": 42
-    },
-    {
-      "theme": "Disciplines, theory and methods",
-      "count": 41
     },
     {
       "theme": "Transnational and human security",
@@ -8917,7 +9039,7 @@
     },
     {
       "theme": "Intelligence, information and influence",
-      "count": 19
+      "count": 21
     },
     {
       "theme": "EU, UN and other international organisations",
@@ -8997,6 +9119,7 @@
     "Comparative politics": "Democracy, governance and political change",
     "Conflict studies": "War, military history and armed conflict",
     "Cooperation": "Foreign policy and diplomacy",
+    "Coordinated information campaigns": "Intelligence, information and influence",
     "Counter-UAV detection": "Cyber and emerging technology",
     "Counter-insurgency": "War, military history and armed conflict",
     "Counter-terrorism": "Transnational and human security",
@@ -9300,31 +9423,31 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 102
+      "count": 104
     },
     {
       "region": "Global and cross-regional",
-      "count": 75
+      "count": 77
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 37
+      "count": 38
     },
     {
       "region": "Europe - Western Balkans",
-      "count": 33
+      "count": 34
     },
     {
       "region": "Middle East and North Africa",
-      "count": 26
+      "count": 27
     },
     {
       "region": "The Americas",
-      "count": 26
+      "count": 27
     },
     {
       "region": "Asia",
-      "count": 22
+      "count": 23
     },
     {
       "region": "Africa",

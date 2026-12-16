@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-12T20:45:55+00:00",
+  "generated_at": "2026-12-16T01:11:39+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 156,
+  "count": 158,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -775,6 +775,17 @@
       "photo": null
     },
     {
+      "name": "Prof. James P. Welch",
+      "name_key": "james welch",
+      "aliases": [],
+      "slug": "james-p-welch",
+      "url": "https://netsec-cost.eu/people/james-p-welch.html",
+      "orcid": "0000-0002-3563-1254",
+      "role": null,
+      "affiliation": "CEPOL",
+      "photo": "https://netsec-cost.eu/assets/images/people/james-p-welch.jpg"
+    },
+    {
       "name": "Prof. Joe Burton",
       "name_key": "joe burton",
       "aliases": [],
@@ -1323,6 +1334,17 @@
       "role": null,
       "affiliation": "University of Padova",
       "photo": "https://netsec-cost.eu/assets/images/people/noemi-nardi.jpg"
+    },
+    {
+      "name": "Dr Oleg Klymenkov",
+      "name_key": "oleg klymenkov",
+      "aliases": [],
+      "slug": "oleg-klymenkov",
+      "url": "https://netsec-cost.eu/people/oleg-klymenkov.html",
+      "orcid": null,
+      "role": null,
+      "affiliation": "Institute of Telecommunications and Global Information Space, National Academy of Sciences of Ukraine",
+      "photo": null
     },
     {
       "name": "Prof. Olivier Schmitt",
