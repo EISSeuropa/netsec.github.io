@@ -3,7 +3,7 @@ name: cross-repo-project
 description: "The private GitHub Project spanning open enhancement issues across the NetSec and EISS repos: its scope, its boundary against milestones, the single Effort field, the manual add step, and the retirement threshold. Use when asked about the cross-repo Project board."
 ---
 
-# 13. Cross-repo Project: NetSec + EISS websites
+# Cross-repo Project: NetSec + EISS websites
 
 The maintainer runs two related repos under the `EISSeuropa`
 account: this one (`netsec.github.io`, the NetSec website) and
@@ -59,11 +59,11 @@ becomes useful (*Triage* / *Backlog* / *In flight* / *Shipped*
   Project board to see whether the parallel already exists on
   the other site. If yes, link the new issue to the existing
   one rather than duplicating the discussion.
-- At the start of every release cycle (rule §5), use the
+- At the start of every release cycle, use the
   Roadmap view to spot cross-repo dependencies. Most common
   pattern: a feature ships on one site and gets ported to the
   other. The Project surfaces that pairing.
-- The Project is **not** part of the rule §5 cross-check. Its
+- The Project is not part of the `release-cross-check` skill. Its
   job is between-cycle ambient awareness, not release gating.
 
 ### Maintenance

@@ -2,10 +2,7 @@
 
 ## Release-infrastructure hygiene
 
-Three conventions on the `.github/` tree, codified together so the
-next maintainer inherits them rather than rederiving from
-`anthropics/claude-code`'s shape (which is where these came from
-in May 2026).
+Three conventions on the `.github/` tree.
 
 ### SHA-pin third-party Actions
 

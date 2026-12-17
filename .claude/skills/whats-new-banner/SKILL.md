@@ -3,7 +3,7 @@ name: whats-new-banner
 description: "Discipline for the site-wide \"What's New\" announcement banner: when activating it is justified, when it is not, the cadence, and how to update it. Use when asked to activate, update, or retire the banner."
 ---
 
-# 14. *What's New* banner: sparingly
+# *What's New* banner: sparingly
 
 The site has a small dismissible banner that appears at the top
 of every page when `data/whats-new.json` carries `active: true`.
