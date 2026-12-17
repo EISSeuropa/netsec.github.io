@@ -3,7 +3,7 @@ name: release-cross-check
 description: "Release-time six-point cross-check for NetSec: the surfaces to verify before cutting a minor or major release, plus milestone hygiene. Use when cutting a release, running the release script, or asked what to check before a release. Skip for patch releases."
 ---
 
-# 5. Release-time six-point cross-check (minor / major only)
+# Release-time six-point cross-check (minor / major only)
 
 Every **minor (`X.Y.0` where `Y > prev`) or major (`X.0.0`)
 release** should trigger a deliberate check across six surfaces
@@ -78,10 +78,11 @@ issue (rule §3) and reference it from the surface itself.
 
 ### 2. Sitemap (`sitemap.xml` + `/sitemap.html` + FR + DE)
 
-- New pages added in this release? Add to `sitemap.xml` and to
-  the visual `/sitemap.html` inventory.
-- `scripts/inject-seo.py` regenerates `sitemap.xml` — re-run if
-  any `<title>` / canonical / hreflang changed.
+- New pages added in this release? Each needs a row in the
+  `TOP_LEVEL` table of `scripts/build-sitemap.py` and an entry in
+  the `PAGES` list of `scripts/inject-seo.py`. Run
+  `python3 scripts/build-sitemap.py` to rewrite `sitemap.xml`.
+  CI fails a hand-edited `sitemap.xml`.
 - The visual sitemap is hand-edited; confirm new pages show up
   in the correct branch (*About & policies* / *Working areas* /
   etc.).
@@ -150,10 +151,10 @@ issue (rule §3) and reference it from the surface itself.
   per-`version`, so as long as you don't change `version`,
   visitors who dismissed don't re-see it.
 - No → flip `active: false` in the same release. The mechanism
-  is deliberately manual (CLAUDE.md §14): the friction is the
+  is deliberately manual (the `whats-new-banner` skill): the friction is the
   gate. Doing this at the release-day cross-check ensures the
   banner doesn't decay into furniture between cycles.
-- Activating a new banner is the rarer move (§14 sets the bar
+- Activating a new banner is the rarer move (`whats-new-banner` sets the bar
   high: a new visible section, a major feature, a deliverable
   milestone). If this release qualifies, edit `data/whats-new.json`
   now and pick a `version` string (typically `vX.Y.0`). The full

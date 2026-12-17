@@ -3,7 +3,7 @@ name: "verification-checks"
 description: "What CI does not prove on NetSec, and how to verify a change instead: the render checks before calling a visual change done, scripts/measure.mjs, headless Chrome's blind spots, and why a cancelled workflow run hides an outage a failed-run list never shows. Use before calling a visual or rendering change done, when verifying that a feature actually shows up on screen, and when auditing CI health or confirming a deploy really published."
 ---
 
-# 16. Lessons learned: the verification checks
+# Verification checks
 
 ### A cancelled run is not a passing run
 

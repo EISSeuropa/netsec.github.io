@@ -293,7 +293,5 @@ write in a specification. No slang or clever names:
 
 ## Lazy-loaded procedures
 
-Skills: `release-cross-check`, `cross-repo-project`, `whats-new-banner`,
-`milestone-tagging`, `verification-checks` (what CI does not prove, and
-render checks). `.github/CLAUDE.md` holds the SHA-pinning and release
-workflow rules and loads under `.github/`.
+Procedures live in the skills under `.claude/skills/`. `.github/CLAUDE.md`
+holds the SHA-pinning and release workflow rules and loads under `.github/`.
