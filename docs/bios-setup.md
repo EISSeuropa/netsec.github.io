@@ -183,7 +183,7 @@ Announce the form widely — not just to the MC. Sample announcement copy:
 **As the maintainer:**
 
 - **Edit the Sheet directly.** The response sheet is just data. Correct typos, fix country misspellings, etc. The next workflow run picks up your edits.
-- **Delete a row.** The next run will drop the corresponding bio from `/people/`.
+- **Remove a member.** Deleting their row is not enough, because the sync keeps every member already in `data/bios.json`. Follow "Removing a member at their request" in `docs/admin-guide.md`, which also blocks their later submissions.
 
 If you delete by accident, Drive's version history can restore the Sheet row.
 

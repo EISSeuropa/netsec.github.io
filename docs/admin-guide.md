@@ -246,12 +246,10 @@ When you can't wait for Monday morning:
 ### Removing a member at their request
 
 1. Open `data/bios.json` (or the PR if a sync just added them).
-2. Delete the relevant `members[]` entry.
-3. Delete the headshot at `assets/images/people/<slug>.jpg` if present.
-4. Run `python3 scripts/build-profile-pages.py` to drop their generated profile pages at `people/<slug>{,.fr,.de}.html` (#762). The script removes the orphaned pages automatically; the next sync would do this too, but doing it now keeps the removal clean.
-5. **Lock the source.** Open the Google Sheet and either:
-   - delete the row (cleanest), or
-   - clear the consent column → next sync drops them anyway.
+2. Delete the relevant `members[]` entry, then rebuild the file's keyword, theme and region aggregates.
+3. Delete the headshots at `assets/images/people/<slug>.jpg`, `assets/images/people/<slug>.webp` and `assets/images/people/map/<slug>.webp`, and their entry under `works` in `data/orcid-works.json`.
+4. Run `python3 scripts/what-to-rebuild.py` and the builders it lists (the bio search stubs, the directory index, the network map and the sitemap). `python3 scripts/build-profile-pages.py` drops their profile pages at `people/<slug>{,.fr,.de}.html` (#762).
+5. **Lock the source.** In the "NetSec Directory export" Apps Script project (workspace-ops `directory-export/`), add the person's account email to the script property `EXCLUDED_EMAILS` and their full name to `EXCLUDED_NAMES`. The export then leaves out every row they have sent and every row they send later, under that address or that name. The sync never re-adds a member whose rows have left the export, so the removal holds. Do this before the removal PR merges, or the next daily sync adds them back as a new member.
 6. Commit with message `bios: remove <slug> on request`.
 
 ### Updating the MC roster
