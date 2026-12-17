@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-16T16:00:42+00:00",
+  "generated_at": "2026-12-17T11:42:04+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 159,
+  "count": 161,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -581,6 +581,25 @@
       ]
     },
     {
+      "name": "Prof. Clemens Sauerwein",
+      "name_key": "clemens sauerwein",
+      "aliases": [],
+      "slug": "clemens-sauerwein",
+      "url": "https://netsec-cost.eu/people/clemens-sauerwein.html",
+      "orcid": "0009-0009-9464-5080",
+      "role": null,
+      "affiliation": "University of Innsbruck",
+      "photo": "https://netsec-cost.eu/assets/images/people/clemens-sauerwein.jpg",
+      "keywords": [
+        "Cyber threat intelligence",
+        "Information security",
+        "Privacy",
+        "Security education",
+        "Security engineering",
+        "Security for smes"
+      ]
+    },
+    {
       "name": "Dr Constantinos Adamides",
       "name_key": "constantinos adamides",
       "aliases": [],
@@ -698,6 +717,24 @@
         "Maritime",
         "Strategy",
         "War"
+      ]
+    },
+    {
+      "name": "Dr Dennis J Sullivan",
+      "name_key": "dennis sullivan",
+      "aliases": [],
+      "slug": "dennis-j-sullivan",
+      "url": "https://netsec-cost.eu/people/dennis-j-sullivan.html",
+      "orcid": "0009-0003-6970-3660",
+      "role": null,
+      "affiliation": "The Astraea Initiative",
+      "photo": "https://netsec-cost.eu/assets/images/people/dennis-j-sullivan.jpg",
+      "keywords": [
+        "Cognitive warfare",
+        "Democratic resilience",
+        "Hybrid threats",
+        "State coherence",
+        "Strategic warning"
       ]
     },
     {
