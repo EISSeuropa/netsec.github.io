@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T16:00:42+00:00",
+  "generated_at": "2026-12-17T11:42:04+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-16T16:00:42+00:00"
+    "last_synced": "2026-12-17T11:42:04+00:00"
   },
   "members": [
     {
@@ -7600,6 +7600,111 @@
       "themes": [
         "Transnational and human security"
       ]
+    },
+    {
+      "id": "dennis-j-sullivan",
+      "name": "Dr Dennis J Sullivan",
+      "country": "United States",
+      "country_code": "us",
+      "affiliation": "The Astraea Initiative",
+      "position": "Executive Director",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Europe - Eastern neighbours / Russia",
+        "Europe - Western Balkans",
+        "Global and cross-regional",
+        "Middle East and North Africa",
+        "The Americas"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Dennis J. Sullivan, Ph.D., is Executive Director and Principal Researcher of The Astraea Initiative, an independent research organization examining geopolitical risk, strategic uncertainty, democratic resilience, cognitive warfare, and international security.\n\nHis research investigates the relationships among institutional coherence, democratic backsliding, economic interdependence, and conflict vulnerability. His Kantian Event Horizon Theory (KEHT) develops an empirical framework for examining state coherence and structural deterioration, with applications to strategic warning and differentiated diplomatic, informational, military, and economic interventions. Current research explores dynamic state-coherence trajectories, institutional recovery pathways, and the potential use of Riemannian geometry to examine constraints on recovery.\n\nAdditional work examines foreign information manipulation, cognitive-domain competition, and the effects of coordinated information operations on democratic institutions and societal resilience.\n\nA retired U.S. Navy officer and former senior U.S. federal employee, Dr. Sullivan has extensive experience in strategic assessment across European, Asian, African, Middle Eastern, and multinational security environments.\n\nHe holds a Ph.D. in Political Science from Boston University and combines quantitative research, structured analytical methods, and operational experience to develop policy-relevant approaches to complex security problems.\n\nHis current interests include European security cooperation, transnational vulnerabilities, hybrid threats, democratic resilience, and the development of evidence-based, context-sensitive security interventions.",
+      "keywords": [
+        "Democratic resilience",
+        "Cognitive warfare",
+        "Hybrid threats",
+        "State coherence",
+        "Strategic warning"
+      ],
+      "email": "tai.info@astraea-initiative.org",
+      "website": "https://astraea-initiative.org",
+      "orcid": "0009-0003-6970-3660",
+      "linkedin": "https://linkedin.com/in/dennis-s-phd",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/dennis-j-sullivan.jpg",
+      "source": "form",
+      "photo_source_sha256": "b925acd06c6798c69d7b2b1eb8073e4e2fa84e1ba91192a8aa641fe4c4115581",
+      "joined": "2026-12-17",
+      "canonical_keywords": [
+        "Cognitive warfare",
+        "Democratic resilience",
+        "Hybrid threats",
+        "State coherence",
+        "Strategic warning"
+      ],
+      "themes": [
+        "Intelligence, information and influence"
+      ]
+    },
+    {
+      "id": "clemens-sauerwein",
+      "name": "Prof. Clemens Sauerwein",
+      "country": "Austria",
+      "country_code": "at",
+      "affiliation": "University of Innsbruck",
+      "position": "Assistant Professor",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor",
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "I am an Assistant Professor of Security Engineering in the Department of Computer Science at the University of Innsbruck, Austria. My research spans information security, security engineering, and software engineering, with a particular focus on cyber threat intelligence.\n\nI study how organisations turn publicly available security information into threat intelligence, judge its quality and relevance, and build trust when sharing it. My broader interests include information security risk management, organisational security culture, and cyber resilience in small and medium-sized enterprises and their supply chains.\n\nI combine technical design with qualitative and quantitative research to understand how people, organisational practices, and technologies shape security decisions. I also work on cybersecurity and software engineering education, including interactive learning environments, security awareness training, and the responsible use of AI.\n\nI welcome opportunities to work with researchers, policymakers, and practitioners across NetSec on joint studies, workshops, and research proposals. My collaboration interests include cyber threat intelligence, cybersecurity and privacy in small and medium-sized enterprises, information security risk management, and security education.",
+      "keywords": [
+        "Information Security",
+        "Security Engineering",
+        "Security Education",
+        "Security for SMEs",
+        "Cyber Threat Intelligence",
+        "Privacy"
+      ],
+      "email": "Clemens.Sauerwein@uibk.ac.at",
+      "website": "https://csauerwein.com/",
+      "orcid": "0009-0009-9464-5080",
+      "linkedin": "https://www.linkedin.com/in/clemens-sauerwein-59327298/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/clemens-sauerwein.jpg",
+      "source": "form",
+      "photo_source_sha256": "4da72788cd8c602d3780a2da5567a2924434e0f6b50ca30fded9e874e6bbd060",
+      "joined": "2026-12-17",
+      "canonical_keywords": [
+        "Cyber threat intelligence",
+        "Information security",
+        "Privacy",
+        "Security education",
+        "Security engineering",
+        "Security for smes"
+      ],
+      "themes": [
+        "Cyber and emerging technology"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7617,7 +7722,7 @@
     },
     {
       "keyword": "Hybrid threats",
-      "count": 8
+      "count": 9
     },
     {
       "keyword": "Geopolitics",
@@ -7696,6 +7801,10 @@
       "count": 5
     },
     {
+      "keyword": "Cognitive warfare",
+      "count": 4
+    },
+    {
       "keyword": "Foreign policy analysis",
       "count": 4
     },
@@ -7725,10 +7834,6 @@
     },
     {
       "keyword": "Civil-military relations",
-      "count": 3
-    },
-    {
-      "keyword": "Cognitive warfare",
       "count": 3
     },
     {
@@ -7773,6 +7878,10 @@
     },
     {
       "keyword": "European strategic autonomy",
+      "count": 3
+    },
+    {
+      "keyword": "Information security",
       "count": 3
     },
     {
@@ -7885,10 +7994,6 @@
     },
     {
       "keyword": "Human security",
-      "count": 2
-    },
-    {
-      "keyword": "Information security",
       "count": 2
     },
     {
@@ -8188,6 +8293,10 @@
       "count": 1
     },
     {
+      "keyword": "Cyber threat intelligence",
+      "count": 1
+    },
+    {
       "keyword": "Cybercrime",
       "count": 1
     },
@@ -8225,6 +8334,10 @@
     },
     {
       "keyword": "Defence resources management",
+      "count": 1
+    },
+    {
+      "keyword": "Democratic resilience",
       "count": 1
     },
     {
@@ -8752,6 +8865,10 @@
       "count": 1
     },
     {
+      "keyword": "Privacy",
+      "count": 1
+    },
+    {
       "keyword": "Privacy-preserving machine learning",
       "count": 1
     },
@@ -8864,6 +8981,18 @@
       "count": 1
     },
     {
+      "keyword": "Security education",
+      "count": 1
+    },
+    {
+      "keyword": "Security engineering",
+      "count": 1
+    },
+    {
+      "keyword": "Security for smes",
+      "count": 1
+    },
+    {
       "keyword": "Security knowledge",
       "count": 1
     },
@@ -8940,11 +9069,19 @@
       "count": 1
     },
     {
+      "keyword": "State coherence",
+      "count": 1
+    },
+    {
       "keyword": "Strategic culture",
       "count": 1
     },
     {
       "keyword": "Strategic thinking",
+      "count": 1
+    },
+    {
+      "keyword": "Strategic warning",
       "count": 1
     },
     {
@@ -9059,7 +9196,7 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 47
+      "count": 48
     },
     {
       "theme": "Security and defence",
@@ -9091,7 +9228,7 @@
     },
     {
       "theme": "Intelligence, information and influence",
-      "count": 21
+      "count": 22
     },
     {
       "theme": "EU, UN and other international organisations",
@@ -9189,6 +9326,7 @@
     "Cyber defence": "Cyber and emerging technology",
     "Cyber resilience": "Cyber and emerging technology",
     "Cyber statecraft": "Cyber and emerging technology",
+    "Cyber threat intelligence": "Cyber and emerging technology",
     "Cybercrime": "Cyber and emerging technology",
     "Cybersecurity": "Cyber and emerging technology",
     "Cybersecurity governance": "Cyber and emerging technology",
@@ -9475,35 +9613,35 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 105
+      "count": 107
     },
     {
       "region": "Global and cross-regional",
-      "count": 78
+      "count": 80
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 38
+      "count": 39
     },
     {
       "region": "Europe - Western Balkans",
-      "count": 34
+      "count": 35
     },
     {
       "region": "The Americas",
-      "count": 28
+      "count": 29
     },
     {
       "region": "Middle East and North Africa",
-      "count": 27
+      "count": 28
     },
     {
       "region": "Asia",
-      "count": 23
+      "count": 24
     },
     {
       "region": "Africa",
-      "count": 9
+      "count": 10
     }
   ]
 }
