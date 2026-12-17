@@ -996,8 +996,12 @@ The big-picture trajectory across **Y2 (Oct 2026 → Oct 2027)**:
   outreach + directory growth.
 - **D7** (mentoring initiative evaluation) at M18 = ~Apr 2027 —
   a new page or section is plausible. The questionnaire that gives
-  it something to evaluate goes out in January, against v1.18.0
+  it something to evaluate goes out in early March 2027 and closes
+  on 4 April, against v1.18.0
   ([#1763](https://github.com/EISSeuropa/netsec.github.io/issues/1763)).
+  Its results are published in May 2027 for the directory's first
+  anniversary, against v1.19.0
+  ([#2405](https://github.com/EISSeuropa/netsec.github.io/issues/2405)).
 - **D2** (first draft of the manifesto) at M15 = ~Jan 2027 —
   hosted with annotation / commenting capability if the WG
   wants public feedback.
