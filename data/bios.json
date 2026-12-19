@@ -3729,60 +3729,6 @@
       "joined": "2026-08-08"
     },
     {
-      "id": "sprincean-serghei",
-      "name": "Prof. Sprincean Serghei",
-      "country": "Moldova",
-      "country_code": "md",
-      "affiliation": "Moldova State University. Institute of Legal, Political and Sociological Research",
-      "position": "PhD, leading researcher, scientific secretary of the Institute",
-      "roles": [],
-      "wgs": [],
-      "mentorship": [
-        "mentor-full",
-        "matched"
-      ],
-      "regions": [
-        "Europe",
-        "Europe - Eastern neighbours / Russia",
-        "Europe - Western Balkans",
-        "Global and cross-regional"
-      ],
-      "stsm_hosting": "yes",
-      "wg_leadership": {},
-      "bio": "Serghei SPRINCEAN\nORCID: https://orcid.org/0000-0002-7411-9958,\nScopus Author ID: 58172233200,\nWoS ID: V-3296-2017, https://scholar.google.com/citations?user=z4vnBmoAAAAJ\nI activate as scientific secretary and researcher of the Institute of Legal,\nPolitical and Sociological Research of the Moldova State University. I am author of over 330 scientific publications on the specific of assuring human safety and security, assessment and evaluation of public policies, the role of the interests and pressure groups and of the civil society in decision-making process. \nI am coordinating the international project \"Camps and Camp-like Settings in Urban\nEnvironments: Bridging Humanitarian and Development Activities\", funded by Swiss Network for International Studies (SNIS), hosting institution: Fachhochschule Nordwestschweiz (FHNW), international Consortium between University of Applied Sciences Northwestern Switzerland,\nMoldova State University and University of Jordan (2025 - 2027) - as national coordinator. As well I participated in such projects as 20.70086.13/COV \"Mitigation of the negative impact of the COVID-19 pandemic on the functioning of state power institutions in the Republic of Moldova (FUNCOV)\" (2020-2021 also as coordinator), 20.80009.1606.05 \"Quality of justice and respect for human rights in the Republic of Moldova: interdisciplinary research in the context of the\nimplementation of the Association Agreement Republic of Moldova - European Union\" (2020-2023), \"The development of legal framework of Republic of Moldova in the context of the necessities in security and in assuring European path” (2015-2019), “Interaction between state and civil society\nin Republic of Moldova in the context of deepening of democratic reforms” (2011-2014).",
-      "keywords": [
-        "Human securirty",
-        "national security",
-        "research ethics",
-        "pressure groups",
-        "political bioethics"
-      ],
-      "email": "sprinceans@yahoo.com",
-      "website": "",
-      "orcid": "0000-0002-7411-9958",
-      "linkedin": "",
-      "twitter": "",
-      "bluesky": "",
-      "mastodon": "",
-      "photo": "assets/images/people/sprincean-serghei.jpg",
-      "source": "form",
-      "photo_source_sha256": "d0b6be6b400a650443daddcafc07f50e3c22be60b4637e94cc4beeae8f05ea02",
-      "canonical_keywords": [
-        "Human security",
-        "National security",
-        "Political bioethics",
-        "Pressure groups",
-        "Research ethics"
-      ],
-      "themes": [
-        "Democracy, governance and political change",
-        "Disciplines, theory and methods",
-        "Security and defence",
-        "Transnational and human security"
-      ],
-      "joined": "2026-08-16"
-    },
-    {
       "id": "li-yang",
       "name": "Dr Li Yang",
       "country": "Belgium",
@@ -7789,10 +7735,6 @@
       "count": 5
     },
     {
-      "keyword": "National security",
-      "count": 5
-    },
-    {
       "keyword": "Ontological security",
       "count": 5
     },
@@ -7814,6 +7756,10 @@
     },
     {
       "keyword": "Identity",
+      "count": 4
+    },
+    {
+      "keyword": "National security",
       "count": 4
     },
     {
@@ -7990,10 +7936,6 @@
     },
     {
       "keyword": "Human rights",
-      "count": 2
-    },
-    {
-      "keyword": "Human security",
       "count": 2
     },
     {
@@ -8557,6 +8499,10 @@
       "count": 1
     },
     {
+      "keyword": "Human security",
+      "count": 1
+    },
+    {
       "keyword": "Humanitarian action",
       "count": 1
     },
@@ -8821,10 +8767,6 @@
       "count": 1
     },
     {
-      "keyword": "Political bioethics",
-      "count": 1
-    },
-    {
       "keyword": "Political conflict",
       "count": 1
     },
@@ -8858,10 +8800,6 @@
     },
     {
       "keyword": "Postcolonial IR",
-      "count": 1
-    },
-    {
-      "keyword": "Pressure groups",
       "count": 1
     },
     {
@@ -8930,10 +8868,6 @@
     },
     {
       "keyword": "Requirements",
-      "count": 1
-    },
-    {
-      "keyword": "Research ethics",
       "count": 1
     },
     {
@@ -9200,19 +9134,19 @@
     },
     {
       "theme": "Security and defence",
-      "count": 46
-    },
-    {
-      "theme": "Disciplines, theory and methods",
-      "count": 42
+      "count": 45
     },
     {
       "theme": "Foreign policy and diplomacy",
       "count": 42
     },
     {
+      "theme": "Disciplines, theory and methods",
+      "count": 41
+    },
+    {
       "theme": "Transnational and human security",
-      "count": 35
+      "count": 34
     },
     {
       "theme": "European and transatlantic security order",
@@ -9244,7 +9178,7 @@
     },
     {
       "theme": "Democracy, governance and political change",
-      "count": 11
+      "count": 10
     },
     {
       "theme": "Identity, narratives and ideational security",
@@ -9505,7 +9439,6 @@
     "Policy and AI ethics": "Cyber and emerging technology",
     "Policy evaluation": "Disciplines, theory and methods",
     "Policy frameworks": "Disciplines, theory and methods",
-    "Political bioethics": "Disciplines, theory and methods",
     "Political conflict": "War, military history and armed conflict",
     "Political economy": "Economic security and geoeconomics",
     "Political psychology": "Political psychology, public opinion and decision-making",
@@ -9516,7 +9449,6 @@
     "Post-Cold War international relations": "Disciplines, theory and methods",
     "Postcolonial IR": "Disciplines, theory and methods",
     "Power": "Security and defence",
-    "Pressure groups": "Democracy, governance and political change",
     "Privacy-preserving machine learning": "Cyber and emerging technology",
     "Private military and security companies": "Security and defence",
     "Proxy warfare": "War, military history and armed conflict",
@@ -9533,7 +9465,6 @@
     "Religion": "Identity, narratives and ideational security",
     "Remote attestation": "Cyber and emerging technology",
     "Requirements": "Cyber and emerging technology",
-    "Research ethics": "Disciplines, theory and methods",
     "Research methods": "Disciplines, theory and methods",
     "Research security": "Disciplines, theory and methods",
     "Resilience": "Crisis management and critical systems resilience",
@@ -9613,19 +9544,19 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 107
+      "count": 106
     },
     {
       "region": "Global and cross-regional",
-      "count": 80
+      "count": 79
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 39
+      "count": 38
     },
     {
       "region": "Europe - Western Balkans",
-      "count": 35
+      "count": 34
     },
     {
       "region": "The Americas",
