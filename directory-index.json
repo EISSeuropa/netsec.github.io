@@ -2,7 +2,7 @@
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
   "generated_at": "2026-12-17T11:42:04+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 161,
+  "count": 160,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -2494,24 +2494,6 @@
         "Military neutrality",
         "Security politics",
         "Small states"
-      ]
-    },
-    {
-      "name": "Prof. Sprincean Serghei",
-      "name_key": "sprincean serghei",
-      "aliases": [],
-      "slug": "sprincean-serghei",
-      "url": "https://netsec-cost.eu/people/sprincean-serghei.html",
-      "orcid": "0000-0002-7411-9958",
-      "role": null,
-      "affiliation": "Moldova State University. Institute of Legal, Political and Sociological Research",
-      "photo": "https://netsec-cost.eu/assets/images/people/sprincean-serghei.jpg",
-      "keywords": [
-        "Human security",
-        "National security",
-        "Political bioethics",
-        "Pressure groups",
-        "Research ethics"
       ]
     },
     {
