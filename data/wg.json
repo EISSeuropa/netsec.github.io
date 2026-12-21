@@ -449,7 +449,7 @@
       "number": 2,
       "name": "Transfer of Knowledge",
       "colour": "wg-2",
-      "memberCount": 91,
+      "memberCount": 90,
       "lead": {
         "slug": "john-helferich",
         "name": "Dr John N.T. Helferich"
@@ -779,10 +779,6 @@
         {
           "name": "Dr Senada Šelo Šabić",
           "country": "Croatia"
-        },
-        {
-          "name": "Prof Serghei Sprincean",
-          "country": "Moldova"
         },
         {
           "name": "Dr Tahir Azad",
