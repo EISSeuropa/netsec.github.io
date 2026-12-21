@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-17T11:42:04+00:00",
+  "generated_at": "2026-12-21T12:24:42+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 160,
+  "count": 161,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -2216,6 +2216,25 @@
         "Diplomacy",
         "Foreign policy",
         "Geopolitics"
+      ]
+    },
+    {
+      "name": "Prof. Pedro Ponte e Sousa",
+      "name_key": "pedro sousa",
+      "aliases": [],
+      "slug": "pedro-ponte-e-sousa",
+      "url": "https://netsec-cost.eu/people/pedro-ponte-e-sousa.html",
+      "orcid": "0000-0002-7953-8721",
+      "role": null,
+      "affiliation": "Universidade Portucalense & Instituto Português de Relações Internacionais",
+      "photo": "https://netsec-cost.eu/assets/images/people/pedro-ponte-e-sousa.jpg",
+      "keywords": [
+        "Diplomacy",
+        "Foreign and security policy",
+        "Foreign policy analysis",
+        "Global governance",
+        "Political globalisation",
+        "Portugal"
       ]
     },
     {
