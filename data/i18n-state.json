@@ -167,15 +167,15 @@
     "index.html": {
       "fr": {
         "file": "index.fr.html",
-        "source_sha1": "e599fd07df84d1b66093de6dfbb714062666a523",
-        "translated_on": "2026-12-14",
+        "source_sha1": "b4a75624c15bba2b2e1f791505b2d152032a6d49",
+        "translated_on": "2026-12-21",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "index.de.html",
-        "source_sha1": "e599fd07df84d1b66093de6dfbb714062666a523",
-        "translated_on": "2026-12-14",
+        "source_sha1": "b4a75624c15bba2b2e1f791505b2d152032a6d49",
+        "translated_on": "2026-12-21",
         "status": "beta",
         "reviewed_by": null
       }
