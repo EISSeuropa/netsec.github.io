@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:42:04+00:00",
+  "generated_at": "2026-12-21T12:17:34+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-17T11:42:04+00:00"
+    "last_synced": "2026-12-21T12:17:34+00:00"
   },
   "members": [
     {
@@ -7651,6 +7651,109 @@
       "themes": [
         "Cyber and emerging technology"
       ]
+    },
+    {
+      "id": "pedro-ponte-e-sousa",
+      "name": "Prof. Pedro Ponte e Sousa",
+      "country": "Portugal",
+      "country_code": "pt",
+      "affiliation": "Universidade Portucalense & Instituto Português de Relações Internacionais",
+      "position": "Lecturer and Researcher in International Relations",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [],
+      "regions": [
+        "Europe",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Pedro Ponte e Sousa is a Lecturer in Politics and International Relations at the Department of Law of Universidade Portucalense (UPT) and a researcher at the Portuguese Institute of International Relations (IPRI-NOVA). He was also Guest Lecturer at the University of Porto and at the University of Coimbra. He has extensive diplomatic training experience, as well as in foreign policy, security, geopolitics and defense, being the coordinator of the Preparation Course for the Diplomatic Career Access Exams, as well as having created and coordinated the Intensive Course in Technology, Geopolitics, and International Security, at Universidade Portucalense (UPT). He has published over thirty scientific articles and book chapters and has given numerous presentations on foreign and security policy, foreign policy analysis, diplomacy, political globalization, global governance, and Southern Europe (Portugal, Spain, Italy, and Greece) at national and international conferences. He is a regular media contributor, and serves as RTP’s resident analyst on international affairs.",
+      "keywords": [
+        "foreign and security policy",
+        "foreign policy analysis",
+        "diplomacy",
+        "political globalization",
+        "global governance",
+        "Portugal"
+      ],
+      "email": "pedrosousa@upt.pt",
+      "website": "https://ipri.unl.pt/index.php/en/hm-researchers/phd-candidates/details/39/290",
+      "orcid": "0000-0002-7953-8721",
+      "linkedin": "https://www.linkedin.com/in/sousapps/",
+      "twitter": "https://x.com/SousaPPS",
+      "bluesky": "https://bsky.app/profile/sousapps.bsky.social",
+      "mastodon": "",
+      "photo": "assets/images/people/pedro-ponte-e-sousa.jpg",
+      "source": "form",
+      "photo_source_sha256": "310e73c42b372a9e98ebc059e94eb98ee4cd88e1b56761a0a3b0c4196af63b98",
+      "joined": "2026-12-21",
+      "canonical_keywords": [
+        "Diplomacy",
+        "Foreign and security policy",
+        "Foreign policy analysis",
+        "Global governance",
+        "Political globalisation",
+        "Portugal"
+      ],
+      "themes": [
+        "EU, UN and other international organisations",
+        "Foreign policy and diplomacy"
+      ]
+    },
+    {
+      "id": "sprincean-serghei",
+      "name": "Prof. Sprincean Serghei",
+      "country": "Moldova",
+      "country_code": "md",
+      "affiliation": "Moldova State University. Institute of Legal, Political and Sociological Research",
+      "position": "PhD, leading researcher, scientific secretary of the Institute",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor-full",
+        "matched"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Eastern neighbours / Russia",
+        "Europe - Western Balkans",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Serghei SPRINCEAN\nORCID: https://orcid.org/0000-0002-7411-9958,\nScopus Author ID: 58172233200,\nWoS ID: V-3296-2017, https://scholar.google.com/citations?user=z4vnBmoAAAAJ\nI activate as scientific secretary and researcher of the Institute of Legal,\nPolitical and Sociological Research of the Moldova State University. I am author of over 330 scientific publications on the specific of assuring human safety and security, assessment and evaluation of public policies, the role of the interests and pressure groups and of the civil society in decision-making process. \nI am coordinating the international project \"Camps and Camp-like Settings in Urban\nEnvironments: Bridging Humanitarian and Development Activities\", funded by Swiss Network for International Studies (SNIS), hosting institution: Fachhochschule Nordwestschweiz (FHNW), international Consortium between University of Applied Sciences Northwestern Switzerland,\nMoldova State University and University of Jordan (2025 - 2027) - as national coordinator. As well I participated in such projects as 20.70086.13/COV \"Mitigation of the negative impact of the COVID-19 pandemic on the functioning of state power institutions in the Republic of Moldova (FUNCOV)\" (2020-2021 also as coordinator), 20.80009.1606.05 \"Quality of justice and respect for human rights in the Republic of Moldova: interdisciplinary research in the context of the\nimplementation of the Association Agreement Republic of Moldova - European Union\" (2020-2023), \"The development of legal framework of Republic of Moldova in the context of the necessities in security and in assuring European path” (2015-2019), “Interaction between state and civil society\nin Republic of Moldova in the context of deepening of democratic reforms” (2011-2014).",
+      "keywords": [
+        "Human securirty",
+        "national security",
+        "research ethics",
+        "pressure groups",
+        "political bioethics"
+      ],
+      "email": "sprinceans@yahoo.com",
+      "website": "",
+      "orcid": "0000-0002-7411-9958",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/sprincean-serghei.jpg",
+      "source": "form",
+      "photo_source_sha256": "d0b6be6b400a650443daddcafc07f50e3c22be60b4637e94cc4beeae8f05ea02",
+      "joined": "2026-12-21",
+      "canonical_keywords": [
+        "Human security",
+        "National security",
+        "Political bioethics",
+        "Pressure groups",
+        "Research ethics"
+      ],
+      "themes": [
+        "Democracy, governance and political change",
+        "Disciplines, theory and methods",
+        "Security and defence",
+        "Transnational and human security"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7687,6 +7790,10 @@
       "count": 6
     },
     {
+      "keyword": "Diplomacy",
+      "count": 6
+    },
+    {
       "keyword": "Foreign policy",
       "count": 6
     },
@@ -7715,10 +7822,6 @@
       "count": 5
     },
     {
-      "keyword": "Diplomacy",
-      "count": 5
-    },
-    {
       "keyword": "Economic security",
       "count": 5
     },
@@ -7731,7 +7834,15 @@
       "count": 5
     },
     {
+      "keyword": "Foreign policy analysis",
+      "count": 5
+    },
+    {
       "keyword": "Intelligence studies",
+      "count": 5
+    },
+    {
+      "keyword": "National security",
       "count": 5
     },
     {
@@ -7747,19 +7858,11 @@
       "count": 4
     },
     {
-      "keyword": "Foreign policy analysis",
-      "count": 4
-    },
-    {
       "keyword": "Grand strategy",
       "count": 4
     },
     {
       "keyword": "Identity",
-      "count": 4
-    },
-    {
-      "keyword": "National security",
       "count": 4
     },
     {
@@ -7919,6 +8022,10 @@
       "count": 2
     },
     {
+      "keyword": "Global governance",
+      "count": 2
+    },
+    {
       "keyword": "Global order",
       "count": 2
     },
@@ -7936,6 +8043,10 @@
     },
     {
       "keyword": "Human rights",
+      "count": 2
+    },
+    {
+      "keyword": "Human security",
       "count": 2
     },
     {
@@ -8427,6 +8538,10 @@
       "count": 1
     },
     {
+      "keyword": "Foreign and security policy",
+      "count": 1
+    },
+    {
       "keyword": "Foreign information manipulation and interference (FIMI)",
       "count": 1
     },
@@ -8471,10 +8586,6 @@
       "count": 1
     },
     {
-      "keyword": "Global governance",
-      "count": 1
-    },
-    {
       "keyword": "Great-power competition",
       "count": 1
     },
@@ -8496,10 +8607,6 @@
     },
     {
       "keyword": "Human rights and technology",
-      "count": 1
-    },
-    {
-      "keyword": "Human security",
       "count": 1
     },
     {
@@ -8767,11 +8874,19 @@
       "count": 1
     },
     {
+      "keyword": "Political bioethics",
+      "count": 1
+    },
+    {
       "keyword": "Political conflict",
       "count": 1
     },
     {
       "keyword": "Political economy",
+      "count": 1
+    },
+    {
+      "keyword": "Political globalisation",
       "count": 1
     },
     {
@@ -8784,6 +8899,10 @@
     },
     {
       "keyword": "Populist securitisation",
+      "count": 1
+    },
+    {
+      "keyword": "Portugal",
       "count": 1
     },
     {
@@ -8800,6 +8919,10 @@
     },
     {
       "keyword": "Postcolonial IR",
+      "count": 1
+    },
+    {
+      "keyword": "Pressure groups",
       "count": 1
     },
     {
@@ -8868,6 +8991,10 @@
     },
     {
       "keyword": "Requirements",
+      "count": 1
+    },
+    {
+      "keyword": "Research ethics",
       "count": 1
     },
     {
@@ -9134,19 +9261,19 @@
     },
     {
       "theme": "Security and defence",
-      "count": 45
+      "count": 46
     },
     {
       "theme": "Foreign policy and diplomacy",
-      "count": 42
+      "count": 43
     },
     {
       "theme": "Disciplines, theory and methods",
-      "count": 41
+      "count": 42
     },
     {
       "theme": "Transnational and human security",
-      "count": 34
+      "count": 35
     },
     {
       "theme": "European and transatlantic security order",
@@ -9166,7 +9293,7 @@
     },
     {
       "theme": "EU, UN and other international organisations",
-      "count": 16
+      "count": 17
     },
     {
       "theme": "Crisis management and critical systems resilience",
@@ -9178,7 +9305,7 @@
     },
     {
       "theme": "Democracy, governance and political change",
-      "count": 10
+      "count": 11
     },
     {
       "theme": "Identity, narratives and ideational security",
@@ -9327,6 +9454,7 @@
     "FIMI": "Intelligence, information and influence",
     "Federated learning": "Cyber and emerging technology",
     "Feminist studies": "Disciplines, theory and methods",
+    "Foreign and security policy": "Foreign policy and diplomacy",
     "Foreign interference": "Intelligence, information and influence",
     "Foreign policy": "Foreign policy and diplomacy",
     "Foreign policy analysis": "Foreign policy and diplomacy",
@@ -9439,6 +9567,7 @@
     "Policy and AI ethics": "Cyber and emerging technology",
     "Policy evaluation": "Disciplines, theory and methods",
     "Policy frameworks": "Disciplines, theory and methods",
+    "Political bioethics": "Disciplines, theory and methods",
     "Political conflict": "War, military history and armed conflict",
     "Political economy": "Economic security and geoeconomics",
     "Political psychology": "Political psychology, public opinion and decision-making",
@@ -9449,6 +9578,7 @@
     "Post-Cold War international relations": "Disciplines, theory and methods",
     "Postcolonial IR": "Disciplines, theory and methods",
     "Power": "Security and defence",
+    "Pressure groups": "Democracy, governance and political change",
     "Privacy-preserving machine learning": "Cyber and emerging technology",
     "Private military and security companies": "Security and defence",
     "Proxy warfare": "War, military history and armed conflict",
@@ -9465,6 +9595,7 @@
     "Religion": "Identity, narratives and ideational security",
     "Remote attestation": "Cyber and emerging technology",
     "Requirements": "Cyber and emerging technology",
+    "Research ethics": "Disciplines, theory and methods",
     "Research methods": "Disciplines, theory and methods",
     "Research security": "Disciplines, theory and methods",
     "Resilience": "Crisis management and critical systems resilience",
@@ -9544,19 +9675,19 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 106
+      "count": 108
     },
     {
       "region": "Global and cross-regional",
-      "count": 79
+      "count": 81
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 38
+      "count": 39
     },
     {
       "region": "Europe - Western Balkans",
-      "count": 34
+      "count": 35
     },
     {
       "region": "The Americas",
