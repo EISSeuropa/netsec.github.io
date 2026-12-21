@@ -229,11 +229,12 @@
     applyView(_mqCompact.matches ? 'compact' : savedView());
   }
   syncDirectoryView();
-  _mqCompact.addEventListener('change', syncDirectoryView);
+  _mqCompact.addEventListener('change', () => { syncDirectoryView(); fillBiosForDetailedView(); });
   viewToggle.forEach(btn => {
     btn.addEventListener('click', () => {
       const mode = btn.dataset.view;
       applyView(mode);
+      fillBiosForDetailedView();
       try { localStorage.setItem('netsec-directory-view', mode); } catch (e) {}
     });
   });
@@ -429,6 +430,38 @@
   }
 
   let MEMBERS = [];
+  // Full bios replace the excerpts (scripts/build-bios-compact.py) in
+  // MEMBERS and in the rendered cards, after one fetch of data/bios.json.
+  // The detailed view loads them before it renders: its bio box stretches
+  // to the height of the grid row and can show more than any excerpt. The
+  // compact view, the default, shows the excerpts (its preview panel
+  // clamps to six lines). "Show more" calls it too, for a card rendered
+  // while the fetch had failed.
+  let fullBiosLoad = null;
+  function loadFullBios() {
+    if (!fullBiosLoad) {
+      fullBiosLoad = window.netsecFullBios().then((full) => {
+        const text = new Map((full.members || []).map((x) => [x.id, x.bio]));
+        MEMBERS.forEach((m) => {
+          if (m.bio_truncated && text.get(m.id)) { m.bio = text.get(m.id); delete m.bio_truncated; }
+        });
+        document.querySelectorAll('.member-bio[data-bio-truncated]').forEach((b) => {
+          const t = text.get(b.dataset.bioTruncated);
+          if (t) b.textContent = t;
+          delete b.dataset.bioTruncated;
+        });
+      }).catch((err) => {
+        fullBiosLoad = null;
+        console.warn('bios.json fetch failed; the excerpts stay:', err);
+      });
+    }
+    return fullBiosLoad;
+  }
+  // A switch to the detailed view after the first render.
+  function fillBiosForDetailedView() {
+    if (grid.classList.contains('is-compact') || !MEMBERS.some((m) => m.bio_truncated)) return;
+    loadFullBios().then(render);
+  }
   let featuredId = null;            // weekly member-spotlight id (data/spotlight.json, #921)
   const SPOTLIGHT_LABEL = 'Member spotlight';
   // activeWG values:
@@ -1173,6 +1206,9 @@
       const bio = node.querySelector('.member-bio');
       if (m.bio) {
         bio.textContent = m.bio;
+        // An excerpt (scripts/build-bios-compact.py): loadFullBios() swaps
+        // in the full text.
+        if (m.bio_truncated) bio.dataset.bioTruncated = m.id;
       } else {
         bio.classList.add('is-pending');
         bio.textContent = window.netsecT('Bio coming soon.');
@@ -1438,13 +1474,18 @@
     function tryInsertBioToggle(bio) {
       if (!bio || bio.classList.contains('is-pending')) return;
       if (bio.nextElementSibling && bio.nextElementSibling.classList.contains('member-bio-toggle')) return;
-      if (bio.scrollHeight - bio.clientHeight < 2) return;  // fits within clamp
+      // An excerpt always gets the toggle, since the rest of the bio is not
+      // in the card yet.
+      if (!bio.dataset.bioTruncated && bio.scrollHeight - bio.clientHeight < 2) return;  // fits within clamp
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'member-bio-toggle';
       btn.setAttribute('aria-expanded', 'false');
       btn.innerHTML = '<span class="lbl">' + window.netsecT('Show more') + '</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>';
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', async () => {
+        // Swap the excerpt for the full bio before expanding. On a failed
+        // fetch the excerpt expands as it is.
+        if (bio.dataset.bioTruncated && !bio.classList.contains('is-expanded')) await loadFullBios();
         const expanded = bio.classList.toggle('is-expanded');
         btn.classList.toggle('is-expanded', expanded);
         btn.setAttribute('aria-expanded', expanded);
@@ -3412,6 +3453,7 @@
   try {
     const data = await window.netsecBios();
     MEMBERS = data.members || [];
+    if (!grid.classList.contains('is-compact')) await loadFullBios();
     // Folded once here rather than per keystroke: the search predicate runs
     // over every member on every render and again for every facet count, so
     // an NFD pass per call would be thousands of them a frame.

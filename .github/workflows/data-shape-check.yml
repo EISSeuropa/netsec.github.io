@@ -43,6 +43,8 @@ on:
       - 'sitemap.xml'
       - 'scripts/build-directory-index.py'
       - 'directory-index.json'
+      - 'scripts/build-bios-compact.py'
+      - 'data/bios-compact.json'
       - 'scripts/build-network-map.py'
       - 'data/network-map.json'
       # build-network-map.py also owns the list region of these three
@@ -101,6 +103,12 @@ jobs:
         # reflected in the committed index, so a consuming site never matches
         # against stale data.
         run: python3 scripts/build-directory-index.py --check
+
+      - name: data/bios-compact.json is current
+        # Pages load member data from the compact copy (site.js
+        # window.netsecBios), so a member change missing from it never
+        # reaches the Directory. Generated from data/bios.json.
+        run: python3 scripts/build-bios-compact.py --check
 
       - name: Indico data means what it says (#1718)
         # check-data-shape.py validates shape: types, required fields,

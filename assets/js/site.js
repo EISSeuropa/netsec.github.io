@@ -6,8 +6,12 @@
 (function () {
   'use strict';
 
-  /* data/bios.json, fetched once per page after the first paint (#2171).
-     Every script that reads it calls this. Each used to fetch its own
+  /* Member data, fetched once per page after the first paint (#2171).
+     Every script that reads it calls this. It loads data/bios-compact.json,
+     the copy of data/bios.json without indentation or sync-only fields and
+     with each long bio cut to an excerpt flagged `bio_truncated`
+     (scripts/build-bios-compact.py). netsecFullBios() below loads the
+     full file for the one place that shows a whole bio. Each used to fetch its own
      copy: the Directory downloaded it twice before anything had painted, and
      Lighthouse counts every byte requested before the largest paint
      against that paint. Resolves to the parsed file and rejects on a
@@ -31,10 +35,21 @@
   window.netsecBios = function () {
     if (!biosPromise) {
       biosPromise = afterFirstPaint()
-        .then(() => fetch('data/bios.json', { cache: 'no-cache' }))
+        .then(() => fetch('data/bios-compact.json', { cache: 'no-cache' }))
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))));
     }
     return biosPromise;
+  };
+  /* data/bios.json with every bio in full, fetched on the first call only.
+     The Directory's "Show more" calls it when the card holds an excerpt. */
+  let fullBiosPromise = null;
+  window.netsecFullBios = function () {
+    if (!fullBiosPromise) {
+      fullBiosPromise = fetch('data/bios.json', { cache: 'no-cache' })
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
+        .catch((err) => { fullBiosPromise = null; throw err; });
+    }
+    return fullBiosPromise;
   };
 
   /* String catalog + window.netsecT() helper — defined first so that
