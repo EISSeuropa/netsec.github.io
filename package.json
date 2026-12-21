@@ -4,6 +4,6 @@
   "description": "Dev dependencies for the headless-Chrome checks (scripts/measure.mjs, scripts/test-directory-interactions.mjs) and the search index (scripts/build-search.sh). The pages themselves are static.",
   "devDependencies": {
     "pagefind": "^1.6.0",
-    "puppeteer-core": "^26.1.0"
+    "puppeteer-core": "^26.3.0"
   }
 }
