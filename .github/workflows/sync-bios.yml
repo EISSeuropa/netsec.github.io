@@ -160,6 +160,14 @@ jobs:
           # (data-shape-check.yml) blocks a stale index.
           python3 scripts/build-directory-index.py
 
+      - name: Regenerate the compact member data pages load
+        run: |
+          # Every page reads members from data/bios-compact.json (site.js
+          # window.netsecBios), so a bios change has to reach it in the same
+          # auto-PR. Idempotent; the drift gate (data-shape-check.yml) blocks
+          # a stale copy.
+          python3 scripts/build-bios-compact.py
+
       - name: Rebuild the NetSec Network Map graph from the refreshed bios
         run: |
           # data/network-map.json (#764) derives its theme hubs, mentorship flags,

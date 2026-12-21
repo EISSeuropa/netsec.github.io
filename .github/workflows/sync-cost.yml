@@ -150,6 +150,13 @@ jobs:
           # Third instance of the same gap, after #1428 and #764.
           python3 scripts/build-directory-index.py
 
+      - name: Rebuild the compact member data pages load
+        run: |
+          # data/bios-compact.json copies `roles` from bios.json, which
+          # sync-cost.py rewrites, so it goes stale on the same event as the
+          # directory index above.
+          python3 scripts/build-bios-compact.py
+
       - name: Rebuild the sitemap (#1804)
         run: |
           # sitemap.xml lists one /people/<id>.html URL per bios.json member,

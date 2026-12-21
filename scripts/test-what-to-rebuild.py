@@ -24,7 +24,8 @@ def run(*paths):
 def test_a_bios_change_names_the_builders_it_invalidates():
     out = run("data/bios.json")
     for builder in ("build-directory-index.py", "build-network-map.py",
-                    "build-sitemap.py", "build-bio-search-stubs.py"):
+                    "build-sitemap.py", "build-bio-search-stubs.py",
+                    "build-bios-compact.py"):
         assert builder in out, builder
 
 
