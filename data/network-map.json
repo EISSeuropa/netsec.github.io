@@ -3,8 +3,8 @@
   "stats": {
     "working_groups": 4,
     "people": 280,
-    "people_with_bios": 160,
-    "edges": 804,
+    "people_with_bios": 161,
+    "edges": 805,
     "themes": 17,
     "panels_matched": 14,
     "panel_edges": 58,
@@ -32,7 +32,7 @@
       "number": 2,
       "name": "Transfer of Knowledge",
       "colour": "wg-2",
-      "memberCount": 91,
+      "memberCount": 90,
       "outputs": 1
     },
     {
@@ -91,7 +91,7 @@
       "id": "theme-eu-un-and-other-international-organisations",
       "type": "theme",
       "name": "EU, UN and other international organisations",
-      "memberCount": 16
+      "memberCount": 17
     },
     {
       "id": "theme-european-and-transatlantic-security-order",
@@ -103,7 +103,7 @@
       "id": "theme-foreign-policy-and-diplomacy",
       "type": "theme",
       "name": "Foreign policy and diplomacy",
-      "memberCount": 42
+      "memberCount": 43
     },
     {
       "id": "theme-identity-narratives-and-ideational-security",
@@ -2103,13 +2103,6 @@
       "itc": true
     },
     {
-      "id": "p-serghei-sprincean",
-      "type": "person",
-      "name": "Prof Serghei Sprincean",
-      "country": "Moldova",
-      "itc": true
-    },
-    {
       "id": "p-sergiu-gabriel-berindea",
       "type": "person",
       "name": "Mr Sergiu Gabriel Berindea",
@@ -2335,6 +2328,15 @@
       "mentorship": [
         "mentor"
       ],
+      "itc": true
+    },
+    {
+      "id": "pedro-ponte-e-sousa",
+      "type": "person",
+      "name": "Prof. Pedro Ponte e Sousa",
+      "country": "Portugal",
+      "slug": "pedro-ponte-e-sousa",
+      "photo": "assets/images/people/map/pedro-ponte-e-sousa.webp",
       "itc": true
     },
     {
@@ -3693,10 +3695,6 @@
     {
       "source": "p-senada-selo-sabic",
       "target": "wg-4"
-    },
-    {
-      "source": "p-serghei-sprincean",
-      "target": "wg-2"
     },
     {
       "source": "p-sergiu-gabriel-berindea",
@@ -5309,6 +5307,14 @@
     {
       "source": "pavlosioannis-koktsidis",
       "target": "theme-war-military-history-and-armed-conflict"
+    },
+    {
+      "source": "pedro-ponte-e-sousa",
+      "target": "theme-eu-un-and-other-international-organisations"
+    },
+    {
+      "source": "pedro-ponte-e-sousa",
+      "target": "theme-foreign-policy-and-diplomacy"
     },
     {
       "source": "pieter-zhao",

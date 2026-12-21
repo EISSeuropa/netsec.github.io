@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:42:04+00:00",
+  "generated_at": "2026-12-21T12:24:42+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-17T11:42:04+00:00"
+    "last_synced": "2026-12-21T12:24:42+00:00"
   },
   "members": [
     {
@@ -7651,6 +7651,55 @@
       "themes": [
         "Cyber and emerging technology"
       ]
+    },
+    {
+      "id": "pedro-ponte-e-sousa",
+      "name": "Prof. Pedro Ponte e Sousa",
+      "country": "Portugal",
+      "country_code": "pt",
+      "affiliation": "Universidade Portucalense & Instituto Português de Relações Internacionais",
+      "position": "Lecturer and Researcher in International Relations",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [],
+      "regions": [
+        "Europe",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Pedro Ponte e Sousa is a Lecturer in Politics and International Relations at the Department of Law of Universidade Portucalense (UPT) and a researcher at the Portuguese Institute of International Relations (IPRI-NOVA). He was also Guest Lecturer at the University of Porto and at the University of Coimbra. He has extensive diplomatic training experience, as well as in foreign policy, security, geopolitics and defense, being the coordinator of the Preparation Course for the Diplomatic Career Access Exams, as well as having created and coordinated the Intensive Course in Technology, Geopolitics, and International Security, at Universidade Portucalense (UPT). He has published over thirty scientific articles and book chapters and has given numerous presentations on foreign and security policy, foreign policy analysis, diplomacy, political globalization, global governance, and Southern Europe (Portugal, Spain, Italy, and Greece) at national and international conferences. He is a regular media contributor, and serves as RTP’s resident analyst on international affairs.",
+      "keywords": [
+        "foreign and security policy",
+        "foreign policy analysis",
+        "diplomacy",
+        "political globalization",
+        "global governance",
+        "Portugal"
+      ],
+      "email": "pedrosousa@upt.pt",
+      "website": "https://ipri.unl.pt/index.php/en/hm-researchers/phd-candidates/details/39/290",
+      "orcid": "0000-0002-7953-8721",
+      "linkedin": "https://www.linkedin.com/in/sousapps/",
+      "twitter": "https://x.com/SousaPPS",
+      "bluesky": "https://bsky.app/profile/sousapps.bsky.social",
+      "mastodon": "",
+      "photo": "assets/images/people/pedro-ponte-e-sousa.jpg",
+      "source": "form",
+      "photo_source_sha256": "310e73c42b372a9e98ebc059e94eb98ee4cd88e1b56761a0a3b0c4196af63b98",
+      "joined": "2026-12-21",
+      "canonical_keywords": [
+        "Diplomacy",
+        "Foreign and security policy",
+        "Foreign policy analysis",
+        "Global governance",
+        "Political globalisation",
+        "Portugal"
+      ],
+      "themes": [
+        "EU, UN and other international organisations",
+        "Foreign policy and diplomacy"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7687,6 +7736,10 @@
       "count": 6
     },
     {
+      "keyword": "Diplomacy",
+      "count": 6
+    },
+    {
       "keyword": "Foreign policy",
       "count": 6
     },
@@ -7715,10 +7768,6 @@
       "count": 5
     },
     {
-      "keyword": "Diplomacy",
-      "count": 5
-    },
-    {
       "keyword": "Economic security",
       "count": 5
     },
@@ -7728,6 +7777,10 @@
     },
     {
       "keyword": "EU foreign policy",
+      "count": 5
+    },
+    {
+      "keyword": "Foreign policy analysis",
       "count": 5
     },
     {
@@ -7744,10 +7797,6 @@
     },
     {
       "keyword": "Cognitive warfare",
-      "count": 4
-    },
-    {
-      "keyword": "Foreign policy analysis",
       "count": 4
     },
     {
@@ -7916,6 +7965,10 @@
     },
     {
       "keyword": "EU–NATO relations",
+      "count": 2
+    },
+    {
+      "keyword": "Global governance",
       "count": 2
     },
     {
@@ -8427,6 +8480,10 @@
       "count": 1
     },
     {
+      "keyword": "Foreign and security policy",
+      "count": 1
+    },
+    {
       "keyword": "Foreign information manipulation and interference (FIMI)",
       "count": 1
     },
@@ -8468,10 +8525,6 @@
     },
     {
       "keyword": "German security policy",
-      "count": 1
-    },
-    {
-      "keyword": "Global governance",
       "count": 1
     },
     {
@@ -8775,6 +8828,10 @@
       "count": 1
     },
     {
+      "keyword": "Political globalisation",
+      "count": 1
+    },
+    {
       "keyword": "Political violence",
       "count": 1
     },
@@ -8784,6 +8841,10 @@
     },
     {
       "keyword": "Populist securitisation",
+      "count": 1
+    },
+    {
+      "keyword": "Portugal",
       "count": 1
     },
     {
@@ -9138,7 +9199,7 @@
     },
     {
       "theme": "Foreign policy and diplomacy",
-      "count": 42
+      "count": 43
     },
     {
       "theme": "Disciplines, theory and methods",
@@ -9166,7 +9227,7 @@
     },
     {
       "theme": "EU, UN and other international organisations",
-      "count": 16
+      "count": 17
     },
     {
       "theme": "Crisis management and critical systems resilience",
@@ -9327,6 +9388,7 @@
     "FIMI": "Intelligence, information and influence",
     "Federated learning": "Cyber and emerging technology",
     "Feminist studies": "Disciplines, theory and methods",
+    "Foreign and security policy": "Foreign policy and diplomacy",
     "Foreign interference": "Intelligence, information and influence",
     "Foreign policy": "Foreign policy and diplomacy",
     "Foreign policy analysis": "Foreign policy and diplomacy",
@@ -9544,11 +9606,11 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 106
+      "count": 107
     },
     {
       "region": "Global and cross-regional",
-      "count": 79
+      "count": 80
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
