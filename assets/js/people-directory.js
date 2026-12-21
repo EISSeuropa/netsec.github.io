@@ -985,7 +985,21 @@
     });
   }
 
+  // The first render builds the cards in batches of RENDER_BATCH, one task
+  // each, so loading the page never holds the main thread for the whole
+  // grid (#2171). With 161 members the single pass was one task of about
+  // 300 ms under Lighthouse's mobile throttling, and a batch of 12 runs
+  // about 50 to 100 ms. The first batch reaches below the first screen on
+  // phones and in the detailed view. A later render() is a visitor's
+  // filter change and stays one
+  // pass, since the FLIP animation needs every card in place. A render
+  // that starts while batches are pending ends them (_renderGeneration).
+  // render() returns a promise that resolves once every card is in the
+  // grid.
+  const RENDER_BATCH = 12;
+  let _renderGeneration = 0;
   function render() {
+    const generation = ++_renderGeneration;
     // FLIP: snapshot the outgoing cards' positions before the grid is torn
     // down (#dir-cine C). Returns null when the reorder animation is skipped.
     const _cineSnap = cineSnapshotPositions();
@@ -1013,7 +1027,7 @@
     const _cineCascade = _cineFirstRender && !cinePrefersReducedMotion();
     if (_cineCascade) grid.classList.add('is-first-reveal');
 
-    filtered.forEach(m => {
+    const buildCard = (m) => {
       const node = tpl.content.firstElementChild.cloneNode(true);
       // Slug attribute powers the deep-link "expand this card" flow
       // and gives the existing leadership-card live-refresh anywhere
@@ -1405,7 +1419,10 @@
       // Deep-link anchor
       node.id = m.id;
       grid.appendChild(node);
-    });
+      return node;
+    };
+    const firstPass = _cineFirstRender ? filtered.slice(0, RENDER_BATCH) : filtered;
+    firstPass.forEach(buildCard);
 
     countEl.textContent = (filtered.length === MEMBERS.length)
       ? filtered.length + ' ' + window.netsecT(filtered.length === 1 ? 'member' : 'members')
@@ -1499,21 +1516,35 @@
     // ResizeObserver below runs it after layout instead, including when
     // a bio first gets a box on a switch to the detailed view.
     const observesBios = typeof ResizeObserver === 'function';
-    if (!observesBios || !grid.classList.contains('is-compact')) {
-      grid.querySelectorAll('.member-bio').forEach(tryInsertBioToggle);
-    }
-    // ResizeObserver belt-and-braces: handles the rare case where the
-    // bio's clamped height isn't final at sync time (web-font swap,
-    // user changes zoom, etc.). The observer fires once per bio after
-    // its first layout box, then on every subsequent box change.
-    if (typeof ResizeObserver === 'function') {
-      if (!window.__bioResizeObserver) {
-        window.__bioResizeObserver = new ResizeObserver(entries => {
-          entries.forEach(entry => tryInsertBioToggle(entry.target));
-        });
+    function prepareBios(bios) {
+      if (!observesBios || !grid.classList.contains('is-compact')) {
+        bios.forEach(tryInsertBioToggle);
       }
-      grid.querySelectorAll('.member-bio').forEach(b => window.__bioResizeObserver.observe(b));
+      // ResizeObserver belt-and-braces: handles the rare case where the
+      // bio's clamped height isn't final at sync time (web-font swap,
+      // user changes zoom, etc.). The observer fires once per bio after
+      // its first layout box, then on every subsequent box change.
+      if (observesBios) {
+        if (!window.__bioResizeObserver) {
+          window.__bioResizeObserver = new ResizeObserver(entries => {
+            entries.forEach(entry => tryInsertBioToggle(entry.target));
+          });
+        }
+        bios.forEach(b => window.__bioResizeObserver.observe(b));
+      }
     }
+    prepareBios(grid.querySelectorAll('.member-bio'));
+
+    const rest = filtered.slice(firstPass.length);
+    if (!rest.length) return Promise.resolve();
+    return (async () => {
+      for (let i = 0; i < rest.length; i += RENDER_BATCH) {
+        await new Promise((resolve) => setTimeout(resolve, 0));
+        if (generation !== _renderGeneration) return;
+        const nodes = rest.slice(i, i + RENDER_BATCH).map(buildCard);
+        prepareBios(nodes.map((n) => n.querySelector('.member-bio')).filter(Boolean));
+      }
+    })();
   }
 
   // Filter handlers
@@ -3505,7 +3536,7 @@
     // aria-pressed sync runs with real data, and light up the constellation
     // band behind the heading with one node per member.
     buildCountryStrip();
-    render();
+    const firstRender = render();
     initPeopleConstellation(MEMBERS.length);
     initJoiners(MEMBERS);
     // Surface how current the directory is, driven by bios.json's
@@ -3557,6 +3588,8 @@
     // `scrollIntoView` behind RAF so the scroll target's box is
     // computed from a settled layout *after* `.is-expanded` has had
     // a frame to recompute card height.
+    // The deep-linked card may be in a later batch of the first render.
+    await firstRender;
     const scrollToHash = () => {
       const hash = (location.hash || '').replace(/^#/, '');
       if (!hash) return;

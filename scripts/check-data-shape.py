@@ -69,8 +69,10 @@ ALIASES = REPO / "data" / "keyword-aliases.json"
 # Measured on 13 November 2026: 134 members, 74,675 bytes gzipped (then the
 # whole of bios.json), people.html median 0.82. On 21 December 2026 the
 # compact copy was 48,825 bytes at 160 members, about 305 bytes a member, so
-# the limit leaves room for roughly 135 more members. When it fails, the next
-# step is rendering the card grid in batches, before raising the number.
+# the limit leaves room for roughly 135 more members. The first render
+# builds the cards in batches of 12 since 21 December 2026, so the cost
+# that grows with each member is mostly this download. When it fails, read
+# the people.html Lighthouse score on the sync PR before raising the number.
 BIOS_GZIP_LIMIT = 90_000
 
 
