@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T12:24:42+00:00",
+  "generated_at": "2026-12-23T12:19:41+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-21T12:24:42+00:00"
+    "last_synced": "2026-12-23T12:19:41+00:00"
   },
   "members": [
     {
@@ -7700,6 +7700,52 @@
         "EU, UN and other international organisations",
         "Foreign policy and diplomacy"
       ]
+    },
+    {
+      "id": "iryna-fyshchuk",
+      "name": "Dr Iryna Fyshchuk",
+      "country": "Norway",
+      "country_code": "no",
+      "affiliation": "University of Stavanger",
+      "position": "Associate Professor",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Dr Iryna Fyshchuk is an Associate Professor in the Scholar at Risk programme at the Department of Media and Social Sciences, University of Stavanger, Norway and where she conducts research on Sustainable Development and Digital Transformation: creating a skilled workforce for the post-war green reconstruction of Ukraine. She holds a PhD in International Economics from Taras Shevchenko National University of Kyiv, awarded in 2013. Before joining the University of Stavanger, she worked as an Associate Professor and Scholar at Risk Fellow at the University of Agder, Norway. During her time there, she conducted research on digital transformation in Ukraine and EU integration.\nIn 2026, she was a Visiting Fellow at the University of Technology Sydney (UTS) in Australia.\nShe was awarded fellowships at the European Forum Alpbach, Austria, in 2011, 2014 and 2017.\nDr Fyshchuk is a member of Ukrainett, a Norwegian network of researchers and experts with an interest in and knowledge of Ukraine. She is also a member of the Hromada Nordic-Baltic Knowledge Network for the Reconstruction of Ukraine, contributing to its Working Group on Democracy, Institutions, Digitalisation and Anti-Corruption.\nHer research interests include digital transformation, cybersecurity, public administration, municipal development, sustainability education, and international relations, particularly in the context of Ukraine. Her research has been published in Public Administration Review, Risk, Hazards & Crisis in Public Policy, Applied Cybersecurity & Internet Governance Journal, Public Policy and Administration.",
+      "keywords": [
+        "digital transformation",
+        "cybersecurity",
+        "public administration",
+        "municipal development",
+        "sustainability education"
+      ],
+      "email": "",
+      "website": "https://www.uis.no/nb/profile/iryna-fyshchuk",
+      "orcid": "0000-0002-7645-3490",
+      "linkedin": "https://www.linkedin.com/in/iryna-fyshchuk-14210237/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-23",
+      "canonical_keywords": [
+        "Cybersecurity",
+        "Digital transformation",
+        "Municipal development",
+        "Public administration",
+        "Sustainability education"
+      ],
+      "themes": [
+        "Cyber and emerging technology"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7709,7 +7755,7 @@
     },
     {
       "keyword": "Cybersecurity",
-      "count": 13
+      "count": 14
     },
     {
       "keyword": "AI",
@@ -7949,6 +7995,10 @@
     },
     {
       "keyword": "Defence economics",
+      "count": 2
+    },
+    {
+      "keyword": "Digital transformation",
       "count": 2
     },
     {
@@ -8372,10 +8422,6 @@
       "count": 1
     },
     {
-      "keyword": "Digital transformation",
-      "count": 1
-    },
-    {
       "keyword": "Disaster risk reduction",
       "count": 1
     },
@@ -8724,6 +8770,10 @@
       "count": 1
     },
     {
+      "keyword": "Municipal development",
+      "count": 1
+    },
+    {
       "keyword": "Narratives",
       "count": 1
     },
@@ -8877,6 +8927,10 @@
     },
     {
       "keyword": "Proxy warfare",
+      "count": 1
+    },
+    {
+      "keyword": "Public administration",
       "count": 1
     },
     {
@@ -9104,6 +9158,10 @@
       "count": 1
     },
     {
+      "keyword": "Sustainability education",
+      "count": 1
+    },
+    {
       "keyword": "Systems resilience",
       "count": 1
     },
@@ -9191,7 +9249,7 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 48
+      "count": 49
     },
     {
       "theme": "Security and defence",
@@ -9606,7 +9664,7 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 107
+      "count": 108
     },
     {
       "region": "Global and cross-regional",
