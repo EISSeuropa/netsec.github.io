@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T12:19:41+00:00",
+  "generated_at": "2026-12-24T12:27:26+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-23T12:19:41+00:00"
+    "last_synced": "2026-12-24T12:27:26+00:00"
   },
   "members": [
     {
@@ -7746,6 +7746,56 @@
       "themes": [
         "Cyber and emerging technology"
       ]
+    },
+    {
+      "id": "lotfi-sour",
+      "name": "Prof. Lotfi Sour",
+      "country": "Algeria",
+      "country_code": "dz",
+      "affiliation": "Mustapha Stambouli University of Mascara, Algeria",
+      "position": "Professor of Political Science and International Relations",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Africa",
+        "Europe",
+        "Global and cross-regional",
+        "Middle East and North Africa"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Lotfi Sour is Professor of Political Science and International Relations at Mustapha Stambouli University of Mascara, Algeria, and a member of the Research and Political Studies Centre at the University of Algiers 3. With some fifteen years of teaching in Arabic and English, his research examines Maghreb–Sahel security governance, Algeria–Morocco rivalry, hybrid threats, instrumentalized migration, external powers in Africa, and the geopolitics of energy and artificial intelligence.\n\nHe is the author of two books and of peer-reviewed articles including in African Security Review and Africa Spectrum, and he reviews manuscripts for Springer and Taylor & Francis journals. His recent work develops the concept of competitive fragmentation of security governance and asks whether governments can gain strategic autonomy while citizens lose protection, voice, and redress.\n\nIn NetSec he brings a southern Mediterranean perspective on how European security, migration-externalisation, and strategic-autonomy choices are received, contested, and reshaped in North Africa and the Sahel, and he is interested in policy briefs, online seminars, and short research missions with European partners.",
+      "keywords": [
+        "Maghreb–Sahel security governance",
+        "hybrid threats",
+        "instrumentalized migration",
+        "external powers in Africa",
+        "Algeria–Morocco rivalry"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "0000-0001-8783-9340",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-24",
+      "canonical_keywords": [
+        "Algeria–morocco rivalry",
+        "External powers in Africa",
+        "Hybrid threats",
+        "Instrumentalized migration",
+        "Maghreb–Sahel security governance"
+      ],
+      "themes": [
+        "Intelligence, information and influence",
+        "Transnational and human security"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7763,7 +7813,7 @@
     },
     {
       "keyword": "Hybrid threats",
-      "count": 9
+      "count": 10
     },
     {
       "keyword": "Geopolitics",
@@ -8174,6 +8224,10 @@
       "count": 1
     },
     {
+      "keyword": "Algeria–morocco rivalry",
+      "count": 1
+    },
+    {
       "keyword": "Algorithms and AI",
       "count": 1
     },
@@ -8510,6 +8564,10 @@
       "count": 1
     },
     {
+      "keyword": "External powers in Africa",
+      "count": 1
+    },
+    {
       "keyword": "Extremism",
       "count": 1
     },
@@ -8642,6 +8700,10 @@
       "count": 1
     },
     {
+      "keyword": "Instrumentalized migration",
+      "count": 1
+    },
+    {
       "keyword": "International criminal law",
       "count": 1
     },
@@ -8695,6 +8757,10 @@
     },
     {
       "keyword": "Machine learning for security",
+      "count": 1
+    },
+    {
+      "keyword": "Maghreb–Sahel security governance",
       "count": 1
     },
     {
@@ -9265,7 +9331,7 @@
     },
     {
       "theme": "Transnational and human security",
-      "count": 34
+      "count": 35
     },
     {
       "theme": "European and transatlantic security order",
@@ -9281,7 +9347,7 @@
     },
     {
       "theme": "Intelligence, information and influence",
-      "count": 22
+      "count": 23
     },
     {
       "theme": "EU, UN and other international organisations",
@@ -9486,6 +9552,7 @@
     "Information manipulation": "Intelligence, information and influence",
     "Information security": "Cyber and emerging technology",
     "Infrastructure": "Cyber and emerging technology",
+    "Instrumentalized migration": "Transnational and human security",
     "Insurgency": "War, military history and armed conflict",
     "Intelligence studies": "Intelligence, information and influence",
     "International humanitarian law": "Transnational and human security",
@@ -9664,11 +9731,11 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 108
+      "count": 109
     },
     {
       "region": "Global and cross-regional",
-      "count": 80
+      "count": 81
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
@@ -9679,12 +9746,12 @@
       "count": 34
     },
     {
-      "region": "The Americas",
+      "region": "Middle East and North Africa",
       "count": 29
     },
     {
-      "region": "Middle East and North Africa",
-      "count": 28
+      "region": "The Americas",
+      "count": 29
     },
     {
       "region": "Asia",
@@ -9692,7 +9759,7 @@
     },
     {
       "region": "Africa",
-      "count": 10
+      "count": 11
     }
   ]
 }
