@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T12:27:26+00:00",
+  "generated_at": "2026-12-29T13:31:33+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-24T12:27:26+00:00"
+    "last_synced": "2026-12-29T13:31:33+00:00"
   },
   "members": [
     {
@@ -7796,6 +7796,53 @@
         "Intelligence, information and influence",
         "Transnational and human security"
       ]
+    },
+    {
+      "id": "ahmed-salem",
+      "name": "Mr Ahmed Salem",
+      "country": "Egypt",
+      "country_code": "eg",
+      "affiliation": "Beni Suef University, Faculty of Politics and Economics",
+      "position": "M.A. candidate in Political Science",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Asia",
+        "Middle East and North Africa",
+        "The Americas"
+      ],
+      "wg_leadership": {},
+      "bio": "Ahmed Salem is a political science researcher based in Cairo and an M.A. candidate at the Faculty of Politics and Economics, Beni Suef University, Egypt (defence expected early 2027). His thesis compares how social engineering, understood as the deliberate shaping of public attitudes and behaviour, informs security policy in China and the United States between 2000 and 2024. It proposes the concept of cognitive securitisation to describe how states turn collective perception into a security domain. His wider interests are information manipulation, influence operations and open-source research in Arabic. He also has more than 13 years of experience in designing training programmes and measuring their impact in Egypt and the MENA region. Through NetSec he hopes to work with scholars of information and influence, and to contribute an Arabic-language and regional perspective.",
+      "keywords": [
+        "information manipulation",
+        "OSINT",
+        "influence operations",
+        "social engineering",
+        "security policy"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/salempreneur",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-29",
+      "canonical_keywords": [
+        "Influence operations",
+        "Information manipulation",
+        "Osint",
+        "Security policy",
+        "Social engineering"
+      ],
+      "themes": [
+        "Intelligence, information and influence"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -8089,6 +8136,10 @@
     },
     {
       "keyword": "Human rights",
+      "count": 2
+    },
+    {
+      "keyword": "Information manipulation",
       "count": 2
     },
     {
@@ -8680,6 +8731,10 @@
       "count": 1
     },
     {
+      "keyword": "Influence operations",
+      "count": 1
+    },
+    {
       "keyword": "Informality",
       "count": 1
     },
@@ -8689,10 +8744,6 @@
     },
     {
       "keyword": "Information integrity",
-      "count": 1
-    },
-    {
-      "keyword": "Information manipulation",
       "count": 1
     },
     {
@@ -8885,6 +8936,10 @@
     },
     {
       "keyword": "OSINT",
+      "count": 1
+    },
+    {
+      "keyword": "Osint",
       "count": 1
     },
     {
@@ -9116,6 +9171,10 @@
       "count": 1
     },
     {
+      "keyword": "Security policy",
+      "count": 1
+    },
+    {
       "keyword": "Security politics",
       "count": 1
     },
@@ -9145,6 +9204,10 @@
     },
     {
       "keyword": "Small states' foreign and security policy",
+      "count": 1
+    },
+    {
+      "keyword": "Social engineering",
       "count": 1
     },
     {
@@ -9347,7 +9410,7 @@
     },
     {
       "theme": "Intelligence, information and influence",
-      "count": 23
+      "count": 24
     },
     {
       "theme": "EU, UN and other international organisations",
@@ -9546,6 +9609,7 @@
     "Indian foreign policy": "Foreign policy and diplomacy",
     "Industrial policy": "Economic security and geoeconomics",
     "Influence": "Intelligence, information and influence",
+    "Influence operations": "Intelligence, information and influence",
     "Informality": "EU, UN and other international organisations",
     "Information diffusion": "Intelligence, information and influence",
     "Information integrity": "Intelligence, information and influence",
@@ -9615,6 +9679,7 @@
     "Ocean governance": "EU, UN and other international organisations",
     "Ontological security": "Identity, narratives and ideational security",
     "Organisation studies": "Disciplines, theory and methods",
+    "Osint": "Intelligence, information and influence",
     "Peace": "Peace, mediation and reconciliation",
     "Peace operations": "Peace, mediation and reconciliation",
     "Peace vision": "Peace, mediation and reconciliation",
@@ -9747,15 +9812,15 @@
     },
     {
       "region": "Middle East and North Africa",
-      "count": 29
+      "count": 30
     },
     {
       "region": "The Americas",
-      "count": 29
+      "count": 30
     },
     {
       "region": "Asia",
-      "count": 24
+      "count": 25
     },
     {
       "region": "Africa",
