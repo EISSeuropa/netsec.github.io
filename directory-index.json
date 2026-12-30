@@ -1,6 +1,6 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-29T13:31:33+00:00",
+  "generated_at": "2026-12-30T12:50:35+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
   "count": 164,
   "members": [
@@ -28,14 +28,16 @@
       "aliases": [],
       "slug": "adan-bustamante",
       "url": "https://netsec-cost.eu/people/adan-bustamante.html",
-      "orcid": null,
+      "orcid": "0009-0008-5814-234X",
       "role": null,
-      "affiliation": "Tech Universidad",
+      "affiliation": "Strategikos",
       "photo": "https://netsec-cost.eu/assets/images/people/adan-bustamante.jpg",
       "keywords": [
-        "Counter-insurgency",
-        "Insurgency",
-        "Terrorism"
+        "Criminal insurgency",
+        "Geospatial intelligence",
+        "National security",
+        "Non-state armed actors",
+        "Urban warfare"
       ]
     },
     {
