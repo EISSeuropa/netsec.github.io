@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T13:31:33+00:00",
+  "generated_at": "2026-12-30T12:50:35+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-29T13:31:33+00:00"
+    "last_synced": "2026-12-30T12:50:35+00:00"
   },
   "members": [
     {
@@ -6463,30 +6463,32 @@
     {
       "id": "adan-bustamante",
       "name": "Mr Adán Bustamante",
-      "country": "Spain",
-      "country_code": "es",
-      "affiliation": "Tech Universidad",
-      "position": "International Alliance Manager",
+      "country": "Mexico",
+      "country_code": "mx",
+      "affiliation": "Strategikos",
+      "position": "Co-CEO",
       "roles": [],
       "wgs": [],
       "mentorship": [
-        "mentor",
-        "mentee"
+        "mentor"
       ],
       "regions": [
+        "Middle East and North Africa",
         "The Americas"
       ],
       "stsm_hosting": "yes",
       "wg_leadership": {},
-      "bio": "International security and strategic affairs professional with experience in national security, government affairs, and strategic intelligence. My research interests focus on urban security, organized violence, territorial control, geopolitical risk, and geospatial intelligence.\n\nMy analytical approach examines the interaction between territory, strategic actors, infrastructure, and socioeconomic dynamics to understand emerging threats, anticipate complex security scenarios, and support evidence-based decision-making.",
+      "bio": "International affairs analyst specializing in national security and strategic studies. His research examines the evolving dynamics of urban warfare, the role of non-state actors in shaping urban conflict, and the application of geospatial intelligence to the analysis of complex security environments.",
       "keywords": [
-        "Insurgency",
-        "Counterinsurgency",
-        "Terrorism"
+        "Urban warfare",
+        "Non-state armed actors",
+        "Criminal insurgency",
+        "Geospatial intelligence",
+        "National security"
       ],
       "email": "abustamante@techtitute.com",
       "website": "https://strategikos.com.mx/",
-      "orcid": "",
+      "orcid": "0009-0008-5814-234X",
       "linkedin": "https://www.linkedin.com/in/adanbustamante/",
       "twitter": "",
       "bluesky": "",
@@ -6496,12 +6498,14 @@
       "photo_source_sha256": "089f0c2d9f8a6d59e314839bf6187ec1105cfc6b0b395f3512e9c01f67ae40cb",
       "joined": "2026-11-25",
       "canonical_keywords": [
-        "Counter-insurgency",
-        "Insurgency",
-        "Terrorism"
+        "Criminal insurgency",
+        "Geospatial intelligence",
+        "National security",
+        "Non-state armed actors",
+        "Urban warfare"
       ],
       "themes": [
-        "Transnational and human security",
+        "Security and defence",
         "War, military history and armed conflict"
       ]
     },
@@ -7931,6 +7935,10 @@
       "count": 5
     },
     {
+      "keyword": "National security",
+      "count": 5
+    },
+    {
       "keyword": "Ontological security",
       "count": 5
     },
@@ -7948,10 +7956,6 @@
     },
     {
       "keyword": "Identity",
-      "count": 4
-    },
-    {
-      "keyword": "National security",
       "count": 4
     },
     {
@@ -8035,10 +8039,6 @@
       "count": 3
     },
     {
-      "keyword": "Terrorism",
-      "count": 3
-    },
-    {
       "keyword": "Transitional justice",
       "count": 3
     },
@@ -8064,10 +8064,6 @@
     },
     {
       "keyword": "Conflict studies",
-      "count": 2
-    },
-    {
-      "keyword": "Counter-insurgency",
       "count": 2
     },
     {
@@ -8140,10 +8136,6 @@
     },
     {
       "keyword": "Information manipulation",
-      "count": 2
-    },
-    {
-      "keyword": "Insurgency",
       "count": 2
     },
     {
@@ -8228,6 +8220,10 @@
     },
     {
       "keyword": "Strategic competition",
+      "count": 2
+    },
+    {
+      "keyword": "Terrorism",
       "count": 2
     },
     {
@@ -8407,11 +8403,19 @@
       "count": 1
     },
     {
+      "keyword": "Counter-insurgency",
+      "count": 1
+    },
+    {
       "keyword": "Counter-UAV detection",
       "count": 1
     },
     {
       "keyword": "Covert action",
+      "count": 1
+    },
+    {
+      "keyword": "Criminal insurgency",
       "count": 1
     },
     {
@@ -8679,6 +8683,10 @@
       "count": 1
     },
     {
+      "keyword": "Geospatial intelligence",
+      "count": 1
+    },
+    {
       "keyword": "German security policy",
       "count": 1
     },
@@ -8752,6 +8760,10 @@
     },
     {
       "keyword": "Instrumentalized migration",
+      "count": 1
+    },
+    {
+      "keyword": "Insurgency",
       "count": 1
     },
     {
@@ -8904,6 +8916,10 @@
     },
     {
       "keyword": "Network security",
+      "count": 1
+    },
+    {
+      "keyword": "Non-state armed actors",
       "count": 1
     },
     {
@@ -9355,6 +9371,10 @@
       "count": 1
     },
     {
+      "keyword": "Urban warfare",
+      "count": 1
+    },
+    {
       "keyword": "US foreign policy",
       "count": 1
     },
@@ -9382,7 +9402,7 @@
     },
     {
       "theme": "Security and defence",
-      "count": 45
+      "count": 46
     },
     {
       "theme": "Foreign policy and diplomacy",
@@ -9394,7 +9414,7 @@
     },
     {
       "theme": "Transnational and human security",
-      "count": 35
+      "count": 34
     },
     {
       "theme": "European and transatlantic security order",
@@ -9496,6 +9516,7 @@
     "Counter-terrorism": "Transnational and human security",
     "Counterterrorism": "Transnational and human security",
     "Covert action": "Intelligence, information and influence",
+    "Criminal insurgency": "War, military history and armed conflict",
     "Criminology": "Disciplines, theory and methods",
     "Crisis": "Crisis management and critical systems resilience",
     "Crisis management": "Crisis management and critical systems resilience",
@@ -9788,6 +9809,7 @@
     "US–China relations": "Foreign policy and diplomacy",
     "Ukraine's foreign policy": "Foreign policy and diplomacy",
     "Unification": "Peace, mediation and reconciliation",
+    "Urban warfare": "War, military history and armed conflict",
     "Violence and restraint": "Transnational and human security",
     "Visual threat detection": "Cyber and emerging technology",
     "Vulnerability analysis": "Cyber and emerging technology",
@@ -9812,7 +9834,7 @@
     },
     {
       "region": "Middle East and North Africa",
-      "count": 30
+      "count": 31
     },
     {
       "region": "The Americas",

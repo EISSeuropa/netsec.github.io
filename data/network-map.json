@@ -133,7 +133,7 @@
       "id": "theme-security-and-defence",
       "type": "theme",
       "name": "Security and defence",
-      "memberCount": 45
+      "memberCount": 46
     },
     {
       "id": "theme-strategy-and-deterrence",
@@ -145,7 +145,7 @@
       "id": "theme-transnational-and-human-security",
       "type": "theme",
       "name": "Transnational and human security",
-      "memberCount": 35
+      "memberCount": 34
     },
     {
       "id": "theme-war-military-history-and-armed-conflict",
@@ -168,11 +168,10 @@
       "id": "adan-bustamante",
       "type": "person",
       "name": "Mr Adán Bustamante",
-      "country": "Spain",
+      "country": "Mexico",
       "slug": "adan-bustamante",
       "photo": "assets/images/people/map/adan-bustamante.webp",
       "mentorship": [
-        "mentee",
         "mentor"
       ]
     },
@@ -4064,7 +4063,7 @@
     },
     {
       "source": "adan-bustamante",
-      "target": "theme-transnational-and-human-security"
+      "target": "theme-security-and-defence"
     },
     {
       "source": "adan-bustamante",
