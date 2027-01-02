@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. keywords lists the research keywords the directory card shows ([] when none). See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-30T12:50:35+00:00",
+  "generated_at": "2027-01-02T12:14:08+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 164,
+  "count": 166,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -1917,6 +1917,23 @@
       ]
     },
     {
+      "name": "Mr Mehmet Onur Şahin",
+      "name_key": "mehmet sahin",
+      "aliases": [],
+      "slug": "mehmet-onur-sahin",
+      "url": "https://netsec-cost.eu/people/mehmet-onur-sahin.html",
+      "orcid": "0000-0003-4920-7937",
+      "role": null,
+      "affiliation": "University of Warwick",
+      "photo": "https://netsec-cost.eu/assets/images/people/mehmet-onur-sahin.jpg",
+      "keywords": [
+        "Defence economics",
+        "Defence industrial collaboration",
+        "Defence industry",
+        "European defence"
+      ]
+    },
+    {
       "name": "Ms Meret Steybe",
       "name_key": "meret steybe",
       "aliases": [],
@@ -2171,6 +2188,24 @@
         "European security",
         "Military operations",
         "Strategic studies"
+      ]
+    },
+    {
+      "name": "Ms Omolola Brown-Odigie",
+      "name_key": "omolola odigie",
+      "aliases": [],
+      "slug": "omolola-brown-odigie",
+      "url": "https://netsec-cost.eu/people/omolola-brown-odigie.html",
+      "orcid": "0009-0001-3383-0305",
+      "role": null,
+      "affiliation": "University of Lincoln",
+      "photo": "https://netsec-cost.eu/assets/images/people/omolola-brown-odigie.jpg",
+      "keywords": [
+        "Ecowas",
+        "Public choice theory",
+        "Regional disintegration",
+        "Regional security",
+        "Sahel"
       ]
     },
     {
