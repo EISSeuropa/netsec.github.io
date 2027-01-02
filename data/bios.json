@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T12:50:35+00:00",
+  "generated_at": "2027-01-02T12:14:08+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-30T12:50:35+00:00"
+    "last_synced": "2027-01-02T12:14:08+00:00"
   },
   "members": [
     {
@@ -7847,6 +7847,101 @@
       "themes": [
         "Intelligence, information and influence"
       ]
+    },
+    {
+      "id": "mehmet-onur-sahin",
+      "name": "Mr Mehmet Onur Şahin",
+      "country": "United Kingdom",
+      "country_code": "gb",
+      "affiliation": "University of Warwick",
+      "position": "PhD Candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor",
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Eastern neighbours / Russia"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Mehmet Onur Şahin is a PhD candidate at Warwick Manufacturing Group (WMG), University of Warwick, where his doctoral research examines the international defence industrial collaboration of the Nordic countries before Russia's invasion of Ukraine. He plans to complete his PhD in 2027. His research centres on the defence industry, defence offsets, development economics, and technology management, with a particular interest in how states build and sustain their defence industrial bases through international partnerships.\n\nHe holds a BA (2017) and an MA (2020) in Political Science and International Relations from Boğaziçi University, Istanbul. His master's thesis explained the expansion of Turkey's arms industry.\n\nMr Şahin is a Graduate Teaching Assistant at WMG, where he has taught on innovation and entrepreneurship, analytical skills, and interdisciplinary research methods. He serves on the board of the Military Innovation Network at King's College London, which organises annual workshops for early-career researchers at King's College London and the Swedish Defence University (FHS). He contributed a chapter on the Swedish defence industry ecosystem to Dünyada Savunma Sanayii Ekosistemleri (Türkiye Araştırmaları Vakfı, 2026).",
+      "keywords": [
+        "Defence economics",
+        "Defence industry",
+        "Defence industrial collaboration",
+        "European defence"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "0000-0003-4920-7937",
+      "linkedin": "https://www.linkedin.com/in/mehmet-onur-şahin-b5052a82/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/mehmet-onur-sahin.jpg",
+      "source": "form",
+      "photo_source_sha256": "c48275fa116a8cc972e0c95757047b9af1322e72a1f746cb3b09b1e10c2b6c38",
+      "joined": "2027-01-02",
+      "canonical_keywords": [
+        "Defence economics",
+        "Defence industrial collaboration",
+        "Defence industry",
+        "European defence"
+      ],
+      "themes": [
+        "Economic security and geoeconomics",
+        "European and transatlantic security order"
+      ]
+    },
+    {
+      "id": "omolola-brown-odigie",
+      "name": "Ms Omolola Brown-Odigie",
+      "country": "United Kingdom",
+      "country_code": "gb",
+      "affiliation": "University of Lincoln",
+      "position": "Doctoral Researcher",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "wg_leadership": {},
+      "bio": "Omolola Brown-Odigie is a Doctoral Researcher in Politics at the University of Lincoln, UK. She studies why states leave regional organisations together, and what this means for peace and security in West Africa. Her case is the joint withdrawal of Mali, Burkina Faso and Niger from ECOWAS. Her work also matters to European security, as all three governments have broken off military cooperation with France and EU security engagement in the region has shrunk.\n\nShe is developing the Security-Driven Collective Disintegration (SDCD) framework. Drawing on public choice theory, it proposes that ruling coalitions leave when membership becomes a threat to their own survival.\n\nIn 2026, the UK House of Commons International Development Committee published her written evidence on the UK and the Sahel. She belongs to NetSec Working Groups 2 and 3, and would welcome a mentor or collaborators working on regional organisations and security governance.",
+      "keywords": [
+        "regional disintegration",
+        "regional security",
+        "ECOWAS",
+        "Sahel",
+        "public choice theory"
+      ],
+      "email": "obrownodigie@students.lincoln.ac.uk",
+      "website": "",
+      "orcid": "0009-0001-3383-0305",
+      "linkedin": "https://www.linkedin.com/in/omololabrownodigie",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/omolola-brown-odigie.jpg",
+      "source": "form",
+      "photo_source_sha256": "1702d4bf3f80a8b784d47279c33c5f842107436d8e6d221699b8894f496cf244",
+      "joined": "2027-01-02",
+      "canonical_keywords": [
+        "Ecowas",
+        "Public choice theory",
+        "Regional disintegration",
+        "Regional security",
+        "Sahel"
+      ],
+      "themes": [
+        "Disciplines, theory and methods",
+        "Security and defence"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7951,6 +8046,10 @@
       "count": 4
     },
     {
+      "keyword": "Defence industry",
+      "count": 4
+    },
+    {
       "keyword": "Grand strategy",
       "count": 4
     },
@@ -7991,7 +8090,7 @@
       "count": 3
     },
     {
-      "keyword": "Defence industry",
+      "keyword": "Defence economics",
       "count": 3
     },
     {
@@ -8087,15 +8186,15 @@
       "count": 2
     },
     {
-      "keyword": "Defence economics",
-      "count": 2
-    },
-    {
       "keyword": "Digital transformation",
       "count": 2
     },
     {
       "keyword": "EU enlargement",
+      "count": 2
+    },
+    {
+      "keyword": "European defence",
       "count": 2
     },
     {
@@ -8192,6 +8291,10 @@
     },
     {
       "keyword": "Public international law",
+      "count": 2
+    },
+    {
+      "keyword": "Regional security",
       "count": 2
     },
     {
@@ -8471,6 +8574,10 @@
       "count": 1
     },
     {
+      "keyword": "Defence industrial collaboration",
+      "count": 1
+    },
+    {
       "keyword": "Defence industrial policy",
       "count": 1
     },
@@ -8575,6 +8682,10 @@
       "count": 1
     },
     {
+      "keyword": "Ecowas",
+      "count": 1
+    },
+    {
       "keyword": "Election interference",
       "count": 1
     },
@@ -8604,10 +8715,6 @@
     },
     {
       "keyword": "Euro-Atlantic foreign policy",
-      "count": 1
-    },
-    {
-      "keyword": "European defence",
       "count": 1
     },
     {
@@ -9071,6 +9178,10 @@
       "count": 1
     },
     {
+      "keyword": "Public choice theory",
+      "count": 1
+    },
+    {
       "keyword": "Public opinion",
       "count": 1
     },
@@ -9103,7 +9214,7 @@
       "count": 1
     },
     {
-      "keyword": "Regional security",
+      "keyword": "Regional disintegration",
       "count": 1
     },
     {
@@ -9144,6 +9255,10 @@
     },
     {
       "keyword": "Romanian foreign policy",
+      "count": 1
+    },
+    {
+      "keyword": "Sahel",
       "count": 1
     },
     {
@@ -9402,7 +9517,7 @@
     },
     {
       "theme": "Security and defence",
-      "count": 46
+      "count": 47
     },
     {
       "theme": "Foreign policy and diplomacy",
@@ -9410,7 +9525,7 @@
     },
     {
       "theme": "Disciplines, theory and methods",
-      "count": 41
+      "count": 42
     },
     {
       "theme": "Transnational and human security",
@@ -9418,7 +9533,7 @@
     },
     {
       "theme": "European and transatlantic security order",
-      "count": 31
+      "count": 32
     },
     {
       "theme": "War, military history and armed conflict",
@@ -9442,7 +9557,7 @@
     },
     {
       "theme": "Economic security and geoeconomics",
-      "count": 13
+      "count": 14
     },
     {
       "theme": "Democracy, governance and political change",
@@ -9538,6 +9653,7 @@
     "Defence": "Security and defence",
     "Defence attitudes": "Political psychology, public opinion and decision-making",
     "Defence economics": "Economic security and geoeconomics",
+    "Defence industrial collaboration": "Economic security and geoeconomics",
     "Defence industrial policy": "Economic security and geoeconomics",
     "Defence industry": "Economic security and geoeconomics",
     "Defence innovation": "Cyber and emerging technology",
@@ -9725,6 +9841,7 @@
     "Privacy-preserving machine learning": "Cyber and emerging technology",
     "Private military and security companies": "Security and defence",
     "Proxy warfare": "War, military history and armed conflict",
+    "Public choice theory": "Disciplines, theory and methods",
     "Public opinion": "Political psychology, public opinion and decision-making",
     "Public-private ecosystems": "Economic security and geoeconomics",
     "Radical uncertainty": "Disciplines, theory and methods",
@@ -9818,7 +9935,7 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 109
+      "count": 110
     },
     {
       "region": "Global and cross-regional",
@@ -9826,7 +9943,7 @@
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 38
+      "count": 39
     },
     {
       "region": "Europe - Western Balkans",
@@ -9846,7 +9963,7 @@
     },
     {
       "region": "Africa",
-      "count": 11
+      "count": 12
     }
   ]
 }
